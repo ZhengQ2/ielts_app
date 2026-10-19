@@ -14,8 +14,8 @@ The former weekly IELTS USA status overlay and its `registration_available`,
 
 ## Future-opening exception
 
-IELTS USA publishes five potential future locations with official forms that let candidates
-register their interest:
+At the time of review, IELTS USA published five potential future locations with official forms
+that let candidates register their interest:
 
 - Davenport, Iowa
 - Kansas City, Missouri
@@ -29,6 +29,8 @@ operator-provided interest form. They must never be described as open, bookable,
 
 The exception is a small, manually curated listing overlay in
 `packages/core/data/future-openings.json`; it is not an availability collector.
+Annotations apply only to source listings still present in the refreshed dataset. A removed listing
+is not restored by an annotation, so the number shown can change without editing this historical list.
 
 ## What would unlock availability
 

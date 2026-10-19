@@ -21,7 +21,7 @@ Worldwide coverage. The plan, and the research it rests on, is in
 | M4+ — assessments, reviews and hardening | planned |
 
 M2.6 confirmed that the directory should not automate registration availability or opening
-status. Five IELTS USA future openings remain as a manually curated exception: they are visibly
+status. Curated IELTS USA future openings remain as a manually curated exception: they are visibly
 marked as not yet open and link to official candidate-interest forms. Live dates and seats are
 never inferred. See [the feasibility decision](docs/AVAILABILITY_FEASIBILITY.md).
 
@@ -246,8 +246,8 @@ Two details make the schedule work rather than just churn:
   without it every run would re-bill every address to Google. The fetched HTML is *not* committed
   and not cached in CI: the point of a scheduled crawl is to see the source as it is now.
 - **No automated availability claims.** The weekly job refreshes the neutral centre directory, not
-  opening status, dates, or seats. Five manually curated IELTS USA future openings are retained
-  only so candidates can use their official interest forms.
+  opening status, dates, or seats. Manually curated IELTS USA future openings are shown while their
+  source listings remain in the dataset so candidates can use their official interest forms.
 
 To enable Google geocoding in CI, add the key as a repository secret — run this yourself, so the
 key stays between you and GitHub:
