@@ -12,6 +12,20 @@ on:
         description: "ISO country code to build, or ALL"
         required: false
         default: "ALL"
+      google_budget:
+        description: "Google request budget (blank = CLI default of 500). Raise for a catch-up run after many source address edits."
+        required: false
+        default: ""
+      allow_large_diff:
+        description: "Override the removal/OSR change-rate gate. Only after confirming the removals in a blocked run's artifact."
+        type: boolean
+        required: false
+        default: false
+      allow_quality_regression:
+        description: "Override the existing-centre quality regression gate. Only after reviewing the quality trend."
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -66,6 +80,13 @@ jobs:
           # may support matching, but localized addresses are not displayed.
           AMAP_API_KEY: ${{ secrets.AMAP_API_KEY }}
           MAPPLS_API_KEY: ${{ secrets.MAPPLS_API_KEY }}
+          # Manual-run overrides. Scheduled runs leave these empty/false, so
+          # every gate stays enforced. Passed via env, not interpolated into
+          # the script, so input text can never become shell syntax.
+          INPUT_COUNTRY: ${{ inputs.country || 'ALL' }}
+          INPUT_GOOGLE_BUDGET: ${{ inputs.google_budget }}
+          INPUT_ALLOW_LARGE_DIFF: ${{ inputs.allow_large_diff }}
+          INPUT_ALLOW_QUALITY_REGRESSION: ${{ inputs.allow_quality_regression }}
         run: |
           # The existing country-listing pass also records IELTS.org's One
           # Skill Retake badge, source-card format and operator-specific IELTS
@@ -78,10 +99,19 @@ jobs:
           # parser sanity and change-rate gates block mass clears. British
           # Council mainland-China OSR venues are intentionally not imported;
           # see docs/BC_CHINA_OSR_FUTURE.md.
+          args=(--country "$INPUT_COUNTRY" --force)
+          if [ -n "$INPUT_GOOGLE_BUDGET" ]; then
+            args+=(--google-budget "$INPUT_GOOGLE_BUDGET")
+          fi
+          if [ "$INPUT_ALLOW_LARGE_DIFF" = "true" ]; then
+            args+=(--allow-large-diff)
+          fi
+          if [ "$INPUT_ALLOW_QUALITY_REGRESSION" = "true" ]; then
+            args+=(--allow-quality-regression)
+          fi
+          echo "ingest args: ${args[*]}"
           cd packages/ingest
-          node --experimental-strip-types src/cli.ts \
-            --country "${{ inputs.country || 'ALL' }}" \
-            --force
+          node --experimental-strip-types src/cli.ts "${args[@]}"
 
       - name: Upload automated centre-quality analysis
         if: always()
