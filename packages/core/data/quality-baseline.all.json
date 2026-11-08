@@ -1,7 +1,7 @@
 {
   "version": 1,
   "country": "ALL",
-  "centreCount": 1649,
+  "centreCount": 1513,
   "affected": [
     {
       "id": "aeo-faisalabad",
@@ -32,24 +32,21 @@
       ]
     },
     {
-      "id": "aeo-karachi-clifton-ielts-on-computer-headphones-for-listening",
-      "country": "PK",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city",
-        "warning:pending_duplicate_candidate"
-      ]
-    },
-    {
       "id": "aeo-karachi-dha-ielts-on-computer-headphones-for-listening",
       "country": "PK",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
         "warning:location_not_verified",
-        "warning:missing_city",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "aeo-karachi-razi-tower-clifton",
+      "country": "PK",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
         "warning:pending_duplicate_candidate"
       ]
     },
@@ -84,32 +81,21 @@
       ]
     },
     {
-      "id": "anand",
-      "country": "IN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "angamaly",
-      "country": "IN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "associacao-cultura-inglesa-brasilia",
       "country": "BR",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
         "warning:legacy_city"
+      ]
+    },
+    {
+      "id": "ata-hong-kong-kwun-tong",
+      "country": "HK",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:missing_city"
       ]
     },
     {
@@ -122,13 +108,13 @@
       ]
     },
     {
-      "id": "australian-institute-of-language-melbourne-box-hill",
-      "country": "AU",
+      "id": "ata-hong-kong-wan-chai",
+      "country": "HK",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
@@ -151,23 +137,13 @@
       ]
     },
     {
-      "id": "bc-1031",
-      "country": "VN",
+      "id": "bc-104",
+      "country": "PH",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-109",
-      "country": "TH",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
@@ -352,16 +328,6 @@
       ]
     },
     {
-      "id": "bc-11954",
-      "country": "VN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-11959",
       "country": "AE",
       "decision": "needs_review",
@@ -408,6 +374,16 @@
       "issues": [
         "warning:location_not_verified",
         "warning:missing_city"
+      ]
+    },
+    {
+      "id": "bc-12129",
+      "country": "MA",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:legacy_city",
+        "warning:location_not_verified"
       ]
     },
     {
@@ -600,38 +576,6 @@
       ]
     },
     {
-      "id": "bc-12389",
-      "country": "MN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-12396",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "info:missing_contact_information",
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-12401",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "info:missing_contact_information",
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-12413",
       "country": "JP",
       "decision": "needs_review",
@@ -729,22 +673,21 @@
       ]
     },
     {
+      "id": "bc-1261",
+      "country": "CA",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified"
+      ]
+    },
+    {
       "id": "bc-12888",
       "country": "LU",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
         "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "bc-12913",
-      "country": "AE",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
       ]
     },
     {
@@ -788,16 +731,6 @@
       ]
     },
     {
-      "id": "bc-12982",
-      "country": "MN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-12995",
       "country": "TN",
       "decision": "needs_review",
@@ -808,24 +741,12 @@
       ]
     },
     {
-      "id": "bc-12996",
-      "country": "TN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city"
-      ]
-    },
-    {
       "id": "bc-13023",
       "country": "MK",
-      "decision": "needs_review",
-      "pinnable": false,
+      "decision": "ready",
+      "pinnable": true,
       "issues": [
-        "info:missing_contact_information",
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "info:missing_contact_information"
       ]
     },
     {
@@ -938,17 +859,6 @@
       ]
     },
     {
-      "id": "bc-13155",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "info:missing_contact_information",
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-13161",
       "country": "OM",
       "decision": "ready",
@@ -960,16 +870,6 @@
     {
       "id": "bc-13165",
       "country": "UZ",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-13193",
-      "country": "OM",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -997,13 +897,13 @@
       ]
     },
     {
-      "id": "bc-13246",
-      "country": "IQ",
+      "id": "bc-13296",
+      "country": "OM",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
@@ -1024,16 +924,6 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-13322",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city"
       ]
     },
     {
@@ -1077,6 +967,16 @@
       ]
     },
     {
+      "id": "bc-13411",
+      "country": "OM",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "bc-13433",
       "country": "TG",
       "decision": "needs_review",
@@ -1105,15 +1005,6 @@
       ]
     },
     {
-      "id": "bc-13456",
-      "country": "OM",
-      "decision": "ready",
-      "pinnable": true,
-      "issues": [
-        "info:missing_contact_information"
-      ]
-    },
-    {
       "id": "bc-13499",
       "country": "YE",
       "decision": "needs_review",
@@ -1124,12 +1015,13 @@
       ]
     },
     {
-      "id": "bc-13564",
-      "country": "HR",
-      "decision": "ready",
-      "pinnable": true,
+      "id": "bc-13541",
+      "country": "MA",
+      "decision": "needs_review",
+      "pinnable": false,
       "issues": [
-        "info:missing_contact_information"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
@@ -1144,18 +1036,17 @@
       ]
     },
     {
-      "id": "bc-13568",
-      "country": "MA",
-      "decision": "needs_review",
-      "pinnable": false,
+      "id": "bc-13566",
+      "country": "SI",
+      "decision": "ready",
+      "pinnable": true,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "info:missing_contact_information"
       ]
     },
     {
-      "id": "bc-13583",
-      "country": "OM",
+      "id": "bc-13568",
+      "country": "MA",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -1183,86 +1074,6 @@
       ]
     },
     {
-      "id": "bc-13607",
-      "country": "BN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-13612",
-      "country": "KR",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city"
-      ]
-    },
-    {
-      "id": "bc-13631",
-      "country": "VN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-13632",
-      "country": "VN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-13633",
-      "country": "VN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-13637",
-      "country": "VN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-13638",
-      "country": "VN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-13643",
-      "country": "VN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-13714",
       "country": "SA",
       "decision": "needs_review",
@@ -1273,8 +1084,8 @@
       ]
     },
     {
-      "id": "bc-13732",
-      "country": "GB",
+      "id": "bc-13716",
+      "country": "KG",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -1292,8 +1103,8 @@
       ]
     },
     {
-      "id": "bc-13765",
-      "country": "PE",
+      "id": "bc-13735",
+      "country": "GB",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -1321,6 +1132,17 @@
       ]
     },
     {
+      "id": "bc-13797",
+      "country": "OM",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "info:missing_contact_information",
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "bc-138",
       "country": "BD",
       "decision": "needs_review",
@@ -1328,6 +1150,34 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "bc-13801",
+      "country": "PH",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "bc-13802",
+      "country": "AE",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "bc-13811",
+      "country": "JP",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:missing_city"
       ]
     },
     {
@@ -1418,16 +1268,6 @@
       ]
     },
     {
-      "id": "bc-292",
-      "country": "AE",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-295",
       "country": "AE",
       "decision": "needs_review",
@@ -1453,16 +1293,6 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-322",
-      "country": "QA",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city"
       ]
     },
     {
@@ -1506,6 +1336,16 @@
       ]
     },
     {
+      "id": "bc-3301",
+      "country": "GB",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:legacy_city",
+        "warning:location_not_verified"
+      ]
+    },
+    {
       "id": "bc-3303",
       "country": "GB",
       "decision": "needs_review",
@@ -1532,16 +1372,6 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-3312",
-      "country": "GB",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city"
       ]
     },
     {
@@ -1584,6 +1414,16 @@
     {
       "id": "bc-3361",
       "country": "BW",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:legacy_city",
+        "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "bc-3370",
+      "country": "MU",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -1649,16 +1489,6 @@
       ]
     },
     {
-      "id": "bc-3418",
-      "country": "CM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-3420",
       "country": "CM",
       "decision": "needs_review",
@@ -1684,15 +1514,6 @@
       "pinnable": true,
       "issues": [
         "warning:missing_city"
-      ]
-    },
-    {
-      "id": "bc-403",
-      "country": "EG",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
       ]
     },
     {
@@ -1782,16 +1603,6 @@
       ]
     },
     {
-      "id": "bc-5489",
-      "country": "VN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-5495",
       "country": "AE",
       "decision": "needs_review",
@@ -1831,16 +1642,6 @@
       ]
     },
     {
-      "id": "bc-5577",
-      "country": "NG",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-57",
       "country": "CY",
       "decision": "needs_review",
@@ -1866,6 +1667,16 @@
       "pinnable": true,
       "issues": [
         "warning:legacy_city"
+      ]
+    },
+    {
+      "id": "bc-59",
+      "country": "CY",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
@@ -1946,16 +1757,6 @@
       ]
     },
     {
-      "id": "bc-707",
-      "country": "VN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-716",
       "country": "NP",
       "decision": "needs_review",
@@ -2000,6 +1801,15 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "bc-7665",
+      "country": "UZ",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:legacy_city"
       ]
     },
     {
@@ -2118,43 +1928,13 @@
       ]
     },
     {
-      "id": "beijing-foreign-studies-university",
+      "id": "beijing-normal-hong-kong-baptist-university-bnbu",
       "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "beijing-institute-of-technology",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "beijing-language-and-culture-university",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bhatinda",
-      "country": "IN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
@@ -2164,46 +1944,6 @@
       "pinnable": true,
       "issues": [
         "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "british-council-beijing",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "british-council-beijing-cbd-venue",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "british-council-beijing-chivast-education-international-chongwenmen",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "british-council-shanghai",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
       ]
     },
     {
@@ -2217,23 +1957,21 @@
       ]
     },
     {
-      "id": "cambridge-english-languages-juvecampus-city",
+      "id": "cambridge-english-languages-gmbh-st-gallen",
       "country": "CH",
       "decision": "needs_review",
-      "pinnable": false,
+      "pinnable": true,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:pending_duplicate_candidate"
       ]
     },
     {
-      "id": "capital-normal-university",
-      "country": "CN",
+      "id": "cambridge-english-languages-pb-selt",
+      "country": "CH",
       "decision": "needs_review",
-      "pinnable": false,
+      "pinnable": true,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:pending_duplicate_candidate"
       ]
     },
     {
@@ -2272,16 +2010,6 @@
       "issues": [
         "warning:location_not_verified",
         "warning:missing_city"
-      ]
-    },
-    {
-      "id": "dalian-education-university",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
       ]
     },
     {
@@ -2363,28 +2091,6 @@
       ]
     },
     {
-      "id": "edu-action-tashkent-ielts-zone",
-      "country": "UZ",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified",
-        "warning:pending_duplicate_candidate"
-      ]
-    },
-    {
-      "id": "edu-action-tashkent-inha",
-      "country": "UZ",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city",
-        "warning:pending_duplicate_candidate"
-      ]
-    },
-    {
       "id": "edu-action-tashkent-tashkent-inter-nation-school",
       "country": "UZ",
       "decision": "needs_review",
@@ -2405,11 +2111,31 @@
       ]
     },
     {
+      "id": "els-boston-ma",
+      "country": "US",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified"
+      ]
+    },
+    {
       "id": "els-language-centers-st-petersburg-fl",
       "country": "US",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
+        "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "els-san-francisco",
+      "country": "US",
+      "decision": "quarantined",
+      "pinnable": false,
+      "issues": [
+        "error:no_published_price",
+        "info:missing_contact_information",
         "warning:location_not_verified"
       ]
     },
@@ -2443,91 +2169,32 @@
       ]
     },
     {
-      "id": "fujian-provincial-education-association-for-international-exchange",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "guangdong-industry-polytechnic-university",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "guangdong-university-of-foreign-studies",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "harbin-engineering-university-ielts-on-computer-test-centre-songbei",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "hawthorn-english-language-centre-muscat",
+      "id": "hawthorn-muscat-english-language-center-hawthorn-sur",
       "country": "OM",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
-        "warning:legacy_city"
+        "warning:missing_city"
       ]
     },
     {
-      "id": "hawthorn-english-language-centre-muscat-sohar-institute-for-management-tech",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "hawthorn-english-language-centre-sur",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "hebei-university-of-technology-hongqiao-campus",
+      "id": "hebei-university-of-technology-hongqiao-north-campus",
       "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
-      "id": "heilongjiang-university",
+      "id": "hebei-vocational-university-of-industry-and-technology-xinshi-campus",
       "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
@@ -2560,13 +2227,12 @@
       ]
     },
     {
-      "id": "idp-chandigarh-sector-34-speaking",
-      "country": "IN",
-      "decision": "needs_review",
-      "pinnable": false,
+      "id": "idp-canada-test-centre-vancouver-test-room",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "info:missing_contact_information"
       ]
     },
     {
@@ -2580,16 +2246,6 @@
     },
     {
       "id": "idp-education-india-bhubaneswar-kharvela-nagar",
-      "country": "IN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "idp-education-india-chandigarh",
       "country": "IN",
       "decision": "needs_review",
       "pinnable": false,
@@ -2638,12 +2294,30 @@
       ]
     },
     {
+      "id": "idp-education-limited-cebu",
+      "country": "PH",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:pending_duplicate_candidate"
+      ]
+    },
+    {
       "id": "idp-education-limited-eg-academy-pampanga",
       "country": "PH",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
         "warning:legacy_city"
+      ]
+    },
+    {
+      "id": "idp-education-limited-idp-cebu",
+      "country": "PH",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:pending_duplicate_candidate"
       ]
     },
     {
@@ -2656,13 +2330,12 @@
       ]
     },
     {
-      "id": "idp-education-limited-mccare-global-consulting-iloilo",
-      "country": "PH",
-      "decision": "needs_review",
-      "pinnable": false,
+      "id": "idp-education-markham-test-room",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
       "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city"
+        "info:missing_contact_information"
       ]
     },
     {
@@ -2696,32 +2369,12 @@
       ]
     },
     {
-      "id": "idp-ielts-abu-dhabi-idp-education",
-      "country": "AE",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "idp-ielts-abu-dhabi-ielts-life-skills",
       "country": "AE",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
         "warning:missing_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-abu-dhabi-ienglish-language-institute",
-      "country": "AE",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
       ]
     },
     {
@@ -2792,13 +2445,22 @@
       ]
     },
     {
-      "id": "idp-ielts-bangladesh-chattogram-penston-english-institute",
+      "id": "idp-ielts-bangladesh-chattagram-penston-english-institute",
       "country": "BD",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "idp-ielts-bangladesh-gulshan-idp-office",
+      "country": "BD",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:missing_city"
       ]
     },
     {
@@ -2829,7 +2491,7 @@
       ]
     },
     {
-      "id": "idp-ielts-bangladesh-rajshahi-mentors-international-grammar-school",
+      "id": "idp-ielts-bangladesh-uttara-pie-education",
       "country": "BD",
       "decision": "needs_review",
       "pinnable": false,
@@ -2849,6 +2511,51 @@
     },
     {
       "id": "idp-ielts-canada-anderson-college-brampton",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
+      "issues": [
+        "info:missing_contact_information"
+      ]
+    },
+    {
+      "id": "idp-ielts-canada-anderson-college-north-york",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
+      "issues": [
+        "info:missing_contact_information"
+      ]
+    },
+    {
+      "id": "idp-ielts-canada-brampton",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
+      "issues": [
+        "info:missing_contact_information"
+      ]
+    },
+    {
+      "id": "idp-ielts-canada-british-oxford-consultants-inc",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
+      "issues": [
+        "info:missing_contact_information"
+      ]
+    },
+    {
+      "id": "idp-ielts-canada-burnaby",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
+      "issues": [
+        "info:missing_contact_information"
+      ]
+    },
+    {
+      "id": "idp-ielts-canada-canadian-college-for-higher-studies",
       "country": "CA",
       "decision": "ready",
       "pinnable": true,
@@ -2885,6 +2592,15 @@
     },
     {
       "id": "idp-ielts-canada-cimt-college",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
+      "issues": [
+        "info:missing_contact_information"
+      ]
+    },
+    {
+      "id": "idp-ielts-canada-edmonton",
       "country": "CA",
       "decision": "ready",
       "pinnable": true,
@@ -2938,7 +2654,25 @@
       ]
     },
     {
+      "id": "idp-ielts-canada-surrey",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
+      "issues": [
+        "info:missing_contact_information"
+      ]
+    },
+    {
       "id": "idp-ielts-canada-techomatic-solutions-inc",
+      "country": "CA",
+      "decision": "ready",
+      "pinnable": true,
+      "issues": [
+        "info:missing_contact_information"
+      ]
+    },
+    {
+      "id": "idp-ielts-canada-toronto",
       "country": "CA",
       "decision": "ready",
       "pinnable": true,
@@ -3007,6 +2741,16 @@
       ]
     },
     {
+      "id": "idp-ielts-china-sanya-yazhou-bay",
+      "country": "CN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "idp-ielts-china-shanghai-xuhui",
       "country": "CN",
       "decision": "needs_review",
@@ -3014,6 +2758,35 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "idp-ielts-china-shenzhen-futian",
+      "country": "CN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "idp-ielts-china-shijiazhuang-changan",
+      "country": "CN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "idp-ielts-china-suzhou-wujiang",
+      "country": "CN",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:missing_city"
       ]
     },
     {
@@ -3037,17 +2810,46 @@
       ]
     },
     {
-      "id": "idp-ielts-dubai-al-rowwad-language-technology-centre",
-      "country": "AE",
+      "id": "idp-ielts-china-xian-yanta",
+      "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
-      "id": "idp-ielts-dubai-british-training-institute-sharjah",
+      "id": "idp-ielts-china-xuzhou-quanshan",
+      "country": "CN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "idp-ielts-china-zhengzhou-zhengdong",
+      "country": "CN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "idp-ielts-dubai-aafaq-center",
+      "country": "AE",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "idp-ielts-dubai-al-rowwad-language-technology-centre",
       "country": "AE",
       "decision": "needs_review",
       "pinnable": false,
@@ -3066,7 +2868,26 @@
       ]
     },
     {
+      "id": "idp-ielts-dubai-university-of-sharjah",
+      "country": "AE",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "idp-ielts-egypt-alexandria-egyptian-british-international-school",
+      "country": "EG",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "idp-ielts-egypt-alexandria-eslsca-university",
       "country": "EG",
       "decision": "needs_review",
       "pinnable": false,
@@ -3124,25 +2945,7 @@
       ]
     },
     {
-      "id": "idp-ielts-ghana-accra-wesley-towers",
-      "country": "GH",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
       "id": "idp-ielts-ghana-kumasi",
-      "country": "GH",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-ghana-kumasi-knust-impact-building",
       "country": "GH",
       "decision": "needs_review",
       "pinnable": true,
@@ -3191,6 +2994,16 @@
       ]
     },
     {
+      "id": "idp-ielts-kazakhstan-astana-sauran",
+      "country": "KZ",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "idp-ielts-kazakhstan-atyrau",
       "country": "KZ",
       "decision": "needs_review",
@@ -3221,12 +3034,31 @@
       ]
     },
     {
+      "id": "idp-ielts-kazakhstan-pavlodar",
+      "country": "KZ",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "idp-ielts-kazakhstan-uralsk",
       "country": "KZ",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
         "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "idp-ielts-kiribati-betio",
+      "country": "KI",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
         "warning:missing_city"
       ]
     },
@@ -3269,65 +3101,8 @@
       ]
     },
     {
-      "id": "idp-ielts-oman-code-academy",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-data-academy",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-eles-muscat",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-indian-school-al-wadi-al-kabir",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-khaleej-oman-institute-muscat",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-lingua-institute",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-liverpool-international-institute-muscat",
-      "country": "OM",
+      "id": "idp-ielts-nigeria-yaba",
+      "country": "NG",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -3336,44 +3111,7 @@
       ]
     },
     {
-      "id": "idp-ielts-oman-modern-gulf-institute",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-national-academy-of-management-and-tech",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-oman-dental-college",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-pakistan-school-muscat",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-university-of-technology-and-applied-sciences-ibra",
+      "id": "idp-ielts-oman-code-academy-al-khoud",
       "country": "OM",
       "decision": "needs_review",
       "pinnable": true,
@@ -3382,21 +3120,14 @@
       ]
     },
     {
-      "id": "idp-ielts-oman-university-of-technology-and-applied-sciences-muscat",
-      "country": "OM",
+      "id": "idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
+      "country": "PK",
       "decision": "needs_review",
-      "pinnable": true,
+      "pinnable": false,
       "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-oman-university-of-technology-and-applied-sciences-shinas",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
+        "warning:legacy_city",
+        "warning:location_not_verified",
+        "warning:pending_duplicate_candidate"
       ]
     },
     {
@@ -3414,18 +3145,7 @@
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
-        "warning:legacy_city",
-        "warning:pending_duplicate_candidate"
-      ]
-    },
-    {
-      "id": "idp-ielts-philippines-bestabohol",
-      "country": "PH",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:missing_city",
-        "warning:pending_duplicate_candidate"
+        "warning:legacy_city"
       ]
     },
     {
@@ -3479,40 +3199,12 @@
       ]
     },
     {
-      "id": "idp-ielts-south-korea-seoul-gangnam",
-      "country": "KR",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
       "id": "idp-ielts-sri-lanka-british-college-of-education-jaffna",
       "country": "LK",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
         "warning:missing_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-test-centre-mong-kok",
-      "country": "HK",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-thailand-bangkok-assumption-college",
-      "country": "TH",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
       ]
     },
     {
@@ -3562,16 +3254,6 @@
       "pinnable": true,
       "issues": [
         "warning:missing_city"
-      ]
-    },
-    {
-      "id": "idp-ielts-victoria-island",
-      "country": "NG",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
       ]
     },
     {
@@ -3774,38 +3456,6 @@
       ]
     },
     {
-      "id": "ielts-usa-lincoln-ne",
-      "country": "US",
-      "decision": "quarantined",
-      "pinnable": false,
-      "issues": [
-        "error:no_published_price",
-        "info:missing_contact_information",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "ielts-usa-new-orleans-la",
-      "country": "US",
-      "decision": "quarantined",
-      "pinnable": false,
-      "issues": [
-        "error:no_published_price",
-        "info:missing_contact_information",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "inner-mongolia-normal-university",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "international-house-bogota-cali",
       "country": "CO",
       "decision": "needs_review",
@@ -3826,56 +3476,17 @@
       ]
     },
     {
-      "id": "international-house-mexico-hipodromo-condesa",
-      "country": "MX",
+      "id": "international-house-rome-universita-lumsa",
+      "country": "IT",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
-        "warning:pending_duplicate_candidate"
-      ]
-    },
-    {
-      "id": "international-house-mexico-ukvi-ls-hipodromo-condesa",
-      "country": "MX",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:pending_duplicate_candidate"
-      ]
-    },
-    {
-      "id": "international-school-of-dongguan",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "jiangsu-communication-and-media-school-jsbc-gulou-litchi-plaza",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:missing_city"
       ]
     },
     {
       "id": "jiangsu-university",
       "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "khanna",
-      "country": "IN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -3893,25 +3504,6 @@
       ]
     },
     {
-      "id": "liaoning-university",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "life-skills-a1b1-idp-karachi-official-main-centre-speaking-and-listening-test",
-      "country": "PK",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:missing_city"
-      ]
-    },
-    {
       "id": "masterclass-academy-of-language-rotterdam",
       "country": "NL",
       "decision": "needs_review",
@@ -3921,108 +3513,8 @@
       ]
     },
     {
-      "id": "mehsana",
-      "country": "IN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "mod-cd-ielts-abuja-test-room",
-      "country": "NG",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "mod-education-nigeria-makurdi",
-      "country": "NG",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "mod-education-nigeria-ogudu",
-      "country": "NG",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "mod-education-nigeria-owerri",
-      "country": "NG",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "mod-education-uyo",
-      "country": "NG",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city"
-      ]
-    },
-    {
-      "id": "mod-ielts-victoria-island",
-      "country": "NG",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "muscat-training-institute-capital-academy",
-      "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "muscat-training-institute-muscat-university-building",
       "country": "OM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "nanjing-university-of-aeronautics-and-astronautics",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "nanjing-university-of-information-science-and-technology",
-      "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -4037,16 +3529,6 @@
       "pinnable": true,
       "issues": [
         "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "ningbo-huamao-foreign-language-school",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
       ]
     },
     {
@@ -4099,26 +3581,7 @@
       ]
     },
     {
-      "id": "renmin-university-of-china",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "saudi-british-centre-alkhobar",
-      "country": "SA",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "saudi-british-centre-tabuk-paper-based",
       "country": "SA",
       "decision": "needs_review",
       "pinnable": true,
@@ -4136,47 +3599,47 @@
       ]
     },
     {
-      "id": "shaanxi-normal-university",
+      "id": "shaanxi-normal-university-changan-campus",
       "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
-      "id": "shandong-university",
+      "id": "shanghai-polytechnic-university-jingan-campus",
       "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "shanghai-ocean-university",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "shanghai-university",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
       "id": "shanghai-university-of-finance-and-economics-jinian-road-campus",
+      "country": "CN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:legacy_city",
+        "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "shanghai-university-of-political-science-and-law",
+      "country": "CN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:legacy_city",
+        "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "shanxi-university-of-finance-and-economics",
       "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
@@ -4196,37 +3659,18 @@
       ]
     },
     {
-      "id": "soochow-university",
+      "id": "shenzhen-university-yuehai-campus",
       "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "south-china-university-of-technology",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
       "id": "strive-education-in-sabah-al-salem",
       "country": "KW",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "taipei-computer-association-b1-no-2-sec-3-bade-rd",
-      "country": "TW",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
@@ -4263,13 +3707,12 @@
       ]
     },
     {
-      "id": "uniabroad-kenya-the-eldoret-national-polytechnic",
+      "id": "uniabroad-kenya-nakuru",
       "country": "KE",
       "decision": "needs_review",
-      "pinnable": false,
+      "pinnable": true,
       "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:missing_city"
       ]
     },
     {
@@ -4282,43 +3725,6 @@
       ]
     },
     {
-      "id": "university-of-electronic-science-and-technology-of-china",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "university-of-mustansiriyah",
-      "country": "IQ",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
-      ]
-    },
-    {
-      "id": "vijayawada",
-      "country": "IN",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:pending_duplicate_candidate"
-      ]
-    },
-    {
-      "id": "vijaywada",
-      "country": "IN",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:pending_duplicate_candidate"
-      ]
-    },
-    {
       "id": "wintec-centre-for-languages-hamilton",
       "country": "NZ",
       "decision": "needs_review",
@@ -4328,27 +3734,7 @@
       ]
     },
     {
-      "id": "wuhan-new-world-centre",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "wuhan-university-shenzhen-institute",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "wuxi-open-university",
       "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
@@ -4368,27 +3754,7 @@
       ]
     },
     {
-      "id": "zhejiang-education-examinations-authority",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "zhejiang-education-examinations-authority-wenzhou",
-      "country": "CN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "zhejiang-university-of-science-and-technology",
       "country": "CN",
       "decision": "needs_review",
       "pinnable": false,
@@ -4401,15 +3767,15 @@
   "unresolvedSourceSlugs": [],
   "byCountry": {
     "AE": {
-      "centres": 53,
-      "ready": 31,
-      "needsReview": 22,
+      "centres": 56,
+      "ready": 36,
+      "needsReview": 20,
       "quarantined": 0,
-      "nonPinnable": 13,
+      "nonPinnable": 8,
       "issues": {
-        "legacy_city": 20,
-        "location_not_verified": 13,
-        "missing_city": 2
+        "legacy_city": 15,
+        "location_not_verified": 8,
+        "missing_city": 5
       }
     },
     "AL": {
@@ -4450,19 +3816,19 @@
       "issues": {}
     },
     "AU": {
-      "centres": 25,
-      "ready": 23,
-      "needsReview": 2,
+      "centres": 18,
+      "ready": 17,
+      "needsReview": 1,
       "quarantined": 0,
-      "nonPinnable": 2,
+      "nonPinnable": 1,
       "issues": {
-        "legacy_city": 2,
-        "location_not_verified": 2
+        "legacy_city": 1,
+        "location_not_verified": 1
       }
     },
     "AZ": {
-      "centres": 3,
-      "ready": 1,
+      "centres": 4,
+      "ready": 2,
       "needsReview": 2,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -4481,13 +3847,14 @@
     },
     "BD": {
       "centres": 40,
-      "ready": 33,
-      "needsReview": 7,
+      "ready": 32,
+      "needsReview": 8,
       "quarantined": 0,
       "nonPinnable": 3,
       "issues": {
-        "legacy_city": 7,
-        "location_not_verified": 3
+        "legacy_city": 6,
+        "location_not_verified": 3,
+        "missing_city": 2
       }
     },
     "BE": {
@@ -4521,15 +3888,12 @@
       }
     },
     "BN": {
-      "centres": 2,
+      "centres": 1,
       "ready": 1,
-      "needsReview": 1,
+      "needsReview": 0,
       "quarantined": 0,
-      "nonPinnable": 1,
-      "issues": {
-        "legacy_city": 1,
-        "location_not_verified": 1
-      }
+      "nonPinnable": 0,
+      "issues": {}
     },
     "BR": {
       "centres": 18,
@@ -4544,8 +3908,8 @@
       }
     },
     "BT": {
-      "centres": 2,
-      "ready": 2,
+      "centres": 1,
+      "ready": 1,
       "needsReview": 0,
       "quarantined": 0,
       "nonPinnable": 0,
@@ -4563,25 +3927,24 @@
       }
     },
     "CA": {
-      "centres": 145,
-      "ready": 144,
-      "needsReview": 1,
+      "centres": 151,
+      "ready": 149,
+      "needsReview": 2,
       "quarantined": 0,
-      "nonPinnable": 1,
+      "nonPinnable": 2,
       "issues": {
-        "location_not_verified": 1,
-        "missing_contact_information": 13
+        "location_not_verified": 2,
+        "missing_contact_information": 23
       }
     },
     "CH": {
-      "centres": 11,
+      "centres": 12,
       "ready": 10,
-      "needsReview": 1,
+      "needsReview": 2,
       "quarantined": 0,
-      "nonPinnable": 1,
+      "nonPinnable": 0,
       "issues": {
-        "legacy_city": 1,
-        "location_not_verified": 1
+        "pending_duplicate_candidate": 2
       }
     },
     "CI": {
@@ -4593,8 +3956,8 @@
       "issues": {}
     },
     "CL": {
-      "centres": 3,
-      "ready": 2,
+      "centres": 4,
+      "ready": 3,
       "needsReview": 1,
       "quarantined": 0,
       "nonPinnable": 0,
@@ -4604,46 +3967,56 @@
     },
     "CM": {
       "centres": 3,
-      "ready": 1,
-      "needsReview": 2,
-      "quarantined": 0,
-      "nonPinnable": 2,
-      "issues": {
-        "legacy_city": 2,
-        "location_not_verified": 2
-      }
-    },
-    "CN": {
-      "centres": 110,
-      "ready": 57,
-      "needsReview": 53,
-      "quarantined": 0,
-      "nonPinnable": 53,
-      "issues": {
-        "legacy_city": 53,
-        "location_not_verified": 53
-      }
-    },
-    "CO": {
-      "centres": 16,
-      "ready": 14,
-      "needsReview": 2,
-      "quarantined": 0,
-      "nonPinnable": 1,
-      "issues": {
-        "legacy_city": 2,
-        "location_not_verified": 1
-      }
-    },
-    "CY": {
-      "centres": 11,
-      "ready": 10,
+      "ready": 2,
       "needsReview": 1,
       "quarantined": 0,
       "nonPinnable": 1,
       "issues": {
         "legacy_city": 1,
         "location_not_verified": 1
+      }
+    },
+    "CN": {
+      "centres": 62,
+      "ready": 28,
+      "needsReview": 34,
+      "quarantined": 0,
+      "nonPinnable": 33,
+      "issues": {
+        "legacy_city": 21,
+        "location_not_verified": 33,
+        "missing_city": 13
+      }
+    },
+    "CO": {
+      "centres": 15,
+      "ready": 13,
+      "needsReview": 2,
+      "quarantined": 0,
+      "nonPinnable": 1,
+      "issues": {
+        "legacy_city": 2,
+        "location_not_verified": 1
+      }
+    },
+    "CR": {
+      "centres": 1,
+      "ready": 1,
+      "needsReview": 0,
+      "quarantined": 0,
+      "nonPinnable": 0,
+      "issues": {}
+    },
+    "CY": {
+      "centres": 12,
+      "ready": 10,
+      "needsReview": 2,
+      "quarantined": 0,
+      "nonPinnable": 2,
+      "issues": {
+        "legacy_city": 1,
+        "location_not_verified": 2,
+        "missing_city": 1
       }
     },
     "CZ": {
@@ -4702,21 +4075,21 @@
       "issues": {}
     },
     "EG": {
-      "centres": 21,
-      "ready": 12,
+      "centres": 22,
+      "ready": 13,
       "needsReview": 9,
       "quarantined": 0,
-      "nonPinnable": 6,
+      "nonPinnable": 7,
       "issues": {
-        "legacy_city": 7,
-        "location_not_verified": 6,
-        "missing_city": 2,
+        "legacy_city": 6,
+        "location_not_verified": 7,
+        "missing_city": 3,
         "missing_contact_information": 1
       }
     },
     "ES": {
-      "centres": 21,
-      "ready": 18,
+      "centres": 22,
+      "ready": 19,
       "needsReview": 3,
       "quarantined": 0,
       "nonPinnable": 0,
@@ -4750,8 +4123,8 @@
       "issues": {}
     },
     "FR": {
-      "centres": 10,
-      "ready": 9,
+      "centres": 11,
+      "ready": 10,
       "needsReview": 1,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -4761,14 +4134,15 @@
       }
     },
     "GB": {
-      "centres": 59,
-      "ready": 41,
+      "centres": 61,
+      "ready": 43,
       "needsReview": 18,
       "quarantined": 0,
       "nonPinnable": 10,
       "issues": {
+        "legacy_city": 1,
         "location_not_verified": 10,
-        "missing_city": 18,
+        "missing_city": 17,
         "missing_contact_information": 1
       }
     },
@@ -4792,13 +4166,13 @@
       "issues": {}
     },
     "GH": {
-      "centres": 9,
+      "centres": 7,
       "ready": 4,
-      "needsReview": 5,
+      "needsReview": 3,
       "quarantined": 0,
       "nonPinnable": 1,
       "issues": {
-        "legacy_city": 5,
+        "legacy_city": 3,
         "location_not_verified": 1
       }
     },
@@ -4811,8 +4185,8 @@
       "issues": {}
     },
     "GR": {
-      "centres": 6,
-      "ready": 4,
+      "centres": 7,
+      "ready": 5,
       "needsReview": 2,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -4823,26 +4197,27 @@
       }
     },
     "HK": {
-      "centres": 5,
+      "centres": 6,
       "ready": 0,
-      "needsReview": 5,
+      "needsReview": 6,
       "quarantined": 0,
-      "nonPinnable": 0,
+      "nonPinnable": 1,
       "issues": {
-        "legacy_city": 3,
-        "missing_city": 2
+        "legacy_city": 2,
+        "location_not_verified": 1,
+        "missing_city": 4
       }
     },
     "HR": {
-      "centres": 2,
-      "ready": 1,
+      "centres": 1,
+      "ready": 0,
       "needsReview": 1,
       "quarantined": 0,
       "nonPinnable": 1,
       "issues": {
         "legacy_city": 1,
         "location_not_verified": 1,
-        "missing_contact_information": 2
+        "missing_contact_information": 1
       }
     },
     "HU": {
@@ -4887,38 +4262,38 @@
       }
     },
     "IN": {
-      "centres": 121,
-      "ready": 106,
-      "needsReview": 15,
-      "quarantined": 0,
-      "nonPinnable": 11,
-      "issues": {
-        "legacy_city": 11,
-        "location_not_verified": 11,
-        "pending_duplicate_candidate": 4
-      }
-    },
-    "IQ": {
-      "centres": 8,
-      "ready": 3,
-      "needsReview": 5,
+      "centres": 54,
+      "ready": 48,
+      "needsReview": 6,
       "quarantined": 0,
       "nonPinnable": 4,
       "issues": {
-        "legacy_city": 5,
-        "location_not_verified": 4
+        "legacy_city": 4,
+        "location_not_verified": 4,
+        "pending_duplicate_candidate": 2
+      }
+    },
+    "IQ": {
+      "centres": 6,
+      "ready": 3,
+      "needsReview": 3,
+      "quarantined": 0,
+      "nonPinnable": 3,
+      "issues": {
+        "legacy_city": 3,
+        "location_not_verified": 3
       }
     },
     "IT": {
-      "centres": 44,
+      "centres": 45,
       "ready": 41,
-      "needsReview": 3,
+      "needsReview": 4,
       "quarantined": 0,
       "nonPinnable": 2,
       "issues": {
         "legacy_city": 2,
         "location_not_verified": 2,
-        "missing_city": 1
+        "missing_city": 2
       }
     },
     "JE": {
@@ -4952,14 +4327,15 @@
       }
     },
     "JP": {
-      "centres": 12,
-      "ready": 10,
-      "needsReview": 2,
+      "centres": 14,
+      "ready": 11,
+      "needsReview": 3,
       "quarantined": 0,
       "nonPinnable": 2,
       "issues": {
         "legacy_city": 2,
-        "location_not_verified": 2
+        "location_not_verified": 2,
+        "missing_city": 1
       }
     },
     "KE": {
@@ -4967,21 +4343,22 @@
       "ready": 8,
       "needsReview": 2,
       "quarantined": 0,
-      "nonPinnable": 1,
+      "nonPinnable": 0,
       "issues": {
-        "legacy_city": 2,
-        "location_not_verified": 1
+        "legacy_city": 1,
+        "missing_city": 1
       }
     },
     "KG": {
-      "centres": 2,
+      "centres": 3,
       "ready": 0,
-      "needsReview": 2,
+      "needsReview": 3,
       "quarantined": 0,
-      "nonPinnable": 2,
+      "nonPinnable": 3,
       "issues": {
         "legacy_city": 2,
-        "location_not_verified": 2
+        "location_not_verified": 3,
+        "missing_city": 1
       }
     },
     "KH": {
@@ -4992,16 +4369,25 @@
       "nonPinnable": 0,
       "issues": {}
     },
+    "KI": {
+      "centres": 1,
+      "ready": 0,
+      "needsReview": 1,
+      "quarantined": 0,
+      "nonPinnable": 0,
+      "issues": {
+        "missing_city": 1
+      }
+    },
     "KR": {
       "centres": 19,
-      "ready": 15,
-      "needsReview": 4,
+      "ready": 17,
+      "needsReview": 2,
       "quarantined": 0,
-      "nonPinnable": 2,
+      "nonPinnable": 1,
       "issues": {
-        "legacy_city": 3,
-        "location_not_verified": 2,
-        "missing_city": 1
+        "legacy_city": 2,
+        "location_not_verified": 1
       }
     },
     "KW": {
@@ -5016,15 +4402,15 @@
       }
     },
     "KZ": {
-      "centres": 28,
-      "ready": 14,
-      "needsReview": 14,
+      "centres": 31,
+      "ready": 15,
+      "needsReview": 16,
       "quarantined": 0,
-      "nonPinnable": 14,
+      "nonPinnable": 16,
       "issues": {
         "legacy_city": 12,
-        "location_not_verified": 14,
-        "missing_city": 2
+        "location_not_verified": 16,
+        "missing_city": 4
       }
     },
     "LA": {
@@ -5036,8 +4422,8 @@
       "issues": {}
     },
     "LB": {
-      "centres": 5,
-      "ready": 3,
+      "centres": 4,
+      "ready": 2,
       "needsReview": 2,
       "quarantined": 0,
       "nonPinnable": 0,
@@ -5046,8 +4432,8 @@
       }
     },
     "LK": {
-      "centres": 15,
-      "ready": 13,
+      "centres": 14,
+      "ready": 12,
       "needsReview": 2,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -5098,14 +4484,15 @@
       }
     },
     "MA": {
-      "centres": 9,
-      "ready": 4,
-      "needsReview": 5,
+      "centres": 10,
+      "ready": 3,
+      "needsReview": 7,
       "quarantined": 0,
-      "nonPinnable": 5,
+      "nonPinnable": 7,
       "issues": {
-        "legacy_city": 5,
-        "location_not_verified": 5
+        "legacy_city": 6,
+        "location_not_verified": 7,
+        "missing_city": 1
       }
     },
     "MD": {
@@ -5137,13 +4524,11 @@
     },
     "MK": {
       "centres": 1,
-      "ready": 0,
-      "needsReview": 1,
+      "ready": 1,
+      "needsReview": 0,
       "quarantined": 0,
-      "nonPinnable": 1,
+      "nonPinnable": 0,
       "issues": {
-        "legacy_city": 1,
-        "location_not_verified": 1,
         "missing_contact_information": 1
       }
     },
@@ -5158,14 +4543,14 @@
       }
     },
     "MN": {
-      "centres": 6,
-      "ready": 3,
-      "needsReview": 3,
+      "centres": 5,
+      "ready": 4,
+      "needsReview": 1,
       "quarantined": 0,
-      "nonPinnable": 3,
+      "nonPinnable": 1,
       "issues": {
-        "legacy_city": 3,
-        "location_not_verified": 3
+        "legacy_city": 1,
+        "location_not_verified": 1
       }
     },
     "MO": {
@@ -5190,11 +4575,14 @@
     },
     "MU": {
       "centres": 3,
-      "ready": 3,
-      "needsReview": 0,
+      "ready": 2,
+      "needsReview": 1,
       "quarantined": 0,
-      "nonPinnable": 0,
-      "issues": {}
+      "nonPinnable": 1,
+      "issues": {
+        "legacy_city": 1,
+        "location_not_verified": 1
+      }
     },
     "MV": {
       "centres": 1,
@@ -5216,15 +4604,14 @@
       }
     },
     "MX": {
-      "centres": 27,
-      "ready": 21,
-      "needsReview": 6,
+      "centres": 28,
+      "ready": 24,
+      "needsReview": 4,
       "quarantined": 0,
       "nonPinnable": 4,
       "issues": {
         "legacy_city": 4,
-        "location_not_verified": 4,
-        "pending_duplicate_candidate": 2
+        "location_not_verified": 4
       }
     },
     "MY": {
@@ -5265,20 +4652,20 @@
       "issues": {}
     },
     "NG": {
-      "centres": 51,
-      "ready": 38,
-      "needsReview": 13,
+      "centres": 31,
+      "ready": 25,
+      "needsReview": 6,
       "quarantined": 0,
-      "nonPinnable": 13,
+      "nonPinnable": 6,
       "issues": {
-        "legacy_city": 11,
-        "location_not_verified": 13,
+        "legacy_city": 4,
+        "location_not_verified": 6,
         "missing_city": 2
       }
     },
     "NL": {
-      "centres": 12,
-      "ready": 9,
+      "centres": 14,
+      "ready": 11,
       "needsReview": 3,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -5296,8 +4683,8 @@
       "issues": {}
     },
     "NP": {
-      "centres": 14,
-      "ready": 11,
+      "centres": 17,
+      "ready": 14,
       "needsReview": 3,
       "quarantined": 0,
       "nonPinnable": 3,
@@ -5319,28 +4706,27 @@
       }
     },
     "OM": {
-      "centres": 40,
-      "ready": 6,
-      "needsReview": 34,
+      "centres": 20,
+      "ready": 5,
+      "needsReview": 15,
       "quarantined": 0,
-      "nonPinnable": 22,
+      "nonPinnable": 12,
       "issues": {
-        "legacy_city": 30,
-        "location_not_verified": 22,
-        "missing_city": 4,
-        "missing_contact_information": 7
+        "legacy_city": 9,
+        "location_not_verified": 12,
+        "missing_city": 6,
+        "missing_contact_information": 4
       }
     },
     "PE": {
-      "centres": 7,
+      "centres": 6,
       "ready": 5,
-      "needsReview": 2,
+      "needsReview": 1,
       "quarantined": 0,
-      "nonPinnable": 2,
+      "nonPinnable": 1,
       "issues": {
         "legacy_city": 1,
-        "location_not_verified": 2,
-        "missing_city": 1
+        "location_not_verified": 1
       }
     },
     "PF": {
@@ -5360,28 +4746,28 @@
       "issues": {}
     },
     "PH": {
-      "centres": 43,
+      "centres": 45,
       "ready": 37,
-      "needsReview": 6,
+      "needsReview": 8,
       "quarantined": 0,
-      "nonPinnable": 1,
+      "nonPinnable": 2,
       "issues": {
         "legacy_city": 3,
-        "location_not_verified": 1,
+        "location_not_verified": 2,
         "missing_city": 3,
         "pending_duplicate_candidate": 2
       }
     },
     "PK": {
-      "centres": 60,
-      "ready": 42,
+      "centres": 63,
+      "ready": 45,
       "needsReview": 18,
       "quarantined": 0,
       "nonPinnable": 10,
       "issues": {
-        "legacy_city": 10,
+        "legacy_city": 11,
         "location_not_verified": 10,
-        "missing_city": 8,
+        "missing_city": 6,
         "missing_contact_information": 1,
         "pending_duplicate_candidate": 2
       }
@@ -5406,23 +4792,23 @@
       }
     },
     "PT": {
-      "centres": 8,
-      "ready": 8,
+      "centres": 9,
+      "ready": 9,
       "needsReview": 0,
       "quarantined": 0,
       "nonPinnable": 0,
       "issues": {}
     },
     "QA": {
-      "centres": 9,
+      "centres": 8,
       "ready": 6,
-      "needsReview": 3,
+      "needsReview": 2,
       "quarantined": 0,
-      "nonPinnable": 2,
+      "nonPinnable": 1,
       "issues": {
         "legacy_city": 1,
-        "location_not_verified": 2,
-        "missing_city": 2
+        "location_not_verified": 1,
+        "missing_city": 1
       }
     },
     "RO": {
@@ -5434,8 +4820,8 @@
       "issues": {}
     },
     "RS": {
-      "centres": 3,
-      "ready": 2,
+      "centres": 4,
+      "ready": 3,
       "needsReview": 1,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -5453,13 +4839,13 @@
       "issues": {}
     },
     "SA": {
-      "centres": 34,
+      "centres": 33,
       "ready": 19,
-      "needsReview": 15,
+      "needsReview": 14,
       "quarantined": 0,
       "nonPinnable": 13,
       "issues": {
-        "legacy_city": 14,
+        "legacy_city": 13,
         "location_not_verified": 12,
         "missing_city": 1,
         "missing_location": 1
@@ -5495,13 +4881,23 @@
       }
     },
     "SG": {
-      "centres": 4,
-      "ready": 3,
+      "centres": 5,
+      "ready": 4,
       "needsReview": 1,
       "quarantined": 0,
       "nonPinnable": 0,
       "issues": {
         "legacy_city": 1
+      }
+    },
+    "SI": {
+      "centres": 1,
+      "ready": 1,
+      "needsReview": 0,
+      "quarantined": 0,
+      "nonPinnable": 0,
+      "issues": {
+        "missing_contact_information": 1
       }
     },
     "SK": {
@@ -5533,14 +4929,6 @@
         "legacy_city": 1
       }
     },
-    "SY": {
-      "centres": 1,
-      "ready": 1,
-      "needsReview": 0,
-      "quarantined": 0,
-      "nonPinnable": 0,
-      "issues": {}
-    },
     "TG": {
       "centres": 1,
       "ready": 0,
@@ -5553,14 +4941,14 @@
       }
     },
     "TH": {
-      "centres": 41,
-      "ready": 33,
-      "needsReview": 8,
+      "centres": 40,
+      "ready": 34,
+      "needsReview": 6,
       "quarantined": 0,
-      "nonPinnable": 8,
+      "nonPinnable": 6,
       "issues": {
-        "legacy_city": 7,
-        "location_not_verified": 8,
+        "legacy_city": 5,
+        "location_not_verified": 6,
         "missing_city": 1
       }
     },
@@ -5581,15 +4969,14 @@
       "issues": {}
     },
     "TN": {
-      "centres": 5,
+      "centres": 4,
       "ready": 1,
-      "needsReview": 4,
+      "needsReview": 3,
       "quarantined": 0,
-      "nonPinnable": 4,
+      "nonPinnable": 3,
       "issues": {
         "legacy_city": 3,
-        "location_not_verified": 4,
-        "missing_city": 1
+        "location_not_verified": 3
       }
     },
     "TO": {
@@ -5601,8 +4988,8 @@
       "issues": {}
     },
     "TR": {
-      "centres": 24,
-      "ready": 20,
+      "centres": 28,
+      "ready": 24,
       "needsReview": 4,
       "quarantined": 0,
       "nonPinnable": 3,
@@ -5620,13 +5007,12 @@
       "issues": {}
     },
     "TW": {
-      "centres": 14,
-      "ready": 13,
-      "needsReview": 1,
+      "centres": 10,
+      "ready": 10,
+      "needsReview": 0,
       "quarantined": 0,
       "nonPinnable": 0,
       "issues": {
-        "legacy_city": 1,
         "missing_contact_information": 1
       }
     },
@@ -5651,15 +5037,15 @@
       }
     },
     "US": {
-      "centres": 29,
-      "ready": 23,
-      "needsReview": 1,
-      "quarantined": 5,
+      "centres": 27,
+      "ready": 21,
+      "needsReview": 2,
+      "quarantined": 4,
       "nonPinnable": 6,
       "issues": {
         "location_not_verified": 6,
-        "missing_contact_information": 5,
-        "no_published_price": 5
+        "missing_contact_information": 4,
+        "no_published_price": 4
       }
     },
     "UY": {
@@ -5674,16 +5060,15 @@
       }
     },
     "UZ": {
-      "centres": 31,
+      "centres": 30,
       "ready": 15,
-      "needsReview": 16,
+      "needsReview": 15,
       "quarantined": 0,
-      "nonPinnable": 12,
+      "nonPinnable": 10,
       "issues": {
         "legacy_city": 13,
-        "location_not_verified": 12,
-        "missing_city": 3,
-        "pending_duplicate_candidate": 2
+        "location_not_verified": 10,
+        "missing_city": 2
       }
     },
     "VE": {
@@ -5695,14 +5080,14 @@
       "issues": {}
     },
     "VN": {
-      "centres": 61,
-      "ready": 40,
-      "needsReview": 21,
+      "centres": 62,
+      "ready": 51,
+      "needsReview": 11,
       "quarantined": 0,
-      "nonPinnable": 20,
+      "nonPinnable": 10,
       "issues": {
-        "legacy_city": 17,
-        "location_not_verified": 20,
+        "legacy_city": 7,
+        "location_not_verified": 10,
         "missing_city": 4
       }
     },
