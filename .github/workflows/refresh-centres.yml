@@ -24,7 +24,12 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # The crawl union is now ~2,000-2,500 pages, and fetching them alone takes
+    # 45-52 minutes at FETCH_CONCURRENCY 4 (~1.5 s/page aggregate); resolve,
+    # quality analysis and the site build add ~10-15 more. 60 minutes cut the
+    # 2026-10-26 and 2026-11-02 runs off mid-geocode. 120 leaves headroom
+    # without letting a genuinely hung run burn hours.
+    timeout-minutes: 120
 
     steps:
       - name: Checkout
