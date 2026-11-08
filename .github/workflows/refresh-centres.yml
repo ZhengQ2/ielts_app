@@ -170,8 +170,16 @@ jobs:
 
       # New geocode results are worth keeping even when no centre changed —
       # they are what stops the next run re-billing Google for the same address.
+      # That includes a run the safety gate blocked (write_blocked): the
+      # provider answers are still valid and paid for, and keeping them means
+      # the next run starts with them cached instead of exhausting its budget
+      # on the same lookups again. Any other failure (tests, crash, timeout)
+      # still skips this step, and the dataset itself is never committed on a
+      # blocked run.
       - name: Commit geocode cache only
-        if: steps.ingest.outputs.changed != 'true'
+        if: >-
+          (success() && steps.ingest.outputs.changed != 'true') ||
+          (failure() && steps.ingest.outputs.write_blocked == 'true')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

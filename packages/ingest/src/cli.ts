@@ -698,6 +698,13 @@ async function main(): Promise<void> {
     ...(opts.allowQualityRegression ? [] : qualityGateProblems),
   ];
   if (enforcedSafetyProblems.length) {
+    // Signal the workflow that this exit is a deliberate safety refusal, not a
+    // crash. The geocode cache was already saved after resolution; its entries
+    // are raw provider answers for addresses, independent of which centres the
+    // gate rejected, so CI keeps them instead of re-billing them next run.
+    if (process.env.GITHUB_OUTPUT) {
+      await fs.appendFile(process.env.GITHUB_OUTPUT, 'write_blocked=true\n', 'utf8');
+    }
     throw new Error(
       `Dataset write blocked by automated safety analysis:\n- ${enforcedSafetyProblems.join('\n- ')}` +
         '\nInspect the quality artifact. Confirmed systemic dataset and quality changes require their separate override flags; known-source failures cannot be overridden.',
