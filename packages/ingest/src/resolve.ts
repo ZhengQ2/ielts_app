@@ -29,7 +29,7 @@ import {
   toCandidates,
   type GeocodeProvider,
 } from './geocode.ts';
-import { streetLine } from './address.ts';
+import { addressesCosmeticallyEqual, streetLine } from './address.ts';
 
 const SOURCE_NAME = 'IELTS.org';
 
@@ -100,7 +100,8 @@ export async function resolveCluster(
   const isPublishable = hasPricedOffering(offerings) || oneSkillRetakeOnly;
   const confidence = scoreConfidence(canonical, cluster, offerings.length, geo);
   const localizations =
-    options.previous?.address.raw === canonical.address.raw &&
+    options.previous &&
+    addressesCosmeticallyEqual(options.previous.address.raw, canonical.address.raw) &&
     sameCoordinate(options.previous.geo, geo)
       ? options.previous.localizations
       : undefined;
@@ -284,10 +285,15 @@ async function resolveLocation(
       postcode: null,
     };
   }
+  // A verified pin survives a cosmetic re-publication of the same address
+  // ("Ave" → "Avenue"). Without this, such an edit changes every geocode cache
+  // key, forces paid re-verification, and leaves the centre unpinned whenever
+  // the run's provider budget is exhausted. Any substantive change (number,
+  // postcode, suite, street, city) still goes through full resolution.
   const reusablePrior =
     !options.regeocode &&
     prior?.geo &&
-    prior.address.raw === canonical.address.raw &&
+    addressesCosmeticallyEqual(prior.address.raw, canonical.address.raw) &&
     prior.geo.verification === 'verified' &&
     prior.geo.coordinateSystem === 'WGS84' &&
     isPlausibleForCountry(prior.geo.lat, prior.geo.lng, canonical.address.country)

@@ -159,3 +159,34 @@ test('unwraps a unit number placed before the civic number', () => {
 test('returns null when no line carries a civic number', () => {
   assert.equal(streetLine(['KFUPM square', 'Alkhobar/Dammam']), null);
 });
+
+test('cosmetic address equality accepts IELTS.org re-publication of the same address', async () => {
+  const { addressesCosmeticallyEqual } = await import('../src/address.ts');
+  // Real before/after pairs from IELTS USA pages (committed 2026-08 vs live 2026-11).
+  assert.ok(addressesCosmeticallyEqual(
+    '1201 Brickell Ave, Suite 205, Miami, Miami Metro, Florida, 33131',
+    '1201 Brickell Avenue, Suite 205, Miami, Miami Metro, Florida, 33131',
+  ));
+  assert.ok(addressesCosmeticallyEqual(
+    '33801 1st Way S, Suite 231, Federal Way, Seattle, Washington, 98003',
+    '33801 1st Way South, Suite 231, Federal Way, Seattle, Washington, 98003',
+  ));
+  assert.ok(addressesCosmeticallyEqual('1100 N. Grand Ave, Bldg. 40', '1100 North Grand Avenue, Building 40'));
+  assert.ok(addressesCosmeticallyEqual('Ste 100B,  Portland', 'suite 100b, portland'));
+});
+
+test('cosmetic address equality rejects every substantive change', async () => {
+  const { addressesCosmeticallyEqual } = await import('../src/address.ts');
+  // Real pair: the postcode and suite changed, so the venue must be re-verified.
+  assert.equal(addressesCosmeticallyEqual(
+    '60 West Charlton Street, Cincinnati, Ohio, 45219',
+    '60 West Charlton Street, Suite 150, Cincinnati, Ohio, 45221',
+  ), false);
+  assert.equal(addressesCosmeticallyEqual('12 Main Road, Leeds', '14 Main Road, Leeds'), false);
+  assert.equal(addressesCosmeticallyEqual('12 Main Road, Leeds', '12 Main Road, York'), false);
+  assert.equal(addressesCosmeticallyEqual('3rd floor, 8 Elm Ave', '4th floor, 8 Elm Ave'), false);
+  // "St" is ambiguous (Street / Saint) and is deliberately not expanded.
+  assert.equal(addressesCosmeticallyEqual('1 King St', '1 King Street'), false);
+  assert.equal(addressesCosmeticallyEqual('', ''), false);
+  assert.equal(addressesCosmeticallyEqual(null, '1 Elm Ave'), false);
+});

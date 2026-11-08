@@ -311,3 +311,61 @@ function lookupRegion(s: string): { code: string; country: string | null } | nul
   if (US_STATES.has(key)) return { code: key.toUpperCase(), country: 'US' };
   return null;
 }
+
+/**
+ * Street-vocabulary abbreviations IELTS.org has been seen to expand or contract
+ * when re-publishing an unchanged address ("1201 Brickell Ave" → "1201 Brickell
+ * Avenue", "33801 1st Way S" → "33801 1st Way South"). Deliberately a closed
+ * list of unambiguous words only: "St" is excluded because it can mean Street
+ * or Saint, and nothing here can map a number, a place name or a postcode.
+ */
+const COSMETIC_ADDRESS_TOKENS: Record<string, string> = {
+  ave: 'avenue',
+  av: 'avenue',
+  rd: 'road',
+  blvd: 'boulevard',
+  dr: 'drive',
+  ln: 'lane',
+  hwy: 'highway',
+  pkwy: 'parkway',
+  sq: 'square',
+  ste: 'suite',
+  bldg: 'building',
+  fl: 'floor',
+  flr: 'floor',
+  rm: 'room',
+  n: 'north',
+  s: 'south',
+  e: 'east',
+  w: 'west',
+  ne: 'northeast',
+  nw: 'northwest',
+  se: 'southeast',
+  sw: 'southwest',
+};
+
+function cosmeticAddressTokens(raw: string): string[] {
+  return raw
+    .normalize('NFKC')
+    .toLowerCase()
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter(Boolean)
+    .map((token) => COSMETIC_ADDRESS_TOKENS[token] ?? token);
+}
+
+/**
+ * True when two published address strings differ only cosmetically: case,
+ * punctuation, whitespace, or the abbreviations above. Every number and every
+ * other word must match in order, so a changed postcode, suite, floor, street
+ * or city is never treated as the same address.
+ */
+export function addressesCosmeticallyEqual(
+  left: string | null | undefined,
+  right: string | null | undefined,
+): boolean {
+  if (!left || !right) return false;
+  if (left === right) return true;
+  const a = cosmeticAddressTokens(left);
+  const b = cosmeticAddressTokens(right);
+  return a.length > 0 && a.length === b.length && a.every((token, i) => token === b[i]);
+}
