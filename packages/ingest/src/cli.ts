@@ -25,6 +25,7 @@ import { readSitemap, unionCentreDiscoverySlugs } from './sitemap.ts';
 import { parseCentrePage } from './parse.ts';
 import {
   classifySourcePageFailure,
+  SourcePageRateLimitGuard,
   type SourcePageFailure,
 } from './source-page-failure.ts';
 import {
@@ -286,6 +287,7 @@ async function main(): Promise<void> {
   const failures: SourcePageFailure[] = [];
   const removedSourcePages: SourcePageFailure[] = [];
   const parsed: ParsedCentre[] = [];
+  const sourceRateLimit = new SourcePageRateLimitGuard();
 
   const recordSourceFailure = (slug: string, error: unknown): void => {
     const failure = classifySourcePageFailure(slug, error);
@@ -294,10 +296,18 @@ async function main(): Promise<void> {
   };
 
   const fetchCentre = async (slug: string): Promise<ParsedCentre> => {
-    const res = await fetchText(`${CENTRE_URL_PREFIX}${slug}`, {
-      cacheDir: PAGE_CACHE_DIR,
-      force: opts.force,
-    });
+    sourceRateLimit.assertCanFetch(slug);
+    let res;
+    try {
+      res = await fetchText(`${CENTRE_URL_PREFIX}${slug}`, {
+        cacheDir: PAGE_CACHE_DIR,
+        force: opts.force,
+      });
+      sourceRateLimit.recordSuccess();
+    } catch (error) {
+      sourceRateLimit.recordFailure(error);
+      throw error;
+    }
     return parseCentrePage(slug, res.body, new Date().toISOString());
   };
 
@@ -320,7 +330,7 @@ async function main(): Promise<void> {
   process.stdout.write('\n');
 
   const recoveryCandidates = failures
-    .filter((failure) => failure.disposition === 'retryable')
+    .filter((failure) => !sourceRateLimit.paused && failure.disposition === 'retryable')
     .slice(0, MAX_TRANSIENT_PAGE_RECOVERIES);
   if (recoveryCandidates.length) {
     console.log(
@@ -345,6 +355,9 @@ async function main(): Promise<void> {
   }
 
   console.log(`  parsed ${parsed.length}, failed ${failures.length}`);
+  if (sourceRateLimit.paused) {
+    console.warn('  source kept returning HTTP 429 after retries; remaining pages deferred until the next run');
+  }
   if (failures.length) {
     for (const f of failures.slice(0, 10)) console.log(`    ✗ ${f.slug}: ${f.error}`);
     if (failures.length > 10) console.log(`    … and ${failures.length - 10} more`);

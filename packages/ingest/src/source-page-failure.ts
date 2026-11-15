@@ -8,6 +8,39 @@ export interface SourcePageFailure {
   disposition: SourcePageDisposition;
 }
 
+/** Stop spending the run on a persistent source quota. Already-started requests
+ * may finish, but queued pages keep their previous records until the next run.
+ * fetchText has already exhausted its bounded retries before recording a 429.
+ */
+export class SourcePageRateLimitGuard {
+  private consecutiveFailures = 0;
+  private halted = false;
+
+  get paused(): boolean {
+    return this.halted;
+  }
+
+  assertCanFetch(slug: string): void {
+    if (this.halted) {
+      throw Object.assign(
+        new Error(`HTTP 429: source rate limit persists; ${slug} deferred until the next run`),
+        { status: 429 },
+      );
+    }
+  }
+
+  recordSuccess(): void {
+    // An in-flight success must not reopen the queue after it was paused.
+    if (!this.halted) this.consecutiveFailures = 0;
+  }
+
+  recordFailure(error: unknown): void {
+    if ((error as { status?: number } | undefined)?.status === 429) {
+      if (++this.consecutiveFailures >= 3) this.halted = true;
+    }
+  }
+}
+
 /**
  * Distinguish confirmed source removal from an inconclusive crawl failure.
  * HTTP 410 is an explicit permanent-removal signal. A 404 conflicts with the

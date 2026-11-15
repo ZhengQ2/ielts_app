@@ -243,7 +243,10 @@ previously known page fails to fetch or parse, its centre keeps the last verifie
 original refresh timestamps while unrelated centres update normally. Merged offering pages and
 connected dedup identities are retained together to avoid partial offerings or duplicate records.
 The job summary and quality artifact list the retained centres and source errors; failed pages
-are retried first on the next run so recurring quotas cannot starve the same pages. HTTP 410
+are retried first on the next run so recurring quotas cannot starve the same pages. After three
+page fetches exhaust their retries with HTTP 429 without an intervening success, further page
+requests are deferred for that run instead of spending the whole job on the quota; previous
+records are kept and already fetched centres still update. HTTP 410
 removals and disappearance from discovery are still eligible
 for removal. A systemic-looking addition/removal cliff or quality regression still blocks the
 dataset write and deployment. A confirmed legitimate expansion can use `--allow-large-diff`.
