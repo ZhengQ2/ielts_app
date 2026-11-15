@@ -244,17 +244,22 @@ test('new failed slugs are quarantined while new duplicate pages are explained',
   assert.match(renderQualityReport(run.report), /safely merged/);
 });
 
-test('a failure of a previously known source page is called out as a write blocker', () => {
+test('a failure of a previously known source page reports retention without blocking other updates', () => {
   const existing = centre({ id: 'existing' });
   const run = analyse(
-    [],
+    [existing],
     dataset([existing]),
     [],
     [{ slug: 'existing', error: 'fetch failed' }],
   );
 
   assert.equal(run.report.summary.failedPreviouslyKnownSourcePages, 1);
-  assert.match(renderQualityReport(run.report), /dataset writing is blocked/);
+  assert.match(renderQualityReport(run.report), /other centres can update/);
+  assert.doesNotMatch(renderQualityReport(run.report), /writing is blocked/);
+  const pending = nextQualityState(run.report, null);
+  assert.deepEqual(pending?.unresolvedSourceSlugs, ['existing']);
+  const recovered = analyse([existing], dataset([existing]));
+  assert.deepEqual(nextQualityState(recovered.report, pending)?.unresolvedSourceSlugs, []);
 });
 
 test('a repeatedly failing never-parsed source is not announced as new every week', () => {

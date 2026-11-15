@@ -133,9 +133,9 @@ const DEFERRED_CHECKS = [
 ];
 
 /**
- * Persist unresolved discoveries independently of the centre dataset. A page
- * that never parsed has no centre row, so dataset-only comparison cannot
- * remember that it was already seen.
+ * Persist unfinished sources independently of the centre dataset. This both
+ * remembers never-parsed discoveries and prioritizes failed known pages on
+ * the next run, without changing their last successful refresh timestamps.
  */
 export function nextQualityState(
   report: CentreQualityReport,
@@ -149,6 +149,7 @@ export function nextQualityState(
       ...new Set(
         report.discovery.unresolvedNewSourcePages
           .concat(report.discovery.ongoingUnresolvedSourcePages)
+          .concat(report.discovery.failedPreviouslyKnownSourcePages)
           .map((failure) => failure.slug),
       ),
     ].sort(),
@@ -664,7 +665,7 @@ export function renderQualityReport(report: CentreQualityReport): string {
     }
     lines.push(
       '',
-      '**Safety action:** dataset writing is blocked so a transient fetch or parser regression cannot remove an existing centre.',
+      '**Safety action:** affected centres keep their last verified records and refresh dates; other centres can update. Failed pages are retried next run.',
       '',
     );
   }

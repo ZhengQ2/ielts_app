@@ -38,6 +38,8 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    outputs:
+      source_sha: ${{ steps.source.outputs.sha }}
     # The crawl union is now ~2,000-2,500 pages, and fetching them alone takes
     # 45-52 minutes at FETCH_CONCURRENCY 4 (~1.5 s/page aggregate); resolve,
     # quality analysis and the site build add ~10-15 more. 60 minutes cut the
@@ -138,6 +140,11 @@ jobs:
         run: |
           echo "::warning::${{ steps.ingest.outputs.quality_regressions }} new quality issue(s) appeared on existing centres. See the quality trend in the job summary."
 
+      - name: Report centres kept after source failures
+        if: success() && steps.ingest.outputs.retained_centres != '' && steps.ingest.outputs.retained_centres != '0'
+        run: |
+          echo "::warning::${{ steps.ingest.outputs.retained_centres }} centre(s) kept their last verified records after source failures. Other centres refreshed normally; see the job summary for the affected records."
+
       - name: Report accepted automatic repairs
         if: always() && steps.ingest.outputs.remediations_accepted != '' && steps.ingest.outputs.remediations_accepted != '0'
         run: |
@@ -190,3 +197,29 @@ jobs:
             git commit -m "Update geocode cache [skip ci]"
             git push
           fi
+
+      - name: Record the accepted source commit
+        id: source
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Upload the validated website
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: site-export-${{ github.run_attempt }}
+          path: apps/web/out/
+          if-no-files-found: error
+          retention-days: 7
+
+  # GITHUB_TOKEN commits do not trigger push workflows. Call publishing
+  # explicitly after every successful refresh, even if data did not change,
+  # so a previous publishing failure is retried on the next run.
+  publish:
+    needs: refresh
+    permissions:
+      contents: read
+      id-token: write
+    uses: ./.github/workflows/deploy-site.yml
+    with:
+      build_artifact: site-export-${{ github.run_attempt }}
+      source_sha: ${{ needs.refresh.outputs.source_sha }}
+    secrets: inherit

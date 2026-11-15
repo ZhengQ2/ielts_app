@@ -45,20 +45,6 @@ aws cloudformation deploy \
     "HostedZoneId=${hosted_zone_id}" \
   --no-fail-on-empty-changeset
 
-bucket_name="$(
-  aws cloudformation describe-stacks \
-    --region "$deploy_region" \
-    --stack-name "$stack_name" \
-    --query "Stacks[0].Outputs[?OutputKey=='BucketName'].OutputValue" \
-    --output text
-)"
-distribution_id="$(
-  aws cloudformation describe-stacks \
-    --region "$deploy_region" \
-    --stack-name "$stack_name" \
-    --query "Stacks[0].Outputs[?OutputKey=='DistributionId'].OutputValue" \
-    --output text
-)"
 admin_user_pool_id="$(
   aws cloudformation describe-stacks \
     --region "$deploy_region" \
@@ -67,29 +53,7 @@ admin_user_pool_id="$(
     --output text
 )"
 
-echo "Uploading immutable build assets..."
-aws s3 sync \
-  apps/web/out/_next/static \
-  "s3://${bucket_name}/_next/static" \
-  --delete \
-  --only-show-errors \
-  --cache-control "public,max-age=31536000,immutable"
-
-echo "Uploading pages and the centre feed..."
-aws s3 sync \
-  apps/web/out \
-  "s3://${bucket_name}" \
-  --delete \
-  --exclude "_next/static/*" \
-  --only-show-errors \
-  --cache-control "public,max-age=300"
-
-echo "Refreshing CloudFront..."
-aws cloudfront create-invalidation \
-  --distribution-id "$distribution_id" \
-  --paths "/*" \
-  --query "Invalidation.Id" \
-  --output text
+SITE_URL="https://${domain_name}" bash "${project_root}/scripts/publish-aws.sh"
 
 echo "Deployed: https://${domain_name}"
 if [[ -n "$admin_user_pool_id" && "$admin_user_pool_id" != "None" ]]; then

@@ -78,6 +78,24 @@ The script builds the app, deploys `infra/aws-static-site.yml`, syncs the export
 CloudFront. Override `AWS_REGION`, `STACK_NAME`, `DOMAIN_NAME`, `ZONE_NAME`, or `HOSTED_ZONE_ID`
 only when deploying a different environment. CloudFront certificates require `us-east-1`.
 
+Routine GitHub publishing uses [`.github/workflows/deploy-site.yml`](.github/workflows/deploy-site.yml)
+and `scripts/publish-aws.sh`, which upload to the existing site without changing infrastructure.
+It runs automatically for website/data changes pushed to `main`, and can be started with **Run
+workflow** to publish the latest accepted dataset without another crawl. Every successful weekly
+refresh calls it explicitly with its already validated build; bot commits do not trigger push
+workflows. An unchanged refresh also publishes, so a failed deployment is retried next time.
+Publishing deletes obsolete centre pages, waits for CloudFront invalidation, and checks the live
+homepage and public feed before reporting success. Older hashed assets remain available for
+browsers with cached pages.
+
+GitHub authenticates with short-lived OIDC credentials using repository variable
+`AWS_DEPLOY_ROLE_ARN`. The separate `infra/github-actions-deploy.yml` stack grants only file
+access to this site's S3 bucket, read access to its stack outputs, and invalidation access to its
+CloudFront distribution. The trust policy matches the repository's exact `main` subject, including
+immutable owner/repository IDs where enabled; check the repository OIDC settings rather than
+guessing the subject. No AWS access keys are stored in GitHub. The existing browser Maps secrets
+are used when a standalone deployment builds the website.
+
 After-test notices that are not part of the centre crawl are reviewed manually. After verifying a
 policy change against the operator's current official guidance, update
 `packages/core/data/after-test-policy.json` and deploy through the normal reviewed release process.
@@ -186,7 +204,7 @@ The scheduled and manual default is `ALL`; a manual run can still target one ISO
 
 Each run: installs, runs the tests, crawls with `--force`, geocodes, analyses every centre, diffs
 against the committed dataset, uploads a machine-readable quality artifact, verifies the site
-still builds, and commits only if something moved.
+still builds, commits only if something moved, and publishes the validated website to AWS.
 
 The committed `quality-baseline.<country>.json` contains deterministic affected-centre and
 per-country counts. CI compares it with the final post-remediation analysis, reports existing
@@ -221,10 +239,14 @@ The JSON report is written to `.artifacts/centre-quality.<country>.json`, upload
 Actions for 30 days, and summarized in the job page. Repeatedly failing source pages are tracked as
 ongoing rather than announced as new every week; the small committed
 `quality-state.<country>.json` file provides that memory even when no dataset row changed. If a
-previously known page suddenly fails, or the diff contains a systemic-looking addition/removal
-cliff, the job blocks the dataset write. A confirmed legitimate expansion can use
-`--allow-large-diff`; known-source failures cannot be overridden because that could silently
-delete existing data.
+previously known page fails to fetch or parse, its centre keeps the last verified record and
+original refresh timestamps while unrelated centres update normally. Merged offering pages and
+connected dedup identities are retained together to avoid partial offerings or duplicate records.
+The job summary and quality artifact list the retained centres and source errors; failed pages
+are retried first on the next run so recurring quotas cannot starve the same pages. HTTP 410
+removals and disappearance from discovery are still eligible
+for removal. A systemic-looking addition/removal cliff or quality regression still blocks the
+dataset write and deployment. A confirmed legitimate expansion can use `--allow-large-diff`.
 
 Repairable location/city issues receive a bounded second resolution pass. A proposal is accepted
 only if it removes a targeted issue, improves the quality score, and introduces no new warning or

@@ -264,7 +264,8 @@ reviewed overrides remain the safe interim mechanism.
 - **Safe outcomes:** accept, publish with warnings, quarantine, or suppress only the map pin.
 - **Persistent discovery memory:** an unparseable new page remains tracked across later runs even
   though it never produced a centre row.
-- **Write gates:** a previously known source-page failure or systemic addition/removal cliff blocks
+- **Write gates:** failed source pages keep their previous centre records while unrelated centres
+  refresh; unfinished pages are prioritized next run. A systemic addition/removal cliff blocks
   the dataset update; GitHub receives a JSON artifact and targeted warnings.
 - **Crowd signal:** correction reports capture exact user-selected coordinates and feed reviewed
   overrides that survive later crawls.

@@ -35,6 +35,7 @@ import {
 } from './country-index.ts';
 import { GeocodeCache } from './geocode.ts';
 import { clusterId, resolveCluster } from './resolve.ts';
+import { planPartialRefresh, prioritizeUnresolvedSlugs } from './refresh-plan.ts';
 import { applyCentreOverrides, loadCentreOverrides } from './overrides.ts';
 import { parseAddress } from './address.ts';
 import { localizeCentres } from './localize.ts';
@@ -265,7 +266,10 @@ async function main(): Promise<void> {
     sitemap.slugs,
     index?.bySlug.keys() ?? [],
   );
-  let slugs = discovery.slugs;
+  let slugs = prioritizeUnresolvedSlugs(
+    discovery.slugs,
+    previousQualityState?.unresolvedSourceSlugs ?? [],
+  );
   if (index) {
     console.log(
       `  crawl union: ${slugs.length} slugs ` +
@@ -439,14 +443,17 @@ async function main(): Promise<void> {
       `  country identified for ${known}/${inCountry.length} (${Math.round((known / inCountry.length) * 100)}%)`,
     );
   }
-  if (inCountry.length === 0) {
+  console.log(`\n▸ Deduplicating`);
+  const deduped = dedupe(inCountry);
+  const { links, pendingLinks } = deduped;
+  const refreshPlan = planPartialRefresh(deduped.clusters, previous?.centres ?? [], failures);
+  const { clusters, retained } = refreshPlan;
+  const retainedIds = new Set(retained.map((centre) => centre.id));
+  if (clusters.length === 0 && retained.length === 0) {
     throw new Error(
       `No centres matched country ${opts.country}. Check address parsing before writing a dataset.`,
     );
   }
-
-  console.log(`\n▸ Deduplicating`);
-  const { clusters, links, pendingLinks } = dedupe(inCountry);
   console.log(
     `  ${inCountry.length} pages → ${clusters.length} centres ` +
       `(${links.length} automatic merges, ${pendingLinks.length} pending proposals)`,
@@ -454,6 +461,9 @@ async function main(): Promise<void> {
   const byReason = new Map<string, number>();
   for (const l of links) byReason.set(l.reason, (byReason.get(l.reason) ?? 0) + 1);
   for (const [reason, n] of byReason) console.log(`    ${reason}: ${n}`);
+  if (retained.length) {
+    console.warn(`  keeping ${retained.length} previous centre record(s) after source failures; other centres will refresh`);
+  }
 
   // Keyed by centre id so an already-resolved address needs no lookup at all.
   const priorById = new Map((previous?.centres ?? []).map((c) => [c.id, c]));
@@ -479,7 +489,7 @@ async function main(): Promise<void> {
   // whole run. mapWithConcurrency preserves output order despite the
   // out-of-order completion, and cache/budget state stays correct under this
   // (see RESOLVE_CONCURRENCY's doc).
-  const centres = await mapWithConcurrency(
+  const refreshedCentres = await mapWithConcurrency(
     clusters,
     RESOLVE_CONCURRENCY,
     (cluster) => {
@@ -499,6 +509,7 @@ async function main(): Promise<void> {
   );
   process.stdout.write('\n');
   await cache.save();
+  const centres = [...refreshedCentres, ...retained];
 
   console.log(`\n▸ Applying reviewed corrections`);
   const overrides = await loadCentreOverrides(CENTRE_OVERRIDES_FILE);
@@ -528,7 +539,7 @@ async function main(): Promise<void> {
   console.log(`\n▸ Analysing repair candidates`);
   const beforeRemediation = analyseCentreQuality(centres, qualityOptions);
   const remediation = await remediateCentres(centres, {
-    analyses: beforeRemediation.analyses,
+    analyses: beforeRemediation.analyses.filter((analysis) => !retainedIds.has(analysis.id)),
     clusters,
     cache,
     pendingLinks,
@@ -549,7 +560,7 @@ async function main(): Promise<void> {
   // remediation avoids retaining or generating local text for a rejected pin.
   if (!opts.noGeocode) {
     console.log(`\n▸ Adding local-language matching evidence`);
-    const localization = await localizeCentres(centres, {
+    const localization = await localizeCentres(refreshedCentres, {
       providerContext: cache,
       onProgress(done, total) {
         if (done % 25 === 0 || done === total) {
@@ -603,6 +614,10 @@ async function main(): Promise<void> {
     `${JSON.stringify(
       {
         ...quality.report,
+        sourceRefresh: {
+          retainedCentres: retained.map(({ id, name, lastSeenAt }) => ({ id, name, lastSeenAt })),
+          deferredParsedSlugs: refreshPlan.deferredParsedSlugs,
+        },
         remediation,
         trend: qualityTrend,
         regressionGate: {
@@ -663,14 +678,7 @@ async function main(): Promise<void> {
     ...diffSafetyProblems(diff, previous?.centres.length ?? 0),
     ...osrSafetyProblems(previous, dataset),
   ];
-  const knownSourceProblems: string[] = [];
-  if (quality.report.summary.failedPreviouslyKnownSourcePages) {
-    knownSourceProblems.push(
-      `${quality.report.summary.failedPreviouslyKnownSourcePages} previously known source page(s) failed to fetch or parse`,
-    );
-  }
   const safetyProblems = [
-    ...knownSourceProblems,
     ...diffProblems,
     ...qualityGateProblems,
   ];
@@ -690,10 +698,10 @@ async function main(): Promise<void> {
     qualityTrend,
     remediation,
     onlineAvailabilityChanged,
+    retained,
   );
 
   const enforcedSafetyProblems = [
-    ...knownSourceProblems,
     ...(opts.allowLargeDiff ? [] : diffProblems),
     ...(opts.allowQualityRegression ? [] : qualityGateProblems),
   ];
@@ -707,7 +715,7 @@ async function main(): Promise<void> {
     }
     throw new Error(
       `Dataset write blocked by automated safety analysis:\n- ${enforcedSafetyProblems.join('\n- ')}` +
-        '\nInspect the quality artifact. Confirmed systemic dataset and quality changes require their separate override flags; known-source failures cannot be overridden.',
+        '\nInspect the quality artifact. Confirmed systemic dataset and quality changes require their separate override flags.',
     );
   }
   if (discoveryStateChanged && nextState) {
@@ -907,6 +915,7 @@ async function reportToCi(
   qualityTrend: QualityDelta,
   remediation: RemediationReport,
   onlineAvailabilityChanged: boolean,
+  retained: Centre[],
 ): Promise<void> {
   const { GITHUB_OUTPUT, GITHUB_STEP_SUMMARY } = process.env;
 
@@ -941,6 +950,8 @@ async function reportToCi(
         `quality_blocked=${safetyProblems.length > 0}`,
         `quality_state_changed=${qualityStateChanged}`,
         `quality_baseline_changed=${baselineChanged}`,
+        `retained_centres=${retained.length}`,
+        `source_page_failures=${quality.summary.failedPreviouslyKnownSourcePages}`,
         '',
       ].join('\n'),
       'utf8',
@@ -955,7 +966,12 @@ async function reportToCi(
       GITHUB_STEP_SUMMARY,
       `## Centre refresh — ${summariseDiff(diff)}\n\n${renderDiff(diff)}\n\n` +
         `${renderQualityReport(quality)}\n\n${renderRemediationReport(remediation)}\n\n` +
-        `${renderQualityDelta(qualityTrend)}${safety}`,
+        `${renderQualityDelta(qualityTrend)}${safety}` +
+        (retained.length
+          ? `\n## Centres kept after source failures (${retained.length})\n\n` +
+            'Other centres can update. These records keep their last successful refresh dates and are retried next run.\n\n' +
+            retained.slice(0, 50).map((centre) => `- \`${centre.id}\` — last refreshed ${centre.lastSeenAt}`).join('\n') + '\n'
+          : ''),
       'utf8',
     );
   }
