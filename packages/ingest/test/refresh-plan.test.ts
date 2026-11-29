@@ -14,8 +14,13 @@ function centre(id: string, mergedSlugs: string[] = []): Centre {
     })),
   };
 }
-const cluster = (...slugs: string[]): ParsedCentre[] =>
-  slugs.map((slug) => ({ slug }) as ParsedCentre);
+const cluster = (...slugs: string[]): ParsedCentre[] => slugs.map((slug) => ({
+  ...centre(slug),
+  slug,
+  url: `https://ielts.org/test-centres/${slug}`,
+  embeddedGeo: null,
+  fetchedAt: '2026-11-28T00:00:00Z',
+}));
 
 test('unfinished pages get first access to the next run without rediscovering removed pages', () => {
   assert.deepEqual(
@@ -51,6 +56,14 @@ test('a dedup merge touching a failed centre defers the connected identities wit
   );
   assert.deepEqual(result.clusters, [cluster('unrelated')]);
   assert.deepEqual(result.retained.map((item) => item.id), ['a', 'b', 'c']);
+});
+
+test('a renamed source sharing a retained British Council ID does not publish a duplicate', () => {
+  const previous = { ...centre('old-bc-listing'), id: 'bc-1234' };
+  const renamed = [{ ...cluster('renamed-bc-listing')[0]!, operator: 'British Council', externalId: '1234' }];
+  const result = planPartialRefresh([renamed], [previous], [{ slug: 'old-bc-listing' }]);
+  assert.deepEqual(result.retained, [previous]);
+  assert.deepEqual(result.clusters, []);
 });
 
 test('disappeared pages and explicit 410 removals are not retained as fetch failures', () => {

@@ -3,8 +3,9 @@ import { test } from 'node:test';
 import type { Centre, CentreDataset } from '@ielts-map/core';
 import {
   diffDatasets,
-  diffSafetyProblems,
-  osrSafetyProblems,
+  diffOsrBadges,
+  datasetChangeWarnings,
+  osrChangeWarnings,
   summariseDiff,
 } from '../src/diff.ts';
 
@@ -130,6 +131,14 @@ test('a price change is reported, with the field named', () => {
   assert.deepEqual(diff.changed[0]?.fields, ['priceText', 'parsedPrice']);
 });
 
+test('a country-only correction is a meaningful dataset change', () => {
+  const original = centre({ id: 'a', geo: null });
+  const corrected = { ...original, address: { ...original.address, country: 'US' } };
+  const diff = diffDatasets(wrap([original]), wrap([corrected]));
+  assert.equal(diff.meaningful, true);
+  assert.deepEqual(diff.changed[0]?.fields, ['country']);
+});
+
 test('a new centre is an addition, a vanished one a removal', () => {
   const diff = diffDatasets(wrap([centre({ id: 'a' })]), wrap([centre({ id: 'b' })]));
   assert.equal(diff.added.length, 1);
@@ -181,7 +190,7 @@ test('the first run has no previous dataset and is all additions', () => {
   assert.equal(diff.meaningful, true);
 });
 
-test('ordinary additions remain automatic while systemic churn is blocked', () => {
+test('large changes generate warnings and ordinary additions do not', () => {
   const ordinary = {
     added: Array.from({ length: 20 }, (_, index) => ({
       id: `new-${index}`,
@@ -193,7 +202,7 @@ test('ordinary additions remain automatic while systemic churn is blocked', () =
     unchanged: 980,
     meaningful: true,
   };
-  assert.deepEqual(diffSafetyProblems(ordinary, 1000), []);
+  assert.deepEqual(datasetChangeWarnings(ordinary, 1000), []);
 
   const suspicious = {
     ...ordinary,
@@ -208,9 +217,9 @@ test('ordinary additions remain automatic while systemic churn is blocked', () =
       city: null,
     })),
   };
-  assert.deepEqual(diffSafetyProblems(suspicious, 1000), [
-    '51 removals exceed the automatic limit of 50',
-    '101 additions exceed the automatic limit of 100',
+  assert.deepEqual(datasetChangeWarnings(suspicious, 1000), [
+    '51 removals exceed the warning threshold of 50',
+    '101 additions exceed the warning threshold of 100',
   ]);
 });
 
@@ -226,10 +235,10 @@ test('the first complete import is not mistaken for a change cliff', () => {
     unchanged: 0,
     meaningful: true,
   };
-  assert.deepEqual(diffSafetyProblems(initial, 0), []);
+  assert.deepEqual(datasetChangeWarnings(initial, 0), []);
 });
 
-test('mass OSR removals are blocked even when centre identities remain stable', () => {
+test('mass OSR removals are flagged even when centre identities remain stable', () => {
   const previous = wrap(
     Array.from({ length: 100 }, (_, index) =>
       centre({ id: `centre-${index}`, offersOneSkillRetake: true }),
@@ -240,8 +249,11 @@ test('mass OSR removals are blocked even when centre identities remain stable', 
       centre({ id: `centre-${index}`, offersOneSkillRetake: index < 70 }),
     ),
   );
-  assert.deepEqual(osrSafetyProblems(previous, next), [
-    '30 OSR badge removals exceed the automatic limit of 20 ' +
+  const changes = diffOsrBadges(previous, next);
+  assert.equal(changes.removed.length, 30);
+  assert.equal(changes.removed[0]?.centreRemoved, false);
+  assert.deepEqual(osrChangeWarnings(changes), [
+    '30 OSR badge removals exceed the warning threshold of 20 ' +
       '(100 previously marked; 70 marked after crawl)',
   ]);
 });
@@ -261,8 +273,10 @@ test('OSR additions cannot hide removals from different stable centres', () => {
     ),
   ]);
 
-  assert.deepEqual(osrSafetyProblems(previous, next), [
-    '50 OSR badge removals exceed the automatic limit of 20 ' +
+  const changes = diffOsrBadges(previous, next);
+  assert.equal(changes.added.length, 50);
+  assert.deepEqual(osrChangeWarnings(changes), [
+    '50 OSR badge removals exceed the warning threshold of 20 ' +
       '(100 previously marked; 100 marked after crawl)',
   ]);
 });
@@ -279,7 +293,9 @@ test('deleted OSR centres count as removals', () => {
   ]);
   const next = wrap(retained);
 
-  assert.deepEqual(osrSafetyProblems(previous, next), [
+  const changes = diffOsrBadges(previous, next);
+  assert.ok(changes.removed.every((centre) => centre.centreRemoved));
+  assert.deepEqual(osrChangeWarnings(changes), [
     'OSR availability was removed from all 5 previously marked centres',
   ]);
 });
@@ -295,6 +311,6 @@ test('a small OSR correction and the first import remain automatic', () => {
       centre({ id: `centre-${index}`, offersOneSkillRetake: index < 95 }),
     ),
   );
-  assert.deepEqual(osrSafetyProblems(previous, next), []);
-  assert.deepEqual(osrSafetyProblems(null, next), []);
+  assert.deepEqual(osrChangeWarnings(diffOsrBadges(previous, next)), []);
+  assert.deepEqual(osrChangeWarnings(diffOsrBadges(null, next)), []);
 });

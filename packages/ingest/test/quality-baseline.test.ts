@@ -10,7 +10,7 @@ import {
   buildQualityBaseline,
   diffQualityBaselines,
   qualityBaselineChanged,
-  qualityRegressionProblems,
+  qualityRegressionWarnings,
 } from '../src/quality-baseline.ts';
 
 function analysis(
@@ -178,10 +178,10 @@ test('the first baseline initializes without inventing regressions', () => {
 
   assert.equal(delta.initialized, true);
   assert.equal(delta.summary.newIssues, 0);
-  assert.deepEqual(qualityRegressionProblems(null, delta), []);
+  assert.deepEqual(qualityRegressionWarnings(null, delta), []);
 });
 
-test('systemic existing-centre regressions trip the quality gate', () => {
+test('systemic existing-centre regressions generate warnings', () => {
   const beforeAnalyses = Array.from({ length: 100 }, (_, index) =>
     analysis(`centre-${index}`),
   );
@@ -199,7 +199,7 @@ test('systemic existing-centre regressions trip the quality gate', () => {
   );
   const after = buildQualityBaseline(afterAnalyses, report());
   const delta = diffQualityBaselines(before, after, afterAnalyses);
-  const problems = qualityRegressionProblems(before, delta);
+  const problems = qualityRegressionWarnings(before, delta);
 
   assert.ok(
     problems.some((problem) =>
@@ -230,5 +230,5 @@ test('a legitimate batch of new non-pinnable centres is reported but not treated
 
   assert.equal(delta.summary.newCentreIssues, 20);
   assert.equal(delta.summary.newlyNonPinnable, 0);
-  assert.deepEqual(qualityRegressionProblems(before, delta), []);
+  assert.deepEqual(qualityRegressionWarnings(before, delta), []);
 });

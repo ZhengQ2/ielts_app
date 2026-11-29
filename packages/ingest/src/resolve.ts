@@ -7,6 +7,8 @@ import type {
   ParsedCentre,
 } from '@ielts-map/core';
 import {
+  GEO_DIVERGENCE_KM,
+  haversineKm,
   isPlausibleForCountry,
   hasPricedOffering,
   mergeContactInformation,
@@ -22,6 +24,7 @@ import {
   amapPlaces,
   GeocodeCache,
   gcj02ToWgs84,
+  google,
   googlePlaces,
   localProviderFor,
   nominatim,
@@ -36,6 +39,8 @@ const SOURCE_NAME = 'IELTS.org';
 export interface ResolveOptions {
   /** The committed record for this centre, if it already existed. */
   previous?: Centre | undefined;
+  /** A matching historical record. Only location evidence and history are reused. */
+  historical?: Centre | undefined;
   /** Re-resolve locations even when the address is unchanged. Costs money. */
   regeocode?: boolean;
   /** Retained CLI compatibility; configured production runs use Google. */
@@ -99,12 +104,11 @@ export async function resolveCluster(
   // ordinary centres still require a source-published price.
   const isPublishable = hasPricedOffering(offerings) || oneSkillRetakeOnly;
   const confidence = scoreConfidence(canonical, cluster, offerings.length, geo);
-  const localizations =
-    options.previous &&
-    addressesCosmeticallyEqual(options.previous.address.raw, canonical.address.raw) &&
-    sameCoordinate(options.previous.geo, geo)
-      ? options.previous.localizations
-      : undefined;
+  const localizationPrior = [options.previous, options.historical].find((prior) =>
+    prior && addressesCosmeticallyEqual(prior.address.raw, canonical.address.raw) &&
+    sameCoordinate(prior.geo, geo),
+  );
+  const localizations = localizationPrior?.localizations;
 
   return {
     id: centreId(canonical),
@@ -119,7 +123,7 @@ export async function resolveCluster(
     contact,
     phone: contact.phones[0] ?? null,
     geo,
-    googlePlaceId: located.placeId,
+    googlePlaceId: located.placeId ?? options.historical?.googlePlaceId ?? null,
     formats,
     offerings,
     priceFromText: priceSummary.priceFromText,
@@ -131,7 +135,7 @@ export async function resolveCluster(
     isPublishable,
     confidence,
     sources,
-    firstSeenAt: now,
+    firstSeenAt: options.historical?.firstSeenAt ?? now,
     lastSeenAt: now,
   };
 }
@@ -144,10 +148,15 @@ export function resolveOneSkillRetakeStatus(
   const statusKnown = cluster.some(
     (centre) => centre.offersOneSkillRetake !== undefined,
   );
+  const hasFullTestOffering = offerings.some(
+    (offering) => offering.kind !== 'life_skills',
+  );
   if (!statusKnown) {
+    const offersOneSkillRetake = previous?.offersOneSkillRetake ?? false;
     return {
-      offersOneSkillRetake: previous?.offersOneSkillRetake ?? false,
-      oneSkillRetakeOnly: previous?.oneSkillRetakeOnly ?? false,
+      offersOneSkillRetake,
+      oneSkillRetakeOnly:
+        offersOneSkillRetake && previous?.oneSkillRetakeOnly === true && !hasFullTestOffering,
     };
   }
 
@@ -162,10 +171,6 @@ export function resolveOneSkillRetakeStatus(
       centre.offersOneSkillRetake === true &&
       centre.oneSkillRetakeOnly === false,
   );
-  const hasFullTestOffering = offerings.some(
-    (offering) => offering.kind !== 'life_skills',
-  );
-
   return {
     offersOneSkillRetake,
     oneSkillRetakeOnly:
@@ -285,31 +290,6 @@ async function resolveLocation(
       postcode: null,
     };
   }
-  // A verified pin survives a cosmetic re-publication of the same address
-  // ("Ave" → "Avenue"). Without this, such an edit changes every geocode cache
-  // key, forces paid re-verification, and leaves the centre unpinned whenever
-  // the run's provider budget is exhausted. Any substantive change (number,
-  // postcode, suite, street, city) still goes through full resolution.
-  const reusablePrior =
-    !options.regeocode &&
-    prior?.geo &&
-    addressesCosmeticallyEqual(prior.address.raw, canonical.address.raw) &&
-    prior.geo.verification === 'verified' &&
-    prior.geo.coordinateSystem === 'WGS84' &&
-    isPlausibleForCountry(prior.geo.lat, prior.geo.lng, canonical.address.country)
-      ? {
-          geo: prior.geo,
-          placeId: prior.googlePlaceId,
-          city: prior.address.city,
-          citySource: prior.address.citySource ?? (prior.address.city ? 'legacy' : null),
-          region: prior.address.region,
-          postcode: prior.address.postcode,
-        }
-      : null;
-  if (reusablePrior) {
-    return reusablePrior;
-  }
-
   const country = address.country;
   const candidates: GeoCandidate[] = [];
   const chain = providerChain(country, options.preferGoogle);
@@ -346,6 +326,53 @@ async function resolveLocation(
         echoedRegion: null,
         echoedCountry: country,
       });
+    }
+  }
+
+  const priorMatchesAddress = addressesCosmeticallyEqual(prior?.address.raw, address.raw);
+  // Cosmetic address edits can reuse verified pins. Recheck archived pins
+  // when newer location evidence conflicts.
+  if (!options.regeocode) {
+    for (const candidate of [prior, options.historical]) {
+      const geo = candidate?.geo;
+      if (
+        !candidate || geo?.verification !== 'verified' || geo.coordinateSystem !== 'WGS84' ||
+        !addressesCosmeticallyEqual(candidate.address.raw, address.raw) ||
+        !isPlausibleForCountry(geo.lat, geo.lng, country)
+      ) continue;
+
+      if (candidate !== prior) {
+        const newerConflict = priorMatchesAddress && prior?.geo?.verification === 'conflicted';
+        const disagreesWithEmbeds = candidates.length > 0 &&
+          candidates.every((point) => haversineKm(geo, point) > GEO_DIVERGENCE_KM);
+        if (newerConflict || disagreesWithEmbeds) continue;
+      }
+
+      return {
+        geo,
+        placeId: candidate.googlePlaceId,
+        city: candidate.address.city,
+        citySource: candidate.address.citySource ?? (candidate.address.city ? 'legacy' : null),
+        region: candidate.address.region,
+        postcode: candidate.address.postcode,
+      };
+    }
+  }
+
+  const historicalPlaceId = options.historical?.googlePlaceId;
+  if (
+    !priorMatchesAddress && !options.regeocode && historicalPlaceId &&
+    candidates.length && process.env.GOOGLE_MAPS_API_KEY
+  ) {
+    // Confirm the remembered venue against the current IELTS.org embed. A
+    // stale ID or a disagreeing embed falls back to the usual address search.
+    const place = toCandidates(
+      await lookup(google, { placeId: historicalPlaceId, country }),
+      'google',
+      'address',
+    ).filter((candidate) => candidate.placeId === historicalPlaceId);
+    if (resolveGeo([...candidates, ...place], expect)?.verification === 'verified') {
+      candidates.push(...place);
     }
   }
 
@@ -395,9 +422,11 @@ async function resolveLocation(
     }
   };
 
-  for (const provider of chain) {
-    await runProvider(provider);
-    if (resolveGeo(candidates, expect)?.verification === 'verified') break;
+  if (resolveGeo(candidates, expect)?.verification !== 'verified') {
+    for (const provider of chain) {
+      await runProvider(provider);
+      if (resolveGeo(candidates, expect)?.verification === 'verified') break;
+    }
   }
 
   // A Plus Code is an encoded coordinate published by the source, not a

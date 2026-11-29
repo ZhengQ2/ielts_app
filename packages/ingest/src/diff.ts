@@ -44,6 +44,7 @@ function facets(c: Centre): Record<string, unknown> {
     address: c.address.raw,
     localizations: c.localizations ?? [],
     city: c.address.city,
+    country: c.address.country,
     postcode: c.address.postcode,
     contact: c.contact,
     priceText: c.priceFromText,
@@ -114,14 +115,14 @@ export function summariseDiff(diff: DatasetDiff): string {
 }
 
 /**
- * Refuse a source/identity cliff without an explicit operator decision.
+ * Flag a large source or identity change for review.
  *
  * Ordinary discovery remains fully automatic. These thresholds are aimed at
  * systemic failures: a truncated sitemap, changed parser markup, or a dedup id
  * regression can otherwise look like hundreds of legitimate additions and
  * removals and overwrite the committed dataset.
  */
-export function diffSafetyProblems(
+export function datasetChangeWarnings(
   diff: DatasetDiff,
   previousCentreCount: number,
 ): string[] {
@@ -132,35 +133,38 @@ export function diffSafetyProblems(
 
   if (diff.removed.length > removalLimit) {
     problems.push(
-      `${diff.removed.length} removals exceed the automatic limit of ${removalLimit}`,
+      `${diff.removed.length} removals exceed the warning threshold of ${removalLimit}`,
     );
   }
   if (diff.added.length > additionLimit) {
     problems.push(
-      `${diff.added.length} additions exceed the automatic limit of ${additionLimit}`,
+      `${diff.added.length} additions exceed the warning threshold of ${additionLimit}`,
     );
   }
   return problems;
 }
 
 /**
- * Refuse a systemic OSR availability drop whether marked centres remain or disappear.
+ * List OSR changes whether marked centres remain or disappear.
  * A parser regression can otherwise look like ordinary field updates or centre
  * removals and silently clear OSR coverage in the scheduled crawl.
  */
-export function osrSafetyProblems(
-  previous: CentreDataset | null,
-  next: CentreDataset,
-): string[] {
-  if (!previous) return [];
+export function diffOsrBadges(previous: CentreDataset | null, next: CentreDataset) {
+  const before = (previous?.centres ?? []).filter((centre) => centre.offersOneSkillRetake);
+  const after = next.centres.filter((centre) => centre.offersOneSkillRetake);
   const nextById = new Map(next.centres.map((centre) => [centre.id, centre]));
-  const before = previous.centres.filter((centre) => centre.offersOneSkillRetake).length;
-  const after = next.centres.filter((centre) => centre.offersOneSkillRetake).length;
-  const removals = previous.centres.filter(
-    (centre) =>
-      centre.offersOneSkillRetake &&
-      !nextById.get(centre.id)?.offersOneSkillRetake,
-  ).length;
+  const beforeIds = new Set(before.map((centre) => centre.id));
+  return {
+    before: before.length,
+    after: after.length,
+    added: after.filter((centre) => !beforeIds.has(centre.id)).map(ref),
+    removed: before.filter((centre) => !nextById.get(centre.id)?.offersOneSkillRetake)
+      .map((centre) => ({ ...ref(centre), centreRemoved: !nextById.has(centre.id) })),
+  };
+}
+
+export function osrChangeWarnings({ before, after, removed }: ReturnType<typeof diffOsrBadges>): string[] {
+  const removals = removed.length;
   if (removals === 0) return [];
 
   if (before >= 5 && removals === before) {
@@ -169,7 +173,7 @@ export function osrSafetyProblems(
   const limit = Math.max(20, Math.ceil(before * 0.05));
   return removals > limit
     ? [
-        `${removals} OSR badge removals exceed the automatic limit of ${limit} ` +
+        `${removals} OSR badge removals exceed the warning threshold of ${limit} ` +
           `(${before} previously marked; ${after} marked after crawl)`,
       ]
     : [];

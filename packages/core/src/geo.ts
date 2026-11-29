@@ -128,7 +128,7 @@ const AGREE_KM = 0.25;
  */
 const SAME_POSTCODE_AGREE_KM = 0.75;
 /** Beyond this, the two lookups contradict each other — cap both. */
-const DIVERGE_KM = 2;
+export const GEO_DIVERGENCE_KM = 2;
 
 function agreementLimitKm(
   left: GeoCandidate,
@@ -207,7 +207,7 @@ export function resolveGeo(
     agreementKm = Number(agreeing.gap.toFixed(3));
     evidencePaths = [agreeing.left.c.evidencePath, agreeing.right.c.evidencePath].sort();
     confidence = Math.min(1, 0.55 + selected.score * 0.08);
-  } else if (nearestDifferentPath && nearestDifferentPath.gap > DIVERGE_KM) {
+  } else if (nearestDifferentPath && nearestDifferentPath.gap > GEO_DIVERGENCE_KM) {
     verification = 'conflicted';
     precision = 'approximate';
     evidencePaths = [

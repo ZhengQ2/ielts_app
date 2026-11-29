@@ -4,6 +4,7 @@ import {
   ALPHA3_TO_ALPHA2,
   assertOnlineListingCoverage,
   assertOsrListingCoverage,
+  onlineAvailabilityWarnings,
   parseCentreSlugs,
   parseCountryOptions,
   parseOsrCentreSlugs,
@@ -135,7 +136,7 @@ test('an unrecognized IELTS Online destination blocks availability inference', (
   );
 });
 
-test('IELTS Online parser and mass-removal cliffs are blocked', () => {
+test('an unreadable IELTS Online listing is rejected and readable mass removals are flagged', () => {
   const healthy = new Map([
     ['British Council', new Set(Array.from({ length: 60 }, (_, index) => `B${index}`))],
     ['IDP', new Set(Array.from({ length: 22 }, (_, index) => `I${index}`))],
@@ -159,15 +160,13 @@ test('IELTS Online parser and mass-removal cliffs are blocked', () => {
   };
   const massDrop = new Map(healthy);
   massDrop.set('IDP', new Set([...healthy.get('IDP')!].slice(0, 10)));
-  assert.throws(
-    () => assertOnlineListingCoverage(massDrop, previous),
-    /guarded write is blocked/,
-  );
+  assert.doesNotThrow(() => assertOnlineListingCoverage(massDrop));
+  assert.match(onlineAvailabilityWarnings(massDrop, previous).join('\n'), /removed 12\/22 IDP markets/);
 });
 
 test('a systemic IELTS.org OSR parser drop is rejected', () => {
   assert.doesNotThrow(() => assertOsrListingCoverage(1200, 1900));
-  assert.throws(() => assertOsrListingCoverage(0, 1900), /dataset write is blocked/);
+  assert.throws(() => assertOsrListingCoverage(0, 1900), /expected at least 190/);
 });
 
 test('a bare "/test-centres" breadcrumb link is not read as a slug', () => {

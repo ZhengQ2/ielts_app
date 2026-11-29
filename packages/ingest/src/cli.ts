@@ -30,10 +30,18 @@ import {
 } from './source-page-failure.ts';
 import {
   assertOnlineListingCoverage,
+  assertOsrListingCoverage,
   fetchCountryIndex,
-  type CountryIndex,
+  onlineAvailabilityWarnings,
   type OnlineTestAvailability,
 } from './country-index.ts';
+import {
+  archiveDepartedCentres,
+  centreSourceSlugs,
+  findHistoricalCentre,
+  readCentreHistory,
+  serializeCentreHistory,
+} from './centre-history.ts';
 import { GeocodeCache } from './geocode.ts';
 import { clusterId, resolveCluster } from './resolve.ts';
 import { planPartialRefresh, prioritizeUnresolvedSlugs } from './refresh-plan.ts';
@@ -42,8 +50,9 @@ import { parseAddress } from './address.ts';
 import { localizeCentres } from './localize.ts';
 import {
   diffDatasets,
-  diffSafetyProblems,
-  osrSafetyProblems,
+  diffOsrBadges,
+  datasetChangeWarnings,
+  osrChangeWarnings,
   renderDiff,
   summariseDiff,
   type DatasetDiff,
@@ -60,7 +69,7 @@ import {
   buildQualityBaseline,
   diffQualityBaselines,
   qualityBaselineChanged,
-  qualityRegressionProblems,
+  qualityRegressionWarnings,
   renderQualityDelta,
   type QualityBaseline,
   type QualityDelta,
@@ -92,10 +101,6 @@ interface Options {
   noCountryIndex: boolean;
   /** Try Google before Nominatim — for a deliberate one-time backfill. */
   googleFirst: boolean;
-  /** Explicitly accept a systemic-looking addition/removal cliff. */
-  allowLargeDiff: boolean;
-  /** Explicitly accept a systemic-looking quality regression. */
-  allowQualityRegression: boolean;
   /** Run bounded issue-specific repair attempts before the final analysis. */
   remediate: boolean;
   /** Maximum centres whose location/city evidence may be retried per run. */
@@ -118,8 +123,6 @@ function parseArgs(argv: string[]): Options {
     regeocode: false,
     noCountryIndex: false,
     googleFirst: false,
-    allowLargeDiff: false,
-    allowQualityRegression: false,
     remediate: true,
     remediationLimit: 100,
   };
@@ -150,9 +153,8 @@ function parseArgs(argv: string[]): Options {
     else if (arg === '--regeocode') opts.regeocode = true;
     else if (arg === '--no-country-index') opts.noCountryIndex = true;
     else if (arg === '--google-first') opts.googleFirst = true;
-    else if (arg === '--allow-large-diff') opts.allowLargeDiff = true;
-    else if (arg === '--allow-quality-regression') {
-      opts.allowQualityRegression = true;
+    else if (arg === '--allow-large-diff' || arg === '--allow-quality-regression') {
+      console.warn(`${arg} is deprecated. Dataset changes and quality regressions are reported as warnings.`);
     }
     else if (arg === '--no-remediate') opts.remediate = false;
     else if (arg === '--remediation-limit') {
@@ -172,6 +174,7 @@ function parseArgs(argv: string[]): Options {
       process.exit(1);
     }
   }
+  if (!/^(ALL|[A-Z]{2})$/.test(opts.country)) throw new Error('--country requires ALL or a two-letter country code');
   return opts;
 }
 
@@ -200,9 +203,6 @@ Usage: npm run ingest -- [options]
   --google-first        Try Google before Nominatim (fast one-time backfill)
   --no-country-index    Skip IELTS.org's own country listing; infer only
   --no-audit            Don't write the dedup audit file
-  --allow-large-diff    Override the systemic-change safety gate
-  --allow-quality-regression
-                        Override a confirmed systemic quality regression
   --no-remediate        Analyse only; do not attempt location/city repairs
   --remediation-limit n Max centres retried per run (default: 100)
   -h, --help            Show this help
@@ -236,35 +236,42 @@ async function main(): Promise<void> {
     DATA_DIR,
     `quality-baseline.${opts.country.toLowerCase()}.json`,
   );
-  const previous = await readPrevious(outFile);
+  const historyFile = path.join(REPO_ROOT, 'data', 'centre-history.json');
+  const history = await readCentreHistory(historyFile);
+  const previous = await readPrevious(outFile, opts.country);
   const previousAudit = await readPreviousAudit(auditFile);
   const previousQualityState = await readQualityState(qualityStateFile);
   const previousQualityBaseline = await readQualityBaseline(
     qualityBaselineFile,
     opts.country,
   );
+  const warnings: string[] = [];
   let onlineAvailabilityChanged = false;
 
   console.log(`\n▸ Reading sitemap`);
-  const sitemap = await readSitemap(opts.force);
-  console.log(
-    `  ${sitemap.slugs.length} unique centre slugs across ${sitemap.pages.length} pages`,
-  );
+  const sitemap = await sourceOrWarning('IELTS.org sitemap', warnings, async () => {
+    const result = await readSitemap(opts.force);
+    if (!result.slugs.length) throw new Error('no centre pages found');
+    console.log(`  ${result.slugs.length} unique centre slugs across ${result.pages.length} pages`);
+    return result;
+  });
 
-  let index: CountryIndex | null = null;
-  if (!opts.noCountryIndex) {
-    console.log(`\n▸ Reading IELTS.org's own country listing`);
-    index = await fetchCountryIndex(opts.force);
-    console.log(
-      `  ${index.stats.countries} countries, ${index.stats.slugs} centres attributed` +
-        (index.stats.unmappedCodes.length
-          ? ` (${index.stats.unmappedCodes.length} territory codes skipped: ${index.stats.unmappedCodes.join(', ')})`
-          : ''),
-    );
-  }
+  const index = opts.noCountryIndex
+    ? null
+    : await sourceOrWarning('IELTS.org country listings', warnings, async () => {
+      console.log(`\n▸ Reading IELTS.org's own country listing`);
+      const result = await fetchCountryIndex(opts.force);
+      if (!result.bySlug.size) throw new Error('no centre pages found');
+      const { countries, slugs, unmappedCodes } = result.stats;
+      const skipped = unmappedCodes.length
+        ? ` (${unmappedCodes.length} territory codes skipped: ${unmappedCodes.join(', ')})`
+        : '';
+      console.log(`  ${countries} countries, ${slugs} centres attributed${skipped}`);
+      return result;
+    });
 
   const discovery = unionCentreDiscoverySlugs(
-    sitemap.slugs,
+    sitemap?.slugs ?? [],
     index?.bySlug.keys() ?? [],
   );
   let slugs = prioritizeUnresolvedSlugs(
@@ -356,9 +363,10 @@ async function main(): Promise<void> {
 
   console.log(`  parsed ${parsed.length}, failed ${failures.length}`);
   if (sourceRateLimit.paused) {
-    console.warn('  source kept returning HTTP 429 after retries; remaining pages deferred until the next run');
+    warnings.push('IELTS.org rate limits persisted after retries. Remaining pages were deferred.');
   }
   if (failures.length) {
+    warnings.push(`${failures.length} centre source page(s) could not be fetched or parsed.`);
     for (const f of failures.slice(0, 10)) console.log(`    ✗ ${f.slug}: ${f.error}`);
     if (failures.length > 10) console.log(`    … and ${failures.length - 10} more`);
   }
@@ -373,6 +381,10 @@ async function main(): Promise<void> {
   }
 
   if (index) {
+    const osrReadable = await sourceOrWarning('One Skill Retake listing data', warnings, () => {
+      assertOsrListingCoverage(index.stats.globalOsrSlugs, index.stats.slugs);
+      return true;
+    });
     // Authoritative when it has an answer — the operator's own filing, not an
     // inference from address, currency or phone. Address parsing, the booking
     // link and the phone prefix remain the fallback for whatever this listing
@@ -387,8 +399,10 @@ async function main(): Promise<void> {
         // that context enables dedicated country rules while deliberately
         // disabling the old last-line city guess everywhere else.
         centre.address = parseAddress(centre.address.lines, known);
-        centre.offersOneSkillRetake = index.osrSlugs.has(centre.slug);
-        centre.oneSkillRetakeOnly = index.osrOnlySlugs.has(centre.slug);
+        if (osrReadable) {
+          centre.offersOneSkillRetake = index.osrSlugs.has(centre.slug);
+          centre.oneSkillRetakeOnly = index.osrOnlySlugs.has(centre.slug);
+        }
         if (centre.offersOneSkillRetake) osrCentres++;
         if (centre.oneSkillRetakeOnly) osrOnlySourcePages++;
         fromIndex++;
@@ -402,14 +416,25 @@ async function main(): Promise<void> {
     const previousOnlineAvailability = await readOnlineTestAvailability(
       onlineAvailabilityFile,
     );
-    assertOnlineListingCoverage(index.onlineCountries, previousOnlineAvailability);
     const nextOnlineOperators = {
       'British Council': [...index.onlineCountries.get('British Council')!].sort(),
       IDP: [...index.onlineCountries.get('IDP')!].sort(),
     };
-    onlineAvailabilityChanged =
+    const onlineProblems = [...index.onlineProblems];
+    try {
+      assertOnlineListingCoverage(index.onlineCountries);
+    } catch (error) {
+      onlineProblems.push((error as Error).message);
+    }
+    if (onlineProblems.length) {
+      warnings.push(`IELTS Online availability was left as-is. ${onlineProblems.join(' ')}`);
+    } else {
+      warnings.push(...onlineAvailabilityWarnings(index.onlineCountries, previousOnlineAvailability));
+    }
+    onlineAvailabilityChanged = onlineProblems.length === 0 && (
       !previousOnlineAvailability ||
-      JSON.stringify(previousOnlineAvailability.operators) !== JSON.stringify(nextOnlineOperators);
+      JSON.stringify(previousOnlineAvailability.operators) !== JSON.stringify(nextOnlineOperators)
+    );
     if (onlineAvailabilityChanged) {
       const nextOnlineAvailability: OnlineTestAvailability = {
         version: 1,
@@ -427,7 +452,7 @@ async function main(): Promise<void> {
           `(${nextOnlineOperators['British Council'].length} British Council, ` +
           `${nextOnlineOperators.IDP.length} IDP online markets)`,
       );
-    } else {
+    } else if (onlineProblems.length === 0) {
       console.log(
         `  IELTS Online availability unchanged ` +
           `(${nextOnlineOperators['British Council'].length} British Council, ` +
@@ -444,6 +469,15 @@ async function main(): Promise<void> {
     await fs.mkdir(DATA_DIR, { recursive: true });
     await fs.writeFile(namesFile, `${JSON.stringify(names, null, 2)}\n`, 'utf8');
     console.log(`  Wrote ${path.relative(process.cwd(), namesFile)} (${index.names.size} names)`);
+  } else if (previous && !opts.noCountryIndex) {
+    // Preserve the authoritative country mapping when only the sitemap works.
+    const previousCountry = new Map(previous.centres.flatMap((centre) =>
+      centreSourceSlugs(centre).map((slug) => [slug, centre.address.country] as const),
+    ));
+    for (const centre of parsed) {
+      const country = previousCountry.get(centre.slug);
+      if (country) centre.address = parseAddress(centre.address.lines, country);
+    }
   }
 
   const global = opts.country === 'ALL';
@@ -459,12 +493,25 @@ async function main(): Promise<void> {
   console.log(`\n▸ Deduplicating`);
   const deduped = dedupe(inCountry);
   const { links, pendingLinks } = deduped;
-  const refreshPlan = planPartialRefresh(deduped.clusters, previous?.centres ?? [], failures);
-  const { clusters, retained } = refreshPlan;
+  const attemptedOrRemoved = new Set([...slugs, ...removedSourcePages.map((page) => page.slug)]);
+  const discoveryIncomplete = !sitemap || !index || opts.limit !== null;
+  const unconfirmedOmissions = discoveryIncomplete || inCountry.length === 0
+    ? (previous?.centres ?? [])
+      .flatMap(centreSourceSlugs)
+      .filter((slug) => inCountry.length === 0 || !attemptedOrRemoved.has(slug))
+      .map((slug) => ({ slug }))
+    : [];
+  const { clusters, retained, deferredParsedSlugs, idCollisions } = planPartialRefresh(
+    deduped.clusters, previous?.centres ?? [], [...failures, ...unconfirmedOmissions],
+  );
   const retainedIds = new Set(retained.map((centre) => centre.id));
+  if (idCollisions.length) {
+    const ids = idCollisions.map(({ id }) => id).join(', ');
+    warnings.push(`${idCollisions.length} centre ID collision(s) deferred updates for: ${ids}.`);
+  }
   if (clusters.length === 0 && retained.length === 0) {
     throw new Error(
-      `No centres matched country ${opts.country}. Check address parsing before writing a dataset.`,
+      `No usable centre records for ${opts.country} and no previous dataset to keep. ${warnings.join(' ')}`,
     );
   }
   console.log(
@@ -475,7 +522,7 @@ async function main(): Promise<void> {
   for (const l of links) byReason.set(l.reason, (byReason.get(l.reason) ?? 0) + 1);
   for (const [reason, n] of byReason) console.log(`    ${reason}: ${n}`);
   if (retained.length) {
-    console.warn(`  keeping ${retained.length} previous centre record(s) after source failures; other centres will refresh`);
+    warnings.push(`${retained.length} centre(s) kept their previous records because they could not be safely refreshed.`);
   }
 
   // Keyed by centre id so an already-resolved address needs no lookup at all.
@@ -508,7 +555,8 @@ async function main(): Promise<void> {
     (cluster) => {
       const id = clusterId(cluster);
       return resolveCluster(cluster, cache, {
-        previous: id ? priorById.get(id) : undefined,
+        previous: priorById.get(id),
+        historical: findHistoricalCentre(history, id, cluster),
         regeocode: opts.regeocode,
         preferGoogle: opts.googleFirst,
         reuseLegacyPrior: opts.noGeocode,
@@ -529,7 +577,7 @@ async function main(): Promise<void> {
   const overrideResult = applyCentreOverrides(centres, overrides);
   console.log(`  ${overrideResult.applied.length} applied`);
   for (const id of overrideResult.missing) {
-    console.warn(`    ⚠ override target no longer exists: ${id}`);
+    if (opts.country === 'ALL') warnings.push(`Reviewed correction target absent from this refresh: ${id}.`);
   }
 
   const generatedAt = new Date().toISOString();
@@ -589,7 +637,12 @@ async function main(): Promise<void> {
         `${localization.skippedNoKey} no-key skipped, ` +
         `${localization.skippedBudget} over-budget skipped, ${localization.failed} failed`,
     );
+    if (localization.failed) warnings.push(`${localization.failed} local-language location lookup(s) failed.`);
   }
+  for (const [provider, count] of [...cache.stats.providerFailures].sort()) {
+    warnings.push(`${count} ${provider} geocoding lookup(s) failed. Available location evidence was used.`);
+  }
+  if (cache.stats.budgetSkips) warnings.push(`${cache.stats.budgetSkips} geocoding lookup(s) exceeded the run budget.`);
   console.log(
     `  provider use: ${cache.stats.googleCalls} Google address, ` +
       `${cache.stats.placesCalls} Google Places, ${cache.stats.nominatimCalls} Nominatim, ` +
@@ -613,35 +666,13 @@ async function main(): Promise<void> {
     previousQualityBaseline,
     nextQualityBaseline,
   );
-  const qualityGateProblems = qualityRegressionProblems(
+  const qualityWarnings = qualityRegressionWarnings(
     previousQualityBaseline,
     qualityTrend,
   );
   const qualityFile = path.join(
     REPORT_DIR,
     `centre-quality.${opts.country.toLowerCase()}.json`,
-  );
-  await fs.mkdir(REPORT_DIR, { recursive: true });
-  await fs.writeFile(
-    qualityFile,
-    `${JSON.stringify(
-      {
-        ...quality.report,
-        sourceRefresh: {
-          retainedCentres: retained.map(({ id, name, lastSeenAt }) => ({ id, name, lastSeenAt })),
-          deferredParsedSlugs: refreshPlan.deferredParsedSlugs,
-        },
-        remediation,
-        trend: qualityTrend,
-        regressionGate: {
-          passed: qualityGateProblems.length === 0,
-          problems: qualityGateProblems,
-        },
-      },
-      null,
-      2,
-    )}\n`,
-    'utf8',
   );
   console.log(`  ${quality.report.summary.centresAnalysed} centres checked`);
   console.log(
@@ -666,12 +697,18 @@ async function main(): Promise<void> {
   }
 
   const stats = buildStats(
-    sitemap.slugs.length,
+    sitemap?.slugs.length ?? 0,
     index ? discovery.slugs.length : undefined,
     parsed.length,
     inCountry.length,
     centres,
   );
+  if (global && stats.publishable === 0) {
+    throw new Error('The worldwide refresh produced no publishable centre records.');
+  }
+  if (new Set(centres.map((centre) => centre.id)).size !== centres.length) {
+    throw new Error('The refresh produced duplicate centre IDs.');
+  }
   const dataset: CentreDataset = {
     version: 3,
     country: opts.country,
@@ -687,15 +724,47 @@ async function main(): Promise<void> {
   for (const c of diff.removed.slice(0, 15)) console.log(`    - ${c.name}`);
   for (const c of diff.changed.slice(0, 15)) console.log(`    ~ ${c.name} (${c.fields.join(', ')})`);
 
-  const diffProblems = [
-    ...diffSafetyProblems(diff, previous?.centres.length ?? 0),
-    ...osrSafetyProblems(previous, dataset),
-  ];
-  const safetyProblems = [
-    ...diffProblems,
-    ...qualityGateProblems,
-  ];
+  const osrChanges = diffOsrBadges(previous, dataset);
+  const nextHistory = archiveDepartedCentres(history, previous?.centres ?? [], centres, generatedAt);
+  const historyChanged = nextHistory.length !== history.length ||
+    nextHistory.some((entry, i) => entry !== history[i]);
+  warnings.push(
+    ...datasetChangeWarnings(diff, previous?.centres.length ?? 0),
+    ...osrChangeWarnings(osrChanges),
+    ...qualityWarnings,
+  );
+  const { quarantinedNewCentres, newCentresNeedingReview } = quality.report.summary;
+  const regressions = qualityTrend.newIssues.filter((issue) => issue.severity !== 'info').length;
+  if (quarantinedNewCentres) warnings.push(`${quarantinedNewCentres} new centre source(s) were quarantined or unresolved.`);
+  if (newCentresNeedingReview) warnings.push(`${newCentresNeedingReview} publishable new centre(s) have quality warnings.`);
+  if (regressions) warnings.push(`${regressions} new quality issue(s) appeared on existing centres.`);
+
+  const qualityArtifact = {
+    ...quality.report,
+    warnings,
+    osrChanges,
+    sourceRefresh: {
+      retainedCentres: retained.map(({ id, name, lastSeenAt }) => ({ id, name, lastSeenAt })),
+      deferredParsedSlugs,
+      idCollisions,
+    },
+    remediation,
+    trend: qualityTrend,
+    qualityRegressionWarnings: qualityWarnings,
+  };
+  await fs.mkdir(REPORT_DIR, { recursive: true });
+  await fs.writeFile(qualityFile, `${JSON.stringify(qualityArtifact, null, 2)}\n`, 'utf8');
+
+  for (const warning of warnings) {
+    console.warn(process.env.GITHUB_ACTIONS === 'true'
+      ? `::warning::${warning.replaceAll('%', '%25').replaceAll('\r', '%0D').replaceAll('\n', '%0A')}`
+      : `Warning: ${warning}`);
+  }
   const nextState = nextQualityState(quality.report, previousQualityState);
+  if (nextState && previousQualityState && discoveryIncomplete) {
+    const notRevisited = previousQualityState.unresolvedSourceSlugs.filter((slug) => !attemptedOrRemoved.has(slug));
+    nextState.unresolvedSourceSlugs = [...new Set([...nextState.unresolvedSourceSlugs, ...notRevisited])].sort();
+  }
   const discoveryStateChanged = qualityStateChanged(
     previousQualityState,
     nextState,
@@ -704,32 +773,21 @@ async function main(): Promise<void> {
   await reportToCi(
     diff,
     quality.report,
-    qualityFile,
-    safetyProblems,
-    discoveryStateChanged,
-    baselineChanged,
+    warnings,
+    { discoveryStateChanged, baselineChanged, onlineAvailabilityChanged, historyChanged },
     qualityTrend,
     remediation,
-    onlineAvailabilityChanged,
     retained,
   );
 
-  const enforcedSafetyProblems = [
-    ...(opts.allowLargeDiff ? [] : diffProblems),
-    ...(opts.allowQualityRegression ? [] : qualityGateProblems),
-  ];
-  if (enforcedSafetyProblems.length) {
-    // Signal the workflow that this exit is a deliberate safety refusal, not a
-    // crash. The geocode cache was already saved after resolution; its entries
-    // are raw provider answers for addresses, independent of which centres the
-    // gate rejected, so CI keeps them instead of re-billing them next run.
-    if (process.env.GITHUB_OUTPUT) {
-      await fs.appendFile(process.env.GITHUB_OUTPUT, 'write_blocked=true\n', 'utf8');
-    }
-    throw new Error(
-      `Dataset write blocked by automated safety analysis:\n- ${enforcedSafetyProblems.join('\n- ')}` +
-        '\nInspect the quality artifact. Confirmed systemic dataset and quality changes require their separate override flags.',
-    );
+  if (historyChanged) {
+    // Save departing rows before the active write so an interrupted local run
+    // can retry without losing historical locations.
+    const temporary = `${historyFile}.${process.pid}.tmp`;
+    await fs.mkdir(path.dirname(historyFile), { recursive: true });
+    await fs.writeFile(temporary, serializeCentreHistory(nextHistory), 'utf8');
+    await fs.rename(temporary, historyFile);
+    console.log(`▸ Wrote ${path.relative(REPO_ROOT, historyFile)} (${nextHistory.length} historical locations)`);
   }
   if (discoveryStateChanged && nextState) {
     await fs.mkdir(DATA_DIR, { recursive: true });
@@ -819,12 +877,26 @@ async function main(): Promise<void> {
   console.log(`\nDone in ${((Date.now() - started) / 1000).toFixed(1)}s\n`);
 }
 
-async function readPrevious(file: string): Promise<CentreDataset | null> {
+async function sourceOrWarning<T>(label: string, warnings: string[], read: () => T | Promise<T>): Promise<T | null> {
   try {
-    return JSON.parse(await fs.readFile(file, 'utf8')) as CentreDataset;
-  } catch {
+    return await read();
+  } catch (error) {
+    warnings.push(`${label} was unavailable. ${(error as Error).message}`);
     return null;
   }
+}
+
+async function readPrevious(file: string, country: string): Promise<CentreDataset | null> {
+  const raw = await fs.readFile(file, 'utf8').catch((error: NodeJS.ErrnoException) => {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  });
+  if (raw === null) return null;
+  const dataset = JSON.parse(raw) as CentreDataset;
+  if (dataset.country !== country || !Array.isArray(dataset.centres)) {
+    throw new Error(`Invalid centre dataset: ${file}`);
+  }
+  return dataset;
 }
 
 async function readPreviousAudit(
@@ -921,50 +993,35 @@ async function writeQualityBaseline(
 async function reportToCi(
   diff: DatasetDiff,
   quality: CentreQualityReport,
-  qualityFile: string,
-  safetyProblems: string[],
-  qualityStateChanged: boolean,
-  baselineChanged: boolean,
+  warnings: string[],
+  changes: {
+    discoveryStateChanged: boolean;
+    baselineChanged: boolean;
+    onlineAvailabilityChanged: boolean;
+    historyChanged: boolean;
+  },
   qualityTrend: QualityDelta,
   remediation: RemediationReport,
-  onlineAvailabilityChanged: boolean,
   retained: Centre[],
 ): Promise<void> {
   const { GITHUB_OUTPUT, GITHUB_STEP_SUMMARY } = process.env;
+  const { discoveryStateChanged, baselineChanged, onlineAvailabilityChanged, historyChanged } = changes;
 
   if (GITHUB_OUTPUT) {
-    const changed =
-      diff.meaningful || qualityStateChanged || baselineChanged || onlineAvailabilityChanged;
-    const summary =
-      diff.meaningful
-        ? summariseDiff(diff)
-        : qualityStateChanged
-          ? 'Quality discovery state updated'
-          : baselineChanged
-            ? 'Quality baseline updated'
-            : onlineAvailabilityChanged
-              ? 'IELTS Online availability updated'
-            : summariseDiff(diff);
-    const actionableRegressions = qualityTrend.newIssues.filter(
-      (issue) => issue.severity !== 'info',
-    ).length;
+    const summary = [
+      diff.meaningful && summariseDiff(diff),
+      discoveryStateChanged && 'Quality discovery state updated',
+      baselineChanged && 'Quality baseline updated',
+      onlineAvailabilityChanged && 'IELTS Online availability updated',
+      historyChanged && 'Centre history updated',
+    ].find((message) => message !== false);
     await fs.appendFile(
       GITHUB_OUTPUT,
       [
-        `changed=${changed}`,
-        `summary=${summary}`,
-        `quality_report=${path.relative(REPO_ROOT, qualityFile)}`,
-        `new_centres=${quality.summary.newCentres}`,
-        `new_centres_needing_review=${quality.summary.newCentresNeedingReview}`,
-        `quarantined_new_centres=${quality.summary.quarantinedNewCentres}`,
-        `quality_regressions=${actionableRegressions}`,
-        `quality_improvements=${qualityTrend.summary.resolvedIssues}`,
+        `changed=${summary !== undefined}`,
+        `summary=${summary ?? summariseDiff(diff)}`,
+        `warnings=${JSON.stringify(warnings)}`,
         `remediations_accepted=${remediation.accepted}`,
-        `quality_blocked=${safetyProblems.length > 0}`,
-        `quality_state_changed=${qualityStateChanged}`,
-        `quality_baseline_changed=${baselineChanged}`,
-        `retained_centres=${retained.length}`,
-        `source_page_failures=${quality.summary.failedPreviouslyKnownSourcePages}`,
         '',
       ].join('\n'),
       'utf8',
@@ -972,16 +1029,16 @@ async function reportToCi(
   }
 
   if (GITHUB_STEP_SUMMARY) {
-    const safety = safetyProblems.length
-      ? `\n\n## Dataset safety gate\n\n${safetyProblems.map((problem) => `- ❌ ${problem}`).join('\n')}\n`
-      : '\n\n_Dataset safety gate passed._\n';
+    const warningSummary = warnings.length
+      ? `\n\n## Refresh warnings\n\n${warnings.map((warning) => `- ${warning}`).join('\n')}\n`
+      : '';
     await fs.appendFile(
       GITHUB_STEP_SUMMARY,
       `## Centre refresh — ${summariseDiff(diff)}\n\n${renderDiff(diff)}\n\n` +
         `${renderQualityReport(quality)}\n\n${renderRemediationReport(remediation)}\n\n` +
-        `${renderQualityDelta(qualityTrend)}${safety}` +
+        `${renderQualityDelta(qualityTrend)}${warningSummary}` +
         (retained.length
-          ? `\n## Centres kept after source failures (${retained.length})\n\n` +
+          ? `\n## Centres kept from the previous dataset (${retained.length})\n\n` +
             'Other centres can update. These records keep their last successful refresh dates and are retried next run.\n\n' +
             retained.slice(0, 50).map((centre) => `- \`${centre.id}\` — last refreshed ${centre.lastSeenAt}`).join('\n') + '\n'
           : ''),
