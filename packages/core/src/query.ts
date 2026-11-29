@@ -39,7 +39,7 @@ export interface CentreFilter {
   /** @deprecated Use `testModules` and `testCategories`. */
   testKinds?: TestKind[];
   deliveryModes?: OfferingDeliveryMode[];
-  /** Only centres explicitly marked by IELTS.org as offering One Skill Retake. */
+  /** Only centres an official source lists for One Skill Retake. */
   oneSkillRetake?: boolean;
   maxPrice?: number;
   /** Include centres that do not meet the listing publication rule. */
@@ -161,7 +161,7 @@ export function filterCentres(
     if (filter.oneSkillRetake && !c.offersOneSkillRetake) continue;
     if (city && normaliseText(c.address.city ?? '') !== city) continue;
 
-    // IELTS.org can list a venue specifically for OSR without publishing a
+    // An official source can list a venue specifically for OSR without publishing a
     // full Academic/GT offering there. It should participate only in an
     // explicit OSR search; the ordinary module/delivery defaults must not
     // silently erase it once that feature is selected.

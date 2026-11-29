@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-11-29T20:53:32.938Z",
+  "records": [
+    {
+      "id": "bc-osr-chongqing-liangjiang-new-area",
+      "name": "BC OSR Chongqing Liangjiang New Area Test Centre",
+      "city": "Chongqing",
+      "sourceName": "BC雅思单科重考重庆两江新区考点",
+      "address": "重庆市两江新区食品城大道18号重庆广告产业园3栋5楼506"
+    },
+    {
+      "id": "bc-osr-ningbo-yinzhou-district",
+      "name": "BC OSR Ningbo Yinzhou District Test Centre",
+      "city": "Ningbo",
+      "sourceName": "BC雅思单科重考宁波鄞州区考点",
+      "address": "浙江省宁波市鄞州区首南东路下应悦邻汇3楼L301"
+    },
+    {
+      "id": "bc-osr-qingdao-laoshan-district",
+      "name": "BC OSR Qingdao Laoshan District Test Centre",
+      "city": "Qingdao",
+      "sourceName": "BC雅思单科重考青岛崂山区考点",
+      "address": "山东省青岛市崂山区同安路国信体育场篮球馆3号门（同安妇婴医院对面右转前行100米)"
+    },
+    {
+      "id": "bc-osr-shanghai-jingan-district",
+      "name": "BC OSR Shanghai Jing'an District Test Centre",
+      "city": "Shanghai",
+      "sourceName": "BC雅思单科重考上海静安区考点",
+      "address": "上海市静安区江场西路1717号长途客运北站综合楼5楼"
+    },
+    {
+      "id": "bc-osr-shanghai-putuo-district",
+      "name": "BC OSR Shanghai Putuo District Test Centre",
+      "city": "Shanghai",
+      "sourceName": "BC雅思单科重考上海普陀区考点",
+      "address": "上海市普陀区云岭西路600弄金环商务花园南园6号楼7楼"
+    },
+    {
+      "id": "bc-osr-shenzhen-nanshan-district",
+      "name": "BC OSR Shenzhen Nanshan District Test Centre",
+      "city": "Shenzhen",
+      "sourceName": "BC雅思单科重考深圳南山区考点",
+      "address": "深圳市南山区粤海街道学府路深圳软件产业基地1栋c座2楼"
+    },
+    {
+      "id": "bc-osr-shenyang-hunnan-district",
+      "name": "BC OSR Shenyang Hunnan District Test Centre",
+      "city": "Shenyang",
+      "sourceName": "BC雅思单科重考沈阳浑南区考点",
+      "address": "辽宁省沈阳市浑南区浑南中路25号，沈阳建筑大学教学区内，B3馆2楼"
+    },
+    {
+      "id": "bc-osr-shijiazhuang-qiaoxi-district",
+      "name": "BC OSR Shijiazhuang Qiaoxi District Test Centre",
+      "city": "Shijiazhuang",
+      "sourceName": "BC雅思单科重考石家庄桥西区考点",
+      "address": "河北省石家庄市桥西区广平街10号南楼一层"
+    },
+    {
+      "id": "bc-osr-tianjin-university-of-technology",
+      "name": "BC OSR Tianjin University of Technology Test Centre",
+      "city": "Tianjin",
+      "sourceName": "BC雅思单科重考天津理工大学考点",
+      "address": "天津市西青区宾水西道391号天津理工大学20号楼1楼"
+    },
+    {
+      "id": "bc-osr-wuhan-wuchang-district",
+      "name": "BC OSR Wuhan Wuchang District Test Centre",
+      "city": "Wuhan",
+      "sourceName": "BC雅思单科重考武汉武昌区考点",
+      "address": "湖北省武汉市武昌区徐东大街308号M环球中心D座"
+    },
+    {
+      "id": "bc-osr-xian-yanta-district",
+      "name": "BC OSR Xi'an Yanta District Test Centre",
+      "city": "Xi'an",
+      "sourceName": "BC雅思单科重考西安雁塔区考点",
+      "address": "陕西省西安市雁塔区吉祥路179号世纪商务大厦8层A座"
+    },
+    {
+      "id": "bc-osr-changsha-yuelu-district",
+      "name": "BC OSR Changsha Yuelu District Test Centre",
+      "city": "Changsha",
+      "sourceName": "BC雅思单科重考长沙岳麓区考点",
+      "address": "湖南省长沙市岳麓区西二环一段588号大麓名山科教园南栋6楼"
+    },
+    {
+      "id": "bc-osr-zhengzhou-university-of-technology",
+      "name": "BC OSR Zhengzhou University of Technology Test Centre",
+      "city": "Zhengzhou",
+      "sourceName": "BC雅思单科重考郑州工程技术学院考点",
+      "address": "河南省郑州市郑东新区王新街9号郑州工程技术学院龙子湖校区综合办公楼一楼"
+    }
+  ]
+}

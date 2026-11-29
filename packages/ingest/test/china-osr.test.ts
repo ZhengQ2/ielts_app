@@ -1,0 +1,84 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import type { Centre } from '@ielts-map/core';
+import { applyChinaOsrSnapshot } from '@ielts-map/core/china-osr';
+import { filterCentres } from '@ielts-map/core';
+import { parseChinaOsrVenues, scanChinaOsrVenues } from '../src/china-osr.ts';
+
+const beijingAddress = '北京市朝阳区东三环北路8号亮马河大厦办公楼1座3层';
+const officialTable = `
+  <p>以下5个考点</p>
+  <table><thead><tr><th>城市</th><th>考点名称</th><th>考点位置</th></tr></thead><tbody>
+    <tr><td rowspan="2">北京</td><td><span>BC雅思北京机考中心</span></td><td>${beijingAddress}</td></tr>
+    <tr><td>BC雅思北京国贸商圈考场机考考点</td><td>北京市朝阳区团结湖南里17号团结湖大厦</td></tr>
+    <tr><td>西安</td><td>BC雅思单科重考西安雁塔区考点</td><td>陕西省西安市雁塔区吉祥路179号</td></tr>
+    <tr><td>重庆</td><td>BC雅思单科重考重庆两江新区考点</td><td>重庆市两江新区食品城大道18号</td></tr>
+    <tr><td>天津</td><td>BC雅思单科重考天津理工大学考点</td><td>天津市西青区宾水西道391号</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </tbody></table>`;
+
+const fullTestCentre = {
+  id: 'beijing-canonical',
+  name: 'British Council Beijing',
+  ieltsOrgSlug: 'beijing-canonical',
+  mergedSlugs: ['british-council-beijing'],
+  operator: 'British Council',
+  address: { country: 'CN', raw: '3F, Landmark Tower 1, 8 East Third Ring Road North, Chaoyang, Beijing' },
+  sources: [],
+  isPublishable: true,
+  offerings: [{ kind: 'academic', format: 'computer_delivered', module: 'academic' }],
+} as Centre;
+
+test('scans remaining rows after an unmatched full test centre and retains a verified match', () => {
+  const parsed = parseChinaOsrVenues(officialTable);
+  assert.equal(parsed[1]?.sourceCity, '北京');
+  const scan = scanChinaOsrVenues(officialTable, [fullTestCentre]);
+  assert.equal(scan.venuesScanned, 5);
+  assert.equal(scan.issues.length, 1);
+  assert.match(scan.issues[0]!.message, /british-council-beijing-cbd-venue; found 0/);
+  assert.deepEqual(scan.records.filter((record) => 'name' in record).map(({ name }) => name).sort(), [
+    'BC OSR Chongqing Liangjiang New Area Test Centre',
+    'BC OSR Tianjin University of Technology Test Centre',
+    "BC OSR Xi'an Yanta District Test Centre",
+  ]);
+
+  const snapshot = { records: scan.records, generatedAt: '2026-11-29T00:00:00.000Z' };
+  const combined = applyChinaOsrSnapshot([fullTestCentre], snapshot);
+  const matched = combined[0]!;
+  assert.equal(matched.offersOneSkillRetake, true);
+  assert.equal(matched.oneSkillRetakeOnly, undefined);
+  assert.equal(matched.sources[0]?.source, 'British Council China');
+  const standalone = combined.slice(1);
+  assert.equal(standalone.length, 3);
+  assert.ok(standalone.every((centre) => centre.oneSkillRetakeOnly && centre.offerings.length === 0));
+  assert.deepEqual(filterCentres(standalone, { oneSkillRetake: true }).map(({ id }) => id), standalone.map(({ id }) => id));
+});
+
+test('checks both the operator and the street number before applying a full-test badge', () => {
+  for (const candidate of [
+    { ...fullTestCentre, operator: 'IDP' } as const,
+    { ...fullTestCentre, address: { ...fullTestCentre.address, raw: fullTestCentre.address.raw.replace('8 East', '18 East') } },
+  ]) {
+    const scan = scanChinaOsrVenues(officialTable, [candidate]);
+    assert.equal(scan.issues.length, 2);
+    assert.equal(scan.records.some((record) => 'fullTestSlug' in record), false);
+  }
+  const moved = scanChinaOsrVenues(officialTable.replace('北路8号', '北路18号'), [fullTestCentre]);
+  assert.match(moved.issues[0]!.message, /OSR address changed/);
+});
+
+test('rejects a truncated listing and flags an unreviewed translation while processing other venues', () => {
+  assert.throws(() => scanChinaOsrVenues(officialTable.replace('以下5', '以下6'), []), /venue count mismatch/);
+  const scan = scanChinaOsrVenues(officialTable.replace('重庆两江新区考点', '重庆雁塔区考点'), [fullTestCentre]);
+  assert.equal(scan.venuesScanned, 5);
+  assert.equal(scan.records.length, 3);
+  assert.ok(scan.issues.some(({ venue }) => venue.sourceName.includes('重庆雁塔区')));
+});
+
+test('a newly listed district resolves from the administrative dataset', () => {
+  const table = officialTable.replaceAll('雁塔区', '未央区');
+  const scan = scanChinaOsrVenues(table, [fullTestCentre]);
+  assert.equal(scan.issues.length, 1);
+  assert.ok(scan.records.some((record) => 'name' in record &&
+    record.name === "BC OSR Xi'an Weiyang District Test Centre"));
+});

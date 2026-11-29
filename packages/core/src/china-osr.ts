@@ -1,0 +1,102 @@
+import { BRITISH_COUNCIL_CHINA_OSR_GUIDE } from './after-test.ts';
+import { offeringModule } from './offerings.ts';
+import type { Centre, CentreSourceRef } from './types.ts';
+
+export interface ChinaOsrVenue {
+  sourceName: string;
+  address: string;
+}
+
+export type ChinaOsrRecord = ChinaOsrVenue & (
+  | { fullTestSlug: string; fullTestAddress: string }
+  | { id: string; name: string; city: string }
+);
+
+export interface ChinaOsrSnapshot {
+  generatedAt: string | null;
+  records: ChinaOsrRecord[];
+}
+
+export function isChinaFullTestCentre(centre: Centre): boolean {
+  return centre.operator === 'British Council' && centre.address.country === 'CN' &&
+    centre.isPublishable && !centre.oneSkillRetakeOnly && centre.offerings.some((offering) => {
+      const module = offeringModule(offering);
+      return offering.kind !== 'osr' && offering.format === 'computer_delivered' &&
+        (module === 'academic' || module === 'general_training');
+    });
+}
+
+export function applyChinaOsrSnapshot(
+  centres: readonly Centre[],
+  snapshot: ChinaOsrSnapshot,
+): Centre[] {
+  const { generatedAt } = snapshot;
+  if (!generatedAt) return [...centres];
+
+  const fullTestRecords = new Map(snapshot.records.flatMap((record) =>
+    'fullTestSlug' in record ? [[record.fullTestSlug, record] as const] : [],
+  ));
+  const ids = new Set(centres.map((centre) => centre.id));
+  const slugs = new Set(centres.flatMap((centre) => [centre.ieltsOrgSlug, ...centre.mergedSlugs]));
+  const sourceFor = (externalSlug: string): CentreSourceRef => ({
+    source: 'British Council China',
+    externalSlug,
+    url: BRITISH_COUNCIL_CHINA_OSR_GUIDE,
+    seenAt: generatedAt,
+    stillPresent: true,
+  });
+
+  const combined = centres.map((centre) => {
+    if (!isChinaFullTestCentre(centre)) return centre;
+    const record = [centre.ieltsOrgSlug, ...centre.mergedSlugs]
+      .map((slug) => fullTestRecords.get(slug))
+      .find((candidate) => candidate?.fullTestAddress === centre.address.raw);
+    if (!record) return centre;
+    return {
+      ...centre,
+      offersOneSkillRetake: true,
+      sources: [...centre.sources, sourceFor(record.fullTestSlug)],
+    };
+  });
+
+  for (const record of snapshot.records) {
+    if (!('id' in record) || ids.has(record.id) || slugs.has(record.id)) continue;
+    ids.add(record.id);
+    combined.push({
+      id: record.id,
+      ieltsOrgSlug: record.id,
+      name: record.name,
+      operator: 'British Council',
+      operatorSource: 'name',
+      externalId: null,
+      mergedSlugs: [],
+      address: {
+        raw: record.address,
+        lines: [record.address],
+        city: record.city,
+        citySource: 'address_rule',
+        region: null,
+        postcode: null,
+        country: 'CN',
+      },
+      contact: { phones: [], emails: [], websites: [] },
+      phone: null,
+      geo: null,
+      googlePlaceId: null,
+      formats: [],
+      offerings: [],
+      priceFromText: null,
+      parsedPriceFrom: null,
+      parsedCurrency: null,
+      bookingUrl: null,
+      offersOneSkillRetake: true,
+      oneSkillRetakeOnly: true,
+      isPublishable: true,
+      confidence: 1,
+      sources: [sourceFor(record.id)],
+      firstSeenAt: generatedAt,
+      lastSeenAt: generatedAt,
+    });
+  }
+  return combined;
+}

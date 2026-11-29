@@ -8,7 +8,8 @@
   "types": "./src/index.ts",
   "exports": {
     ".": "./src/index.ts",
-    "./dataset": "./src/dataset.ts"
+    "./dataset": "./src/dataset.ts",
+    "./china-osr": "./src/china-osr.ts"
   },
   "files": ["src", "data"],
   "scripts": {

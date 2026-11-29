@@ -237,7 +237,7 @@ export interface Centre {
   operatorSource: OperatorSource;
   /** BC only: the `location=` id from the booking link. IDP links carry none. */
   externalId: string | null;
-  /** Canonical IELTS.org page slug for this centre. */
+  /** Canonical directory slug, usually the corresponding IELTS.org page slug. */
   ieltsOrgSlug: string;
   /** Slugs merged into this record by dedup (§5.4). */
   mergedSlugs: string[];
@@ -267,10 +267,10 @@ export interface Centre {
   parsedPriceFrom: number | null;
   parsedCurrency: string | null;
   bookingUrl: string | null;
-  /** True only when IELTS.org's country listing marks this centre for One Skill Retake. */
+  /** An official source lists One Skill Retake at this centre. */
   offersOneSkillRetake?: boolean;
   /**
-   * IELTS.org publishes OSR for this venue but no full Academic, General
+   * The source publishes OSR for this venue but no full Academic, General
    * Training, UKVI or SELT test after all duplicate source pages are merged.
    */
   oneSkillRetakeOnly?: boolean;
@@ -279,7 +279,7 @@ export interface Centre {
   /**
    * Listing eligibility, not evidence that a centre is currently open.
    * Requires at least one offering carrying source-published fee text, except
-   * for an explicit IELTS.org OSR-only listing.
+   * for an official OSR-only listing.
    */
   isPublishable: boolean;
   /** Cross-source agreement, 0..1. */
