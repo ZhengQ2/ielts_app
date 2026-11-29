@@ -18,6 +18,7 @@
     "typecheck": "tsc -b packages/core packages/ingest --pretty",
     "test": "node --test --experimental-strip-types \"packages/*/test/*.test.ts\" \"scripts/*.test.mjs\" && python3 scripts/test-internal-api-validation.py",
     "ingest": "npm run ingest --workspace @ielts-map/ingest --",
+    "scan:china-osr": "node --experimental-strip-types packages/ingest/src/china-osr-cli.ts",
     "localize": "npm run localize --workspace @ielts-map/ingest --",
     "neutral-pilot": "npm run neutral-pilot --workspace @ielts-map/ingest --",
     "apple-map-pilot": "npm run apple-map-pilot --workspace @ielts-map/ingest --",

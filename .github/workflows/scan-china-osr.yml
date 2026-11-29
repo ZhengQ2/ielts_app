@@ -1,0 +1,102 @@
+name: Scan British Council China One Skill Retake centres
+
+on:
+  schedule:
+    # Tuesday, after the Monday worldwide refresh.
+    - cron: '0 5 * * 2'
+  workflow_dispatch:
+
+concurrency:
+  group: repository-data-writes
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      source_sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+      - run: npm test
+
+      - name: Scan and reconcile the official venue list
+        id: crawl
+        continue-on-error: true
+        run: npm run scan:china-osr -- --write
+
+      - name: Upload the venue scan report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: china-osr-scan
+          path: .artifacts/china-osr-scan.json
+          if-no-files-found: warn
+          include-hidden-files: true
+
+      - name: Check for verified venue changes
+        id: changes
+        run: |
+          if ! git diff --quiet -- packages/core/data/china-osr.json; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build and verify the website with verified venue changes
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          NEXT_PUBLIC_GOOGLE_MAPS_API_KEY: ${{ secrets.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY }}
+          NEXT_PUBLIC_GOOGLE_MAP_ID: ${{ secrets.NEXT_PUBLIC_GOOGLE_MAP_ID }}
+        run: |
+          npm run build
+          node scripts/verify-site-deployment.mjs apps/web/out
+
+      - name: Upload the validated website
+        if: steps.changes.outputs.changed == 'true' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: china-osr-site-${{ github.run_attempt }}
+          path: apps/web/out/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Commit the verified venue snapshot
+        id: commit
+        if: steps.changes.outputs.changed == 'true' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add packages/core/data/china-osr.json
+          git commit -m 'Refresh British Council China OSR venues [skip ci]'
+          git push
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Fail the crawl for venues needing review or source errors
+        if: ${{ !cancelled() && steps.crawl.outcome == 'failure' }}
+        run: exit 1
+
+  publish:
+    needs: scan
+    # An unmatched venue fails the scan job, but verified changes can still publish.
+    if: ${{ !cancelled() && needs.scan.outputs.source_sha != '' }}
+    permissions:
+      contents: read
+      id-token: write
+    uses: ./.github/workflows/deploy-site.yml
+    with:
+      build_artifact: china-osr-site-${{ github.run_attempt }}
+      source_sha: ${{ needs.scan.outputs.source_sha }}
+    secrets: inherit
