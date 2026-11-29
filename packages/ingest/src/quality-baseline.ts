@@ -379,7 +379,7 @@ function countryDeltas(
  * Block systemic regressions, not ordinary source changes. Smaller deltas are
  * still visible in CI but can flow through unattended.
  */
-export function qualityRegressionProblems(
+export function qualityRegressionWarnings(
   previous: QualityBaseline | null,
   delta: QualityDelta,
 ): string[] {
@@ -394,19 +394,19 @@ export function qualityRegressionProblems(
 
   if (warningOrError > issueLimit) {
     problems.push(
-      `${warningOrError} existing-centre quality issues appeared; automatic limit is ${issueLimit}`,
+      `${warningOrError} existing-centre quality issues appeared; warning threshold is ${issueLimit}`,
     );
   }
   if (delta.newlyNonPinnable.length > pinLimit) {
     problems.push(
-      `${delta.newlyNonPinnable.length} existing map pins became unsafe; automatic limit is ${pinLimit}`,
+      `${delta.newlyNonPinnable.length} existing map pins became unsafe; warning threshold is ${pinLimit}`,
     );
   }
   if (delta.decisionRegressions.filter(
     (item) => item.after === 'quarantined',
   ).length > quarantineLimit) {
     problems.push(
-      `${delta.decisionRegressions.filter((item) => item.after === 'quarantined').length} existing centres became quarantined; automatic limit is ${quarantineLimit}`,
+      `${delta.decisionRegressions.filter((item) => item.after === 'quarantined').length} existing centres became quarantined; warning threshold is ${quarantineLimit}`,
     );
   }
 
@@ -436,12 +436,12 @@ export function qualityRegressionProblems(
       ).length;
     if (existingPinRegression > countryPinLimit) {
       problems.push(
-        `${change.country}: existing non-pinnable locations increased by ${existingPinRegression}; automatic limit is ${countryPinLimit}`,
+        `${change.country}: existing non-pinnable locations increased by ${existingPinRegression}; warning threshold is ${countryPinLimit}`,
       );
     }
     if (existingQuarantineRegression > countryQuarantineLimit) {
       problems.push(
-        `${change.country}: existing quarantined centres increased by ${existingQuarantineRegression}; automatic limit is ${countryQuarantineLimit}`,
+        `${change.country}: existing quarantined centres increased by ${existingQuarantineRegression}; warning threshold is ${countryQuarantineLimit}`,
       );
     }
   }

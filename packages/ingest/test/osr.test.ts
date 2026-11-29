@@ -56,3 +56,14 @@ test('an unavailable country index preserves the previous OSR status', () => {
     { offersOneSkillRetake: true, oneSkillRetakeOnly: true },
   );
 });
+
+test('a new full-test offering clears OSR-only status even when badges are unavailable', () => {
+  assert.deepEqual(
+    resolveOneSkillRetakeStatus(
+      [{}],
+      [academic],
+      { offersOneSkillRetake: true, oneSkillRetakeOnly: true },
+    ),
+    { offersOneSkillRetake: true, oneSkillRetakeOnly: false },
+  );
+});

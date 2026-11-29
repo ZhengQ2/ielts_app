@@ -40,6 +40,7 @@ export interface CountryIndex {
   osrOnlySlugs: Set<string>;
   /** Current IELTS Online booking cards published by IELTS.org, by operator. */
   onlineCountries: Map<OnlineTestOperator, Set<string>>;
+  onlineProblems: string[];
   /** Countries enumerated, and slugs attributed. */
   stats: {
     countries: number;
@@ -86,27 +87,34 @@ export function parseOnlineTestOperators(html: string): OnlineTestOperator[] {
 
 export function assertOnlineListingCoverage(
   next: Map<OnlineTestOperator, Set<string>>,
-  previous?: OnlineTestAvailability | null,
 ): void {
   const total = [...next.values()].reduce((sum, countries) => sum + countries.size, 0);
   if (total < 50) {
     throw new Error(
       `IELTS.org Online parser found ${total} operator-country records; expected at least 50. ` +
-        'The listing markup may have changed, so the availability write is blocked.',
+        'The listing markup may have changed.',
     );
   }
-  if (!previous) return;
+}
+
+export function onlineAvailabilityWarnings(
+  next: Map<OnlineTestOperator, Set<string>>,
+  previous: OnlineTestAvailability | null,
+): string[] {
+  if (!previous) return [];
+  const warnings: string[] = [];
   for (const operator of ['British Council', 'IDP'] as const) {
     const before = new Set(previous.operators[operator] ?? []);
     const removed = [...before].filter((country) => !next.get(operator)?.has(country));
     const threshold = Math.max(3, Math.ceil(before.size * 0.2));
     if (removed.length >= threshold) {
-      throw new Error(
+      warnings.push(
         `IELTS.org Online availability removed ${removed.length}/${before.size} ${operator} markets ` +
-          `(${removed.join(', ')}); the guarded write is blocked pending review.`,
+        `(${removed.join(', ')}).`,
       );
     }
   }
+  return warnings;
 }
 
 const OPTION_RE = /<option[^>]*value="([^"]*)"[^>]*>\s*([^<]*?)\s*<\/option>/g;
@@ -184,7 +192,7 @@ export function assertOsrListingCoverage(osrSlugs: number, centreSlugs: number):
   if (osrSlugs < minimum) {
     throw new Error(
       `IELTS.org OSR parser found ${osrSlugs}/${centreSlugs} source cards; expected at least ${minimum}. ` +
-        'The listing markup may have changed, so the dataset write is blocked.',
+        'The listing markup may have changed.',
     );
   }
 }
@@ -212,6 +220,7 @@ export async function fetchCountryIndex(force = false): Promise<CountryIndex> {
     ['British Council', new Set()],
     ['IDP', new Set()],
   ]);
+  const onlineProblems: string[] = [];
   const unmappedCodes: string[] = [];
 
   for (const [i, { code3, name }] of options.entries()) {
@@ -232,8 +241,12 @@ export async function fetchCountryIndex(force = false): Promise<CountryIndex> {
     }
     for (const slug of parseOsrCentreSlugs(res.body)) osrSlugs.add(slug);
     for (const slug of parseOsrOnlyCentreSlugs(res.body)) osrOnlySlugs.add(slug);
-    for (const operator of parseOnlineTestOperators(res.body)) {
-      onlineCountries.get(operator)!.add(alpha2);
+    try {
+      for (const operator of parseOnlineTestOperators(res.body)) {
+        onlineCountries.get(operator)!.add(alpha2);
+      }
+    } catch (error) {
+      onlineProblems.push(`${alpha2}: ${(error as Error).message}`);
     }
 
     if ((i + 1) % 25 === 0 || i === options.length - 1) {
@@ -243,14 +256,13 @@ export async function fetchCountryIndex(force = false): Promise<CountryIndex> {
   process.stdout.write('\n');
 
   const globalOsrSlugs = osrSlugs.size;
-  assertOsrListingCoverage(globalOsrSlugs, bySlug.size);
-
   return {
     bySlug,
     names,
     osrSlugs,
     osrOnlySlugs,
     onlineCountries,
+    onlineProblems,
     stats: {
       countries: options.length,
       slugs: bySlug.size,

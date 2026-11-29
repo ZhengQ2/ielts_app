@@ -121,8 +121,6 @@ npm run ingest -- --country CA --limit 50
 | `--google-budget <n>` | Maximum Google requests for one run (default `500`) |
 | `--amap-budget <n>` | Maximum AMap requests across geocoding and localization (default `300`) |
 | `--mappls-budget <n>` | Maximum Mappls requests across geocoding and localization (default `300`) |
-| `--allow-large-diff` | Accept a confirmed large expansion/removal; never overrides a known-source fetch/parse failure |
-| `--allow-quality-regression` | Accept a confirmed systemic quality regression; separate from the dataset-size override |
 | `--no-remediate` | Run diagnostics without attempting location/city repairs |
 | `--remediation-limit <n>` | Bound repair attempts per run (default `100`) |
 
@@ -208,9 +206,19 @@ still builds, commits only if something moved, and publishes the validated websi
 
 The committed `quality-baseline.<country>.json` contains deterministic affected-centre and
 per-country counts. CI compares it with the final post-remediation analysis, reports existing
-regressions separately from issues on legitimate new centres, and blocks systemic quality cliffs.
-Ordinary deltas remain automatic. Repair work is prioritized by issue rate weighted by country
-cohort size and capped by both the remediation limit and the existing provider-call budget.
+regressions alongside issues on newly listed centres, and warns about large changes. The report
+includes the centre IDs that gained or lost One Skill Retake badges. Repair work is prioritized by
+issue rate weighted by country cohort size and capped by the remediation limit and provider budget.
+
+### Warning emails
+
+The refresh and deployment finish before the **Report refresh warnings** job runs. When the refresh
+reports warnings, this final job adds GitHub error annotations and marks the workflow as failed.
+The deployment job shows its own result. A refresh with no warnings skips the reporting job.
+
+To receive email, watch the repository and enable **Email** and **Only notify for failed workflows**
+under **System → Actions** in [GitHub notification settings](https://github.com/settings/notifications).
+GitHub sends scheduled-run notifications to the account associated with the workflow schedule.
 
 ### What happens when a new centre is discovered
 
@@ -242,14 +250,27 @@ ongoing rather than announced as new every week; the small committed
 previously known page fails to fetch or parse, its centre keeps the last verified record and
 original refresh timestamps while unrelated centres update normally. Merged offering pages and
 connected dedup identities are retained together to avoid partial offerings or duplicate records.
+When separate listings generate the same centre ID, their updates are deferred and the report
+lists the affected ID and source pages. Other centres can still publish.
 The job summary and quality artifact list the retained centres and source errors; failed pages
 are retried first on the next run so recurring quotas cannot starve the same pages. After three
 page fetches exhaust their retries with HTTP 429 without an intervening success, further page
 requests are deferred for that run instead of spending the whole job on the quota; previous
-records are kept and already fetched centres still update. HTTP 410
-removals and disappearance from discovery are still eligible
-for removal. A systemic-looking addition/removal cliff or quality regression still blocks the
-dataset write and deployment. A confirmed legitimate expansion can use `--allow-large-diff`.
+records are kept and already fetched centres still update. HTTP 410 and absence from both working
+discovery sources are evidence for removal. If a discovery source is unavailable, the crawler keeps
+records whose absence cannot be confirmed. If the listing parser cannot reliably read OSR or IELTS
+Online availability, it uses previously known data for that field where available. Large readable
+changes to listings, OSR, IELTS Online or centre quality generate warnings and can publish.
+An unusable dataset, a failing build, or a failed commit or deployment stops the affected work.
+
+### Historical centres
+
+`data/centre-history.json` keeps the last published record for each retired centre and address,
+including previous addresses when a centre moves. It was seeded from earlier published snapshots.
+The live directory continues to use the active dataset. If the same centre returns at the same
+address, the crawler can reuse a verified pin with archival rights. It rechecks the pin when newer
+evidence points to a different location. It retains Google Place IDs and uses them to request fresh
+coordinates when the current listing has a pin to corroborate them.
 
 Repairable location/city issues receive a bounded second resolution pass. A proposal is accepted
 only if it removes a targeted issue, improves the quality score, and introduces no new warning or
@@ -357,7 +378,7 @@ npm test
 Covers dedup identity rules, the geo confidence cascade, address parsing against every real page
 shape observed, parser/operator detection, new-centre quarantine, pin suppression, price-string
 preservation, operator-status matching/expiry, discovery-failure tracking, and systemic-diff
-safety gates.
+warnings, source fallback and historical pin reuse.
 
 ## Not in this phase
 

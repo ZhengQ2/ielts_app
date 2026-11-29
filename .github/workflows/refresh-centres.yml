@@ -16,16 +16,6 @@ on:
         description: "Google request budget (blank = CLI default of 500). Raise for a catch-up run after many source address edits."
         required: false
         default: ""
-      allow_large_diff:
-        description: "Override the removal/OSR change-rate gate. Only after confirming the removals in a blocked run's artifact."
-        type: boolean
-        required: false
-        default: false
-      allow_quality_regression:
-        description: "Override the existing-centre quality regression gate. Only after reviewing the quality trend."
-        type: boolean
-        required: false
-        default: false
 
 permissions:
   contents: write
@@ -40,6 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       source_sha: ${{ steps.source.outputs.sha }}
+      warnings: ${{ steps.warnings.outputs.messages }}
     # The crawl union is now ~2,000-2,500 pages, and fetching them alone takes
     # 45-52 minutes at FETCH_CONCURRENCY 4 (~1.5 s/page aggregate); resolve,
     # quality analysis and the site build add ~10-15 more. 60 minutes cut the
@@ -82,41 +73,21 @@ jobs:
           # may support matching, but localized addresses are not displayed.
           AMAP_API_KEY: ${{ secrets.AMAP_API_KEY }}
           MAPPLS_API_KEY: ${{ secrets.MAPPLS_API_KEY }}
-          # Manual-run overrides. Scheduled runs leave these empty/false, so
-          # every gate stays enforced. Passed via env, not interpolated into
-          # the script, so input text can never become shell syntax.
           INPUT_COUNTRY: ${{ inputs.country || 'ALL' }}
           INPUT_GOOGLE_BUDGET: ${{ inputs.google_budget }}
-          INPUT_ALLOW_LARGE_DIFF: ${{ inputs.allow_large_diff }}
-          INPUT_ALLOW_QUALITY_REGRESSION: ${{ inputs.allow_quality_regression }}
         run: |
-          # The existing country-listing pass also records IELTS.org's One
-          # Skill Retake badge, source-card format and operator-specific IELTS
-          # Online booking cards for every country. Online availability is
-          # generated from current IELTS.org results, with parser and mass-drop
-          # gates blocking unsafe rewrites rather than relying on older partner
-          # marketing pages. This includes centres first discovered by the
-          # same run. Dedup then prevents
-          # an OSR-only page from hiding a merged full-test offering. The same
-          # parser sanity and change-rate gates block mass clears. British
-          # Council mainland-China OSR venues are intentionally not imported;
-          # see docs/BC_CHINA_OSR_FUTURE.md.
           args=(--country "$INPUT_COUNTRY" --force)
           if [ -n "$INPUT_GOOGLE_BUDGET" ]; then
             args+=(--google-budget "$INPUT_GOOGLE_BUDGET")
-          fi
-          if [ "$INPUT_ALLOW_LARGE_DIFF" = "true" ]; then
-            args+=(--allow-large-diff)
-          fi
-          if [ "$INPUT_ALLOW_QUALITY_REGRESSION" = "true" ]; then
-            args+=(--allow-quality-regression)
           fi
           echo "ingest args: ${args[*]}"
           cd packages/ingest
           node --experimental-strip-types src/cli.ts "${args[@]}"
 
       - name: Upload automated centre-quality analysis
+        id: quality_report
         if: always()
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: centre-quality-${{ inputs.country || 'ALL' }}
@@ -125,25 +96,21 @@ jobs:
           retention-days: 30
           include-hidden-files: true
 
-      - name: Flag quarantined discoveries
-        if: always() && steps.ingest.outputs.quarantined_new_centres != '' && steps.ingest.outputs.quarantined_new_centres != '0'
+      - name: Collect refresh warnings
+        id: warnings
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env:
+          INGEST_WARNINGS: ${{ steps.ingest.outputs.warnings }}
+          QUALITY_REPORT_OUTCOME: ${{ steps.quality_report.outcome }}
         run: |
-          echo "::warning::${{ steps.ingest.outputs.quarantined_new_centres }} newly discovered centre source(s) were quarantined or could not be parsed. See the job summary and centre-quality artifact."
-
-      - name: Flag publishable discoveries needing review
-        if: always() && steps.ingest.outputs.new_centres_needing_review != '' && steps.ingest.outputs.new_centres_needing_review != '0'
-        run: |
-          echo "::warning::${{ steps.ingest.outputs.new_centres_needing_review }} newly discovered centre(s) are publishable but have quality warnings. See the job summary and centre-quality artifact."
-
-      - name: Flag existing-centre quality regressions
-        if: always() && steps.ingest.outputs.quality_regressions != '' && steps.ingest.outputs.quality_regressions != '0'
-        run: |
-          echo "::warning::${{ steps.ingest.outputs.quality_regressions }} new quality issue(s) appeared on existing centres. See the quality trend in the job summary."
-
-      - name: Report centres kept after source failures
-        if: success() && steps.ingest.outputs.retained_centres != '' && steps.ingest.outputs.retained_centres != '0'
-        run: |
-          echo "::warning::${{ steps.ingest.outputs.retained_centres }} centre(s) kept their last verified records after source failures. Other centres refreshed normally; see the job summary for the affected records."
+          warnings="${INGEST_WARNINGS:-[]}"
+          if [ "$QUALITY_REPORT_OUTCOME" = 'failure' ]; then
+            message='The centre-quality report could not be uploaded.'
+            echo "::warning::$message"
+            warnings=$(jq -c --arg message "$message" '. + [$message]' <<< "$warnings")
+          fi
+          printf 'messages=%s\n' "$warnings" >> "$GITHUB_OUTPUT"
 
       - name: Report accepted automatic repairs
         if: always() && steps.ingest.outputs.remediations_accepted != '' && steps.ingest.outputs.remediations_accepted != '0'
@@ -156,7 +123,9 @@ jobs:
         env:
           NEXT_PUBLIC_GOOGLE_MAPS_API_KEY: ${{ secrets.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY }}
           NEXT_PUBLIC_GOOGLE_MAP_ID: ${{ secrets.NEXT_PUBLIC_GOOGLE_MAP_ID }}
-        run: npm run build
+        run: |
+          npm run build
+          node scripts/verify-site-deployment.mjs apps/web/out
 
       - name: Commit the refreshed dataset
         if: steps.ingest.outputs.changed == 'true'
@@ -164,7 +133,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add packages/core/data data/geocode-cache.json
+          git add packages/core/data data/geocode-cache.json data/centre-history.json
 
           # Test the index rather than the working tree: --porcelain also
           # reports untracked build output and would fail on an empty commit.
@@ -175,18 +144,9 @@ jobs:
             git push
           fi
 
-      # New geocode results are worth keeping even when no centre changed —
-      # they are what stops the next run re-billing Google for the same address.
-      # That includes a run the safety gate blocked (write_blocked): the
-      # provider answers are still valid and paid for, and keeping them means
-      # the next run starts with them cached instead of exhausting its budget
-      # on the same lookups again. Any other failure (tests, crash, timeout)
-      # still skips this step, and the dataset itself is never committed on a
-      # blocked run.
+      # Keep new provider answers even when the published records did not change.
       - name: Commit geocode cache only
-        if: >-
-          (success() && steps.ingest.outputs.changed != 'true') ||
-          (failure() && steps.ingest.outputs.write_blocked == 'true')
+        if: steps.ingest.outputs.changed != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -223,3 +183,21 @@ jobs:
       build_artifact: site-export-${{ github.run_attempt }}
       source_sha: ${{ needs.refresh.outputs.source_sha }}
     secrets: inherit
+
+  report-warnings:
+    name: Report refresh warnings
+    # Report warnings only after the normal refresh and deployment have finished.
+    needs: [refresh, publish]
+    if: >-
+      ${{ !cancelled() && needs.refresh.outputs.warnings != '' &&
+          needs.refresh.outputs.warnings != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Report warnings as GitHub errors
+        env:
+          WARNINGS: ${{ needs.refresh.outputs.warnings }}
+        run: |
+          jq -r '.[] | gsub("%"; "%25") | gsub("\r"; "%0D") | gsub("\n"; "%0A") | "::error::\(.)"' <<< "$WARNINGS"
+          exit 1

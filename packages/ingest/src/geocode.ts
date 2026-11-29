@@ -50,9 +50,8 @@ export interface GeocodeQuery {
   /** ISO 3166-1 alpha-2 to constrain the search to. */
   country?: string | null;
   /**
-   * A durable Google Place ID used only to request transient localized text.
-   * Google permits Place IDs to be stored; returned place content is never
-   * included in our cache or published dataset.
+   * A durable Google Place ID for a fresh geocode or transient localized text.
+   * Responses from these lookups are kept out of the committed cache.
    */
   placeId?: string | null;
 }
@@ -469,12 +468,17 @@ export const google: GeocodeProvider = {
       [q.structured?.street, q.structured?.city, q.structured?.state, q.structured?.postalcode]
         .filter(Boolean)
         .join(', ');
-    if (!address) return [];
+    if (!address && !q.placeId) return [];
 
     const url = new URL(GOOGLE_GEOCODE_URL);
-    url.searchParams.set('address', address);
-    if (q.country) url.searchParams.set('components', `country:${q.country.toUpperCase()}`);
+    if (q.placeId) {
+      url.searchParams.set('place_id', q.placeId);
+    } else {
+      url.searchParams.set('address', address);
+      if (q.country) url.searchParams.set('components', `country:${q.country.toUpperCase()}`);
+    }
     url.searchParams.set('key', key);
+    const description = q.placeId ? 'archived Place ID' : `"${address}"`;
 
     const res = await fetchProviderResponse(
       url,
@@ -487,13 +491,13 @@ export const google: GeocodeProvider = {
         },
       },
     );
-    if (!res.ok) throw new Error(`Google HTTP ${res.status} for "${address}"`);
+    if (!res.ok) throw new Error(`Google HTTP ${res.status} for ${description}`);
 
     const body = (await res.json()) as { status?: string; results?: GoogleResult[]; error_message?: string };
     if (body.status === 'ZERO_RESULTS') return [];
     if (body.status !== 'OK') {
       // Surface the status, never the key.
-      throw new Error(`Google ${body.status ?? 'UNKNOWN'} for "${address}"${body.error_message ? `: ${body.error_message}` : ''}`);
+      throw new Error(`Google ${body.status ?? 'UNKNOWN'} for ${description}${body.error_message ? `: ${body.error_message}` : ''}`);
     }
 
     return (body.results ?? []).slice(0, 3).flatMap((r) => {
@@ -1117,6 +1121,7 @@ export class GeocodeCache implements ProviderContext {
     mapplsCalls: 0,
     cacheHits: 0,
     budgetSkips: 0,
+    providerFailures: new Map<GeoCandidate['source'], number>(),
   };
 
   constructor(
@@ -1288,7 +1293,10 @@ export class GeocodeCache implements ProviderContext {
       // silently leave the centre unlocated.
       if (err instanceof ProviderBudgetExhaustedError) {
         return fallback();
-      } else if (err instanceof ProviderUnavailableError) {
+      }
+      const failures = this.stats.providerFailures;
+      failures.set(provider.name, (failures.get(provider.name) ?? 0) + 1);
+      if (err instanceof ProviderUnavailableError) {
         this.unavailableProviders.add(provider.name);
         console.warn(
           `    ${provider.name} disabled for this run: ${err.message}`,
@@ -1301,11 +1309,15 @@ export class GeocodeCache implements ProviderContext {
       return fallback();
     }
 
-    this.map.set(key, {
-      results: result,
-      cachedAt: new Date(this.now()).toISOString(),
-    });
-    this.dirty = true;
+    // Historical Place IDs are durable, but their fresh Google coordinates
+    // must not expand the legacy committed geocode cache.
+    if (provider.name !== 'google' || !q.placeId) {
+      this.map.set(key, {
+        results: result,
+        cachedAt: new Date(this.now()).toISOString(),
+      });
+      this.dirty = true;
+    }
     return result;
   }
 }
