@@ -1,7 +1,7 @@
 {
   "version": 1,
   "country": "ALL",
-  "centreCount": 1529,
+  "centreCount": 1542,
   "affected": [
     {
       "id": "aeo-islamabad-pakistan",
@@ -357,26 +357,6 @@
       ]
     },
     {
-      "id": "bc-12135",
-      "country": "TN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city"
-      ]
-    },
-    {
-      "id": "bc-12136",
-      "country": "TN",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "bc-12176",
       "country": "KZ",
       "decision": "needs_review",
@@ -513,16 +493,6 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-12373",
-      "country": "JM",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:location_not_verified",
-        "warning:missing_city"
       ]
     },
     {
@@ -1043,6 +1013,16 @@
     {
       "id": "bc-13716",
       "country": "KG",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "bc-13730",
+      "country": "UZ",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -1664,6 +1644,16 @@
       ]
     },
     {
+      "id": "bc-6603",
+      "country": "AE",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "bc-6604",
       "country": "AE",
       "decision": "needs_review",
@@ -2055,13 +2045,25 @@
       ]
     },
     {
+      "id": "edu-action-tashkent-ielts-zone",
+      "country": "UZ",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city",
+        "warning:pending_duplicate_candidate"
+      ]
+    },
+    {
       "id": "edu-action-tashkent-inha",
       "country": "UZ",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
         "warning:location_not_verified",
-        "warning:missing_city"
+        "warning:missing_city",
+        "warning:pending_duplicate_candidate"
       ]
     },
     {
@@ -3774,14 +3776,14 @@
   "byCountry": {
     "AE": {
       "centres": 57,
-      "ready": 38,
-      "needsReview": 19,
+      "ready": 37,
+      "needsReview": 20,
       "quarantined": 0,
-      "nonPinnable": 7,
+      "nonPinnable": 8,
       "issues": {
         "legacy_city": 14,
-        "location_not_verified": 7,
-        "missing_city": 5
+        "location_not_verified": 8,
+        "missing_city": 6
       }
     },
     "AL": {
@@ -3793,8 +3795,8 @@
       "issues": {}
     },
     "AM": {
-      "centres": 2,
-      "ready": 2,
+      "centres": 3,
+      "ready": 3,
       "needsReview": 0,
       "quarantined": 0,
       "nonPinnable": 0,
@@ -3822,8 +3824,8 @@
       "issues": {}
     },
     "AU": {
-      "centres": 19,
-      "ready": 18,
+      "centres": 20,
+      "ready": 19,
       "needsReview": 1,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -3933,8 +3935,8 @@
       }
     },
     "CA": {
-      "centres": 151,
-      "ready": 149,
+      "centres": 152,
+      "ready": 150,
       "needsReview": 2,
       "quarantined": 0,
       "nonPinnable": 2,
@@ -3944,8 +3946,8 @@
       }
     },
     "CH": {
-      "centres": 14,
-      "ready": 12,
+      "centres": 15,
+      "ready": 13,
       "needsReview": 2,
       "quarantined": 0,
       "nonPinnable": 0,
@@ -4096,8 +4098,8 @@
       }
     },
     "ES": {
-      "centres": 23,
-      "ready": 20,
+      "centres": 24,
+      "ready": 21,
       "needsReview": 3,
       "quarantined": 0,
       "nonPinnable": 0,
@@ -4133,8 +4135,8 @@
       "issues": {}
     },
     "FR": {
-      "centres": 12,
-      "ready": 11,
+      "centres": 13,
+      "ready": 12,
       "needsReview": 1,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -4235,8 +4237,8 @@
       "issues": {}
     },
     "ID": {
-      "centres": 61,
-      "ready": 55,
+      "centres": 65,
+      "ready": 59,
       "needsReview": 6,
       "quarantined": 0,
       "nonPinnable": 4,
@@ -4311,17 +4313,6 @@
       "nonPinnable": 0,
       "issues": {}
     },
-    "JM": {
-      "centres": 1,
-      "ready": 0,
-      "needsReview": 1,
-      "quarantined": 0,
-      "nonPinnable": 1,
-      "issues": {
-        "location_not_verified": 1,
-        "missing_city": 1
-      }
-    },
     "JO": {
       "centres": 4,
       "ready": 2,
@@ -4387,8 +4378,8 @@
       }
     },
     "KR": {
-      "centres": 19,
-      "ready": 17,
+      "centres": 20,
+      "ready": 18,
       "needsReview": 2,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -4749,8 +4740,8 @@
       "issues": {}
     },
     "PH": {
-      "centres": 45,
-      "ready": 38,
+      "centres": 48,
+      "ready": 41,
       "needsReview": 7,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -4971,15 +4962,14 @@
       "issues": {}
     },
     "TN": {
-      "centres": 4,
+      "centres": 2,
       "ready": 1,
-      "needsReview": 3,
+      "needsReview": 1,
       "quarantined": 0,
-      "nonPinnable": 3,
+      "nonPinnable": 1,
       "issues": {
-        "legacy_city": 2,
-        "location_not_verified": 3,
-        "missing_city": 1
+        "legacy_city": 1,
+        "location_not_verified": 1
       }
     },
     "TO": {
@@ -5063,15 +5053,16 @@
       }
     },
     "UZ": {
-      "centres": 32,
+      "centres": 34,
       "ready": 18,
-      "needsReview": 14,
+      "needsReview": 16,
       "quarantined": 0,
-      "nonPinnable": 9,
+      "nonPinnable": 11,
       "issues": {
         "legacy_city": 9,
-        "location_not_verified": 9,
-        "missing_city": 5
+        "location_not_verified": 11,
+        "missing_city": 7,
+        "pending_duplicate_candidate": 2
       }
     },
     "VE": {

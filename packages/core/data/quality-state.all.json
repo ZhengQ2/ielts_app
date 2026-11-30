@@ -1,4 +1,27 @@
 {
   "version": 1,
-  "unresolvedSourceSlugs": []
+  "unresolvedSourceSlugs": [
+    "british-council-anglo-continental",
+    "british-council-cardiff-ioc-international-house-trust-assessment-ihta",
+    "british-council-cork-english-college",
+    "british-council-grace-edu-consult-ilorin",
+    "british-council-infoplus",
+    "british-council-institute-of-dynamic-learning",
+    "british-council-pontificia-universidad-javeriana-cali-edificio-palmas",
+    "british-council-prepmyenglish",
+    "british-council-swiss-exams-winterthur-2",
+    "british-council-tiempo-business-centre",
+    "british-council-united-arab-emirates-university-uae-university",
+    "british-council-universidad-intercontinental-de-la-empresa-campus-de-a-coruna",
+    "british-council-universita-di-napoli-federico-ii-centro-linguistico",
+    "exam-centre-of-ireland-limerick",
+    "ialf-jakarta-sun-pekanbaru",
+    "idp-bali-life-skills",
+    "idp-ielts-pakistan-australian-education-counsel-multan",
+    "idp-ielts-pakistan-pelics-mardan",
+    "idp-ielts-solomon-islands-honiara",
+    "idp-ielts-vanuatu-port-vila",
+    "idp-jakarta-life-skills",
+    "winner-idiomas-goiania"
+  ]
 }
