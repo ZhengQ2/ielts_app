@@ -4,16 +4,6 @@
   "centreCount": 1529,
   "affected": [
     {
-      "id": "aeo-faisalabad",
-      "country": "PK",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "aeo-islamabad-pakistan",
       "country": "PK",
       "decision": "needs_review",
@@ -4773,13 +4763,13 @@
     },
     "PK": {
       "centres": 64,
-      "ready": 45,
-      "needsReview": 19,
+      "ready": 46,
+      "needsReview": 18,
       "quarantined": 0,
-      "nonPinnable": 11,
+      "nonPinnable": 10,
       "issues": {
-        "legacy_city": 11,
-        "location_not_verified": 11,
+        "legacy_city": 10,
+        "location_not_verified": 10,
         "missing_city": 7,
         "missing_contact_information": 1,
         "pending_duplicate_candidate": 2
