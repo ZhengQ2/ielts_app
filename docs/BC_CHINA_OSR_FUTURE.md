@@ -39,5 +39,8 @@ register identifies for computer testing. Session availability comes from the bo
 
 The recovery snapshot stays separate from the worldwide dataset. An active IELTS.org
 record at the same venue takes precedence. The OSR snapshot applies after that check.
+The Google map resolves recovered venues from their archived Place IDs and preserves
+the archival verification status. The browser keeps these coordinates in memory for
+the map session. The static centre files carry the IDs and verification status.
 Run `npm run recover:china-full-tests` to preview the matches and add `-- --write` to
 update the recovery snapshot.

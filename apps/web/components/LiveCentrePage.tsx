@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useEffect, useState } from 'react';
+import { Suspense, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
   BRITISH_COUNCIL_CHINA_MINI_PROGRAM_QR,
@@ -22,6 +22,7 @@ import {
 } from '@ielts-map/core';
 import { isHttpUrl } from '@/lib/url-safety';
 import { centreDocumentTitle, centrePageDescription } from '@/lib/centre-metadata';
+import { useChinaRecoveryLocations } from '@/lib/china-recovery-locations';
 import DetailMap from '@/components/LazyDetailMap';
 import { OperatorBadge } from '@/components/OperatorBadge';
 import { CentreContactDetails } from '@/components/CentreContactDetails';
@@ -47,10 +48,12 @@ export function LiveCentrePage({
   initialCentre: Centre;
   initialFeedCentres?: Centre[];
 }) {
-  const [centre, setCentre] = useState(initialCentre);
+  const [sourceCentre, setCentre] = useState(initialCentre);
   const [allCentres, setAllCentres] = useState<Centre[]>(initialFeedCentres ?? []);
   const [removed, setRemoved] = useState(false);
   const [showChinaAfterTest, setShowChinaAfterTest] = useState(false);
+  const locationCandidates = useMemo(() => [sourceCentre], [sourceCentre]);
+  const centre = useChinaRecoveryLocations(locationCandidates, !removed)[0]!;
 
   useEffect(() => {
     if (initialFeedCentres) {
