@@ -49,8 +49,8 @@ update the recovery snapshot.
 
 Set the `NORDVPN_SERVICE_USER` and `NORDVPN_SERVICE_PASSWORD` GitHub Actions secrets
 to the service credentials from Nord Account’s manual setup page. The worldwide refresh
-starts a temporary NordVPN Taiwan connection with Gluetun and a proxy bound to the
-runner’s localhost. Only the NEEA admission-register request uses that proxy.
+selects a current NordVPN Taiwan OpenVPN profile and starts Gluetun with a proxy bound
+to the runner’s localhost. Only the NEEA admission-register request uses that proxy.
 
 A trusted proxy URL in the `NEEA_HTTPS_PROXY` secret takes precedence. With neither
 proxy configured, the workflow requests the register directly. If recovery fails, the

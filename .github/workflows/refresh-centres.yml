@@ -101,13 +101,28 @@ jobs:
               exit 1
             fi
 
+            # NordVPN country 211 is Taiwan. Use the current provider profile for its port and certificate.
+            vpn_host=$(curl --disable --fail --silent --show-error --proto '=https' --max-time 15 --get \
+              --data-urlencode 'filters[country_id]=211' \
+              --data-urlencode 'filters[servers_groups][identifier]=legacy_standard' \
+              --data-urlencode 'filters[servers_technologies][identifier]=openvpn_tcp' \
+              --data-urlencode 'limit=5' \
+              https://api.nordvpn.com/v1/servers/recommendations |
+              jq -er 'map(.hostname | select(test("^tw[0-9]+\\.nordvpn\\.com$")))[0]')
+            vpn_profile=$(mktemp)
+            vpn_container=''
+            trap 'if [[ -n "$vpn_container" ]]; then docker rm --force "$vpn_container" >/dev/null 2>&1 || true; fi
+              rm -f "$vpn_profile"' EXIT
+            curl --disable --fail --silent --show-error --proto '=https' --max-time 15 \
+              "https://downloads.nordcdn.com/configs/files/ovpn_tcp/servers/$vpn_host.tcp.ovpn" \
+              --output "$vpn_profile"
+
             vpn_container=$(docker run --detach --rm --cap-add=NET_ADMIN --device=/dev/net/tun \
-              --publish 127.0.0.1:8888:8888 \
-              --env VPN_SERVICE_PROVIDER=nordvpn --env VPN_TYPE=openvpn \
-              --env OPENVPN_USER --env OPENVPN_PASSWORD \
-              --env SERVER_COUNTRIES=Taiwan --env HTTPPROXY=on \
+              --publish 127.0.0.1:8888:8888 --volume "$vpn_profile:/gluetun/nord-taiwan.ovpn:ro" \
+              --env VPN_SERVICE_PROVIDER=custom --env VPN_TYPE=openvpn \
+              --env OPENVPN_CUSTOM_CONFIG=/gluetun/nord-taiwan.ovpn \
+              --env OPENVPN_USER --env OPENVPN_PASSWORD --env HTTPPROXY=on \
               qmcgaw/gluetun:v3.41.3@sha256:fa19cc76b2af13d57a8d3dc3066f2ada061b1c761b8aecf989b3877c0486e027)
-            trap 'docker rm --force "$vpn_container" >/dev/null 2>&1 || true' EXIT
 
             for attempt in {1..45}; do
               health=$(docker inspect --format '{{.State.Health.Status}}' "$vpn_container")
@@ -122,7 +137,7 @@ jobs:
             fi
 
             export NEEA_HTTPS_PROXY=http://127.0.0.1:8888
-            echo "Using NordVPN Taiwan for the NEEA register request."
+            echo "Using NordVPN Taiwan ($vpn_host) for the NEEA register request."
           fi
 
           unset OPENVPN_USER OPENVPN_PASSWORD
