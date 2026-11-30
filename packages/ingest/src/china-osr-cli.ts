@@ -2,8 +2,10 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { BRITISH_COUNCIL_CHINA_OSR_GUIDE, type CentreDataset } from '@ielts-map/core';
-import type { ChinaOsrSnapshot } from '@ielts-map/core/china-osr';
-import { DATA_DIR, REPORT_DIR } from './config.ts';
+import { applyChinaFullTestRecovery, type ChinaFullTestRecovery, type ChinaOsrSnapshot } from '@ielts-map/core/china-osr';
+import { DATA_DIR, REPO_ROOT, REPORT_DIR } from './config.ts';
+import { readCentreHistory } from './centre-history.ts';
+import { preRemovalChinaCentres } from './china-full-test-recovery.ts';
 import { scanChinaOsrVenues } from './china-osr.ts';
 import { fetchText } from './fetcher.ts';
 
@@ -23,14 +25,17 @@ function reportError(message: string): void {
 
 async function main(): Promise<void> {
   const { values } = parseArgs({ options: { html: { type: 'string' }, write: { type: 'boolean' } } });
-  const [html, data, previousJson] = await Promise.all([
+  const [html, data, previousJson, historical, recoveryJson] = await Promise.all([
     values.html ? fs.readFile(values.html, 'utf8') : fetchText(sourceUrl).then(({ body }) => body),
     fs.readFile(path.join(DATA_DIR, 'centres.all.json'), 'utf8'),
     fs.readFile(snapshotFile, 'utf8'),
+    readCentreHistory(path.join(REPO_ROOT, 'data', 'centre-history.json')),
+    fs.readFile(path.join(DATA_DIR, 'china-full-test-recovery.json'), 'utf8'),
   ]);
   const { centres } = JSON.parse(data) as CentreDataset;
   const previous = JSON.parse(previousJson) as ChinaOsrSnapshot;
-  const scan = scanChinaOsrVenues(html, centres);
+  const recovery = JSON.parse(recoveryJson) as ChinaFullTestRecovery;
+  const scan = scanChinaOsrVenues(html, applyChinaFullTestRecovery(centres, recovery), preRemovalChinaCentres(historical));
   const generatedAt = new Date().toISOString();
   const changed = JSON.stringify(scan.records) !== JSON.stringify(previous.records);
   await writeReport({ sourceUrl, generatedAt, changed, ...scan });
@@ -43,8 +48,14 @@ async function main(): Promise<void> {
   }
 
   console.log(`China OSR: scanned ${scan.venuesScanned}, verified ${scan.records.length}, flagged ${scan.issues.length}.`);
-  for (const { venue, message } of scan.issues) reportError(`${venue.sourceName}: ${message}`);
-  if (scan.issues.length) process.exitCode = 1;
+  const review = scan.issues.map(({ venue, message }) => `${venue.sourceName}: ${message}`);
+  const output = process.env.GITHUB_OUTPUT;
+  if (output) {
+    await fs.appendFile(output, `review=${JSON.stringify(review)}\n`);
+  } else {
+    for (const message of review) reportError(message);
+    if (review.length) process.exitCode = 1;
+  }
 }
 
 main().catch(async (error: Error) => {

@@ -7,14 +7,52 @@ export interface ChinaOsrVenue {
   address: string;
 }
 
+interface RetakeOnlyCentre {
+  id: string;
+  name: string;
+  city: string;
+}
+
 export type ChinaOsrRecord = ChinaOsrVenue & (
-  | { fullTestSlug: string; fullTestAddress: string }
-  | { id: string; name: string; city: string }
+  | { fullTestSlug: string; fullTestAddress: string; fallback?: RetakeOnlyCentre }
+  | RetakeOnlyCentre
 );
 
 export interface ChinaOsrSnapshot {
   generatedAt: string | null;
   records: ChinaOsrRecord[];
+}
+
+export interface ChinaFullTestRecovery {
+  generatedAt: string | null;
+  centres: Centre[];
+}
+
+export function applyChinaFullTestRecovery(
+  active: readonly Centre[],
+  recovery: ChinaFullTestRecovery,
+): Centre[] {
+  const identities = new Set<string>();
+  const addresses = new Set<string>();
+  const addressKey = (address: string) => address.normalize('NFKC').toLowerCase()
+    .replace(/[^\p{L}\p{N}]/gu, '');
+  const identity = ({ id, ieltsOrgSlug, mergedSlugs }: Centre) => [id, ieltsOrgSlug, ...mergedSlugs];
+  for (const centre of active) {
+    for (const key of identity(centre)) identities.add(key);
+    if (centre.operator === 'British Council' && centre.address.country === 'CN') {
+      addresses.add(addressKey(centre.address.raw));
+    }
+  }
+  const combined = [...active];
+  for (const centre of recovery.centres) {
+    const keys = identity(centre);
+    const address = addressKey(centre.address.raw);
+    if (keys.some((key) => identities.has(key)) || addresses.has(address)) continue;
+    for (const key of keys) identities.add(key);
+    addresses.add(address);
+    combined.push(centre);
+  }
+  return combined;
 }
 
 export function isChinaFullTestCentre(centre: Centre): boolean {
@@ -38,6 +76,7 @@ export function applyChinaOsrSnapshot(
   ));
   const ids = new Set(centres.map((centre) => centre.id));
   const slugs = new Set(centres.flatMap((centre) => [centre.ieltsOrgSlug, ...centre.mergedSlugs]));
+  const matchedRecords = new Set<ChinaOsrRecord>();
   const sourceFor = (externalSlug: string): CentreSourceRef => ({
     source: 'British Council China',
     externalSlug,
@@ -52,6 +91,7 @@ export function applyChinaOsrSnapshot(
       .map((slug) => fullTestRecords.get(slug))
       .find((candidate) => candidate?.fullTestAddress === centre.address.raw);
     if (!record) return centre;
+    matchedRecords.add(record);
     return {
       ...centre,
       offersOneSkillRetake: true,
@@ -60,12 +100,14 @@ export function applyChinaOsrSnapshot(
   });
 
   for (const record of snapshot.records) {
-    if (!('id' in record) || ids.has(record.id) || slugs.has(record.id)) continue;
-    ids.add(record.id);
+    if (matchedRecords.has(record)) continue;
+    const retake = 'id' in record ? record : record.fallback;
+    if (!retake || ids.has(retake.id) || slugs.has(retake.id)) continue;
+    ids.add(retake.id);
     combined.push({
-      id: record.id,
-      ieltsOrgSlug: record.id,
-      name: record.name,
+      id: retake.id,
+      ieltsOrgSlug: retake.id,
+      name: retake.name,
       operator: 'British Council',
       operatorSource: 'name',
       externalId: null,
@@ -73,7 +115,7 @@ export function applyChinaOsrSnapshot(
       address: {
         raw: record.address,
         lines: [record.address],
-        city: record.city,
+        city: retake.city,
         citySource: 'address_rule',
         region: null,
         postcode: null,
@@ -93,7 +135,7 @@ export function applyChinaOsrSnapshot(
       oneSkillRetakeOnly: true,
       isPublishable: true,
       confidence: 1,
-      sources: [sourceFor(record.id)],
+      sources: [sourceFor(retake.id)],
       firstSeenAt: generatedAt,
       lastSeenAt: generatedAt,
     });

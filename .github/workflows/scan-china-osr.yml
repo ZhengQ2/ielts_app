@@ -20,7 +20,8 @@ jobs:
     permissions:
       contents: write
     outputs:
-      source_sha: ${{ steps.commit.outputs.sha }}
+      source_sha: ${{ steps.source.outputs.sha }}
+      review: ${{ steps.crawl.outputs.review }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,7 +37,6 @@ jobs:
 
       - name: Scan and reconcile the official venue list
         id: crawl
-        continue-on-error: true
         run: npm run scan:china-osr -- --write
 
       - name: Upload the venue scan report
@@ -55,8 +55,8 @@ jobs:
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Build and verify the website with verified venue changes
-        if: steps.changes.outputs.changed == 'true'
+      - name: Build and verify the website
+        if: github.ref == 'refs/heads/main' || steps.changes.outputs.changed == 'true'
         env:
           NEXT_PUBLIC_GOOGLE_MAPS_API_KEY: ${{ secrets.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY }}
           NEXT_PUBLIC_GOOGLE_MAP_ID: ${{ secrets.NEXT_PUBLIC_GOOGLE_MAP_ID }}
@@ -65,7 +65,7 @@ jobs:
           node scripts/verify-site-deployment.mjs apps/web/out
 
       - name: Upload the validated website
-        if: steps.changes.outputs.changed == 'true' && github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main'
         uses: actions/upload-artifact@v4
         with:
           name: china-osr-site-${{ github.run_attempt }}
@@ -74,7 +74,6 @@ jobs:
           retention-days: 7
 
       - name: Commit the verified venue snapshot
-        id: commit
         if: steps.changes.outputs.changed == 'true' && github.ref == 'refs/heads/main'
         run: |
           git config user.name 'github-actions[bot]'
@@ -82,16 +81,16 @@ jobs:
           git add packages/core/data/china-osr.json
           git commit -m 'Refresh British Council China OSR venues [skip ci]'
           git push
-          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
-      - name: Fail the crawl for venues needing review or source errors
-        if: ${{ !cancelled() && steps.crawl.outcome == 'failure' }}
-        run: exit 1
+      - name: Record the accepted source commit
+        id: source
+        if: github.ref == 'refs/heads/main'
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
   publish:
     needs: scan
-    # An unmatched venue fails the scan job, but verified changes can still publish.
-    if: ${{ !cancelled() && needs.scan.outputs.source_sha != '' }}
+    # Republish after an unchanged scan to retry any previous deployment failure.
+    if: github.ref == 'refs/heads/main'
     permissions:
       contents: read
       id-token: write
@@ -100,3 +99,20 @@ jobs:
       build_artifact: china-osr-site-${{ github.run_attempt }}
       source_sha: ${{ needs.scan.outputs.source_sha }}
     secrets: inherit
+
+  report-review:
+    name: Report China OSR venues needing review
+    needs: [scan, publish]
+    if: >-
+      ${{ !cancelled() && needs.scan.outputs.review != '' &&
+          needs.scan.outputs.review != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Report unmatched venues as GitHub errors
+        env:
+          REVIEW: ${{ needs.scan.outputs.review }}
+        run: |
+          jq -r '.[] | gsub("%"; "%25") | gsub("\r"; "%0D") | gsub("\n"; "%0A") | "::error::\(.)"' <<< "$REVIEW"
+          exit 1

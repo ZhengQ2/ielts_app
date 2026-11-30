@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-11-29T20:53:32.938Z",
+  "generatedAt": "2026-11-30T02:46:28.549Z",
   "records": [
+    {
+      "sourceName": "BC雅思北京国贸商圈考场机考考点",
+      "address": "北京市朝阳区团结湖南里17号团结湖大厦(由西门进入)",
+      "fullTestSlug": "british-council-beijing-cbd-venue",
+      "fullTestAddress": "Tuanjiehu Tower, 17 Tuanjiehu Nanli, Chaoyang, Beijing",
+      "fallback": {
+        "id": "bc-osr-british-council-beijing-cbd-venue",
+        "name": "British Council Beijing-CBD Venue",
+        "city": "Beijing"
+      }
+    },
+    {
+      "sourceName": "BC雅思北京机考中心",
+      "address": "北京市朝阳区东三环北路8号亮马河大厦办公楼1座3层",
+      "fullTestSlug": "british-council-beijing",
+      "fullTestAddress": "3F, Landmark Tower 1, 8 East Third Ring Road North, Chaoyang District, Beijing",
+      "fallback": {
+        "id": "bc-osr-british-council-beijing",
+        "name": "British Council Beijing",
+        "city": "Beijing"
+      }
+    },
+    {
+      "sourceName": "BC雅思北京嘉华世达(崇文门)机考考点",
+      "address": "北京市东城区崇文门外大街3号新世界中心写字楼B座12层",
+      "fullTestSlug": "british-council-beijing-chivast-education-international-chongwenmen",
+      "fullTestAddress": "12/F, Office Building B, New World Centre, No.3 Chongwenmenwai St., Dongcheng District, Beijing, 100062",
+      "fallback": {
+        "id": "bc-osr-british-council-beijing-chivast-education-international-chongwenmen",
+        "name": "British Council Beijing Chivast Education International (Chongwenmen)",
+        "city": "Beijing"
+      }
+    },
+    {
+      "sourceName": "BC雅思重庆机考中心",
+      "address": "重庆市渝中区邹容路68号大都会东方广场商厦28楼05-07室",
+      "fullTestSlug": "british-council-chongqing",
+      "fullTestAddress": "RM5-7, 28F Metropolitan Oriental Plaza opposite to Agricultural Bank of China Yu Zhong sub branch, No. 68 Zourong Road, Yuzhong District, Chongqing",
+      "fallback": {
+        "id": "bc-osr-british-council-chongqing",
+        "name": "British Council Chongqing",
+        "city": "Chongqing"
+      }
+    },
     {
       "id": "bc-osr-chongqing-liangjiang-new-area",
       "name": "BC OSR Chongqing Liangjiang New Area Test Centre",
@@ -91,6 +135,28 @@
       "city": "Zhengzhou",
       "sourceName": "BC雅思单科重考郑州工程技术学院考点",
       "address": "河南省郑州市郑东新区王新街9号郑州工程技术学院龙子湖校区综合办公楼一楼"
+    },
+    {
+      "sourceName": "BC雅思广州机考中心",
+      "address": "广州市天河路208号|粤海天河城大厦30层3007单元",
+      "fullTestSlug": "british-council-guangzhou",
+      "fullTestAddress": "Teem Tower, 208 Tianhe Road, Guangzhou, 510620",
+      "fallback": {
+        "id": "bc-osr-british-council-guangzhou",
+        "name": "British Council Guangzhou",
+        "city": "Guangzhou"
+      }
+    },
+    {
+      "sourceName": "BC雅思上海机考中心",
+      "address": "上海市长宁区遵义路150号虹桥南丰城3期C1101",
+      "fullTestSlug": "british-council-shanghai",
+      "fullTestAddress": "Unit 1101, 11F Tower C, The Place, No.150, Zunyi Road, Changning District, Shanghai",
+      "fallback": {
+        "id": "bc-osr-british-council-shanghai",
+        "name": "British Council Shanghai",
+        "city": "Shanghai"
+      }
     }
   ]
 }

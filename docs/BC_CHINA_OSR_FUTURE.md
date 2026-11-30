@@ -7,16 +7,17 @@ and compares full-test candidates with the active worldwide directory.
 
 - A computer-test centre must match one current mainland British Council centre with
   a full IELTS computer test, the reviewed IELTS.org identity and the expected address.
-  The match adds an OSR badge to the existing centre.
+  The match adds an OSR badge to the existing centre. If it is missing, the venue is
+  listed for OSR only. A reviewed historical match supplies the pre-removal English name.
 - A district or new-area venue is matched by its Chinese name and parent city in
   the [AreaCity administrative dataset](../packages/ingest/data/README.md). The scanner
   formats the place's Pinyin and adds **District** or **New Area**. A university venue
   uses the institution's official English name. These venues appear in the directory's
   OSR search with the operator's published Chinese address.
-- Unmatched computer-test centres and unrecognized labels are flagged in the Actions
-  log and in the `china-osr-scan` artifact. The action processes every row and can
-  publish verified changes before marking the scan job failed. A failed fetch or invalid
-  venue table leaves the previous snapshot in place.
+- Unrecognized district and university labels are flagged in the Actions
+  log and in the `china-osr-scan` artifact. On `main`, the workflow publishes even when
+  the snapshot is unchanged. A separate reporting job fails after publication finishes.
+  A failed fetch or invalid venue table stops the scan before publication.
 
 Run `npm run scan:china-osr` to check against the current directory and write a
 report to `.artifacts/china-osr-scan.json`. Add `-- --write` to update the snapshot.
@@ -27,3 +28,19 @@ Update the reviewed full-test matches and official university names in
 The site loads the independent snapshot from
 [`packages/core/data/china-osr.json`](../packages/core/data/china-osr.json) for both
 the static directory feed and centre details.
+
+## Temporary full-test recovery
+
+After the worldwide refresh, the workflow cross-checks the [public NEEA admission register](https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html)
+against the IELTS.org records archived by the November 7 refresh. Each recovered venue uses
+its previous IELTS.org name and the [operator's standard fee](https://www.chinaielts.org/about-ielts/ielts).
+The recovered offerings are limited to archived standard computer tests at venues the
+register identifies for computer testing. Session availability comes from the booking portal.
+
+The recovery snapshot stays separate from the worldwide dataset. An active IELTS.org
+record at the same venue takes precedence. The OSR snapshot applies after that check.
+The Google map resolves recovered venues from their archived Place IDs and preserves
+the archival verification status. The browser keeps these coordinates in memory for
+the map session. The static centre files carry the IDs and verification status.
+Run `npm run recover:china-full-tests` to preview the matches and add `-- --write` to
+update the recovery snapshot.

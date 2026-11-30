@@ -1,0 +1,130 @@
+{
+  "anhui-open-university": {
+    "placeId": "ChIJeTsCtJ5myzURJMml4lXVj00",
+    "verification": "verified"
+  },
+  "beijing-institute-of-technology": {
+    "placeId": "ChIJNdGovCFU8DUR4cwzmmFyf0k",
+    "verification": "conflicted"
+  },
+  "beijing-royal-school": {
+    "placeId": "ChIJF8UGxmr-8DURpW7I3-vYF8g",
+    "verification": "verified"
+  },
+  "british-council-beijing": {
+    "placeId": "ChIJMaa4d9GF5TURWRhzCTZAowE",
+    "verification": "conflicted"
+  },
+  "british-council-beijing-cbd-venue": {
+    "placeId": "ChIJcWfXP_es8TURM5TBGdkUaxI",
+    "verification": "approximate"
+  },
+  "british-council-beijing-chivast-education-international-chongwenmen": {
+    "placeId": "ChIJHzzjL4es8TURfgtMBN8hIUM",
+    "verification": "conflicted"
+  },
+  "british-council-chongqing": {
+    "placeId": "ChIJr05dJIc0kzYRrwhxrMnqHKQ",
+    "verification": "verified"
+  },
+  "british-council-guangzhou": {
+    "placeId": "ChIJzwVT1Bz_AjQRRNDV-HT96xQ",
+    "verification": "verified"
+  },
+  "british-council-shanghai": {
+    "placeId": "ChIJ6yo1vQRwsjURy0kzh9pFj94",
+    "verification": "conflicted"
+  },
+  "changchun-university-of-technology": {
+    "placeId": "ChIJI2s6p01cOF4RTMudDFqBcZA",
+    "verification": "verified"
+  },
+  "changsha-insurance-professional-college": {
+    "placeId": "ChIJV1E1koC1IDQR1pjEwaFifrc",
+    "verification": "verified"
+  },
+  "dongbei-university-of-finance-and-economics": {
+    "placeId": "ChIJC9qH_lphjzURQClJZsgBjso",
+    "verification": "verified"
+  },
+  "fujian-provincial-education-association-for-international-exchange": {
+    "placeId": "ChIJCdTNcERRQDQR9UlXgY_WJI8",
+    "verification": "conflicted"
+  },
+  "guangdong-industry-polytechnic-university": {
+    "placeId": "ChIJkxTWFPdVAjQRfh0Idz1KSyM",
+    "verification": "conflicted"
+  },
+  "harbin-engineering-university-ielts-on-computer-test-centre-songbei": {
+    "placeId": "ChIJ0XzYLZ1_RF4RbO0PoVKZO8s",
+    "verification": "conflicted"
+  },
+  "henan-university": {
+    "placeId": "ChIJYZeozk4G2jUR9w6n4Scyh1k",
+    "verification": "verified"
+  },
+  "inner-mongolia-normal-university": {
+    "placeId": "ChIJlyXtw1tIBjYRF7OWr_teX18",
+    "verification": "approximate"
+  },
+  "international-school-of-dongguan": {
+    "placeId": "ChIJh-nCS_KgAzQRu4Tz2U6x-nQ",
+    "verification": "conflicted"
+  },
+  "jiangsu-communication-and-media-school-jsbc-gulou-litchi-plaza": {
+    "placeId": "ChIJO9t3fzCOtTURZvQGW65f9lQ",
+    "verification": "conflicted"
+  },
+  "nanjing-forestry-university": {
+    "placeId": "ChIJDcye1ynztTURvM0ZYEyDvCE",
+    "verification": "verified"
+  },
+  "nanjing-university-of-aeronautics-and-astronautics": {
+    "placeId": "ChIJb_9NY3xsxjURkMto-gQ3Edc",
+    "verification": "conflicted"
+  },
+  "nanjing-university-of-information-science-and-technology": {
+    "placeId": "ChIJweoqlmCNtTURrSVTqHFOJVs",
+    "verification": "conflicted"
+  },
+  "nanjing-university-of-science-and-technology-zijin-college": {
+    "placeId": "ChIJ7RJ1KaHutTURwehhth4MwMw",
+    "verification": "verified"
+  },
+  "ningbo-huamao-foreign-language-school": {
+    "placeId": "EitZaW4gWGlhbiBEYSBEYW8sIE5pbmcgQm8gU2hpLCBDaGluYSwgMzE1MTAwIi4qLAoUChIJ505_Y2N8TTQRfJZ-FKL7TUASFAoSCQHS2JHkfE00ESUkAnljGOQx",
+    "verification": "conflicted"
+  },
+  "northwest-normal-university": {
+    "placeId": "ChIJWTCoGWSXWjYRcTr4fNiV5GM",
+    "verification": "verified"
+  },
+  "qilu-university-of-technology": {
+    "placeId": "ChIJy1gyU7gUwjURFHgVW8TMtyw",
+    "verification": "verified"
+  },
+  "shandong-university-of-finance-and-economics": {
+    "placeId": "ChIJlxJ9ABoFwjURMuXfVtRS-iA",
+    "verification": "verified"
+  },
+  "shanghai-normal-university-ioc": {
+    "placeId": "ChIJBSr4EJVksjURbt6DGpNplbk",
+    "verification": "verified"
+  },
+  "south-china-university-of-technology": {
+    "placeId": "ChIJYwteMkP-AjQRoUZDzhQIi6A",
+    "verification": "approximate"
+  },
+  "southwestern-university-of-finance-and-economics": {
+    "placeId": "ChIJzRXHe6PE7zYRVNDcmsOeK78",
+    "verification": "verified"
+  },
+  "zhejiang-university": {
+    "placeId": "ChIJ_UhVO6WdTDQRYCWdYzKe8dQ",
+    "verification": "verified"
+  },
+  "zhejiang-university-of-science-and-technology": {
+    "placeId": "ChIJ92I0gwd7SzQRBCFGu_MZr7U",
+    "verification": "approximate"
+  }
+}
