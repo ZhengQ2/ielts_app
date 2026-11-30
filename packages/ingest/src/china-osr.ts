@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import {
   isChinaFullTestCentre,
   type ChinaOsrRecord,
@@ -115,29 +116,40 @@ function translateVenue(venue: SourceVenue): ChinaOsrRecord {
   return { id, name: `BC OSR ${title} Test Centre`, city, sourceName: venue.sourceName, address: venue.address };
 }
 
-function matchFullTestVenue(venue: SourceVenue, centres: readonly Centre[]): ChinaOsrRecord {
+function matchFullTestVenue(
+  venue: SourceVenue,
+  centres: readonly Centre[],
+  historical: readonly Centre[],
+): ChinaOsrRecord {
+  const city = chinaOsrCityName(normalizeLabel(venue.sourceCity)) ?? venue.sourceCity;
+  const osrOnly = {
+    sourceName: venue.sourceName,
+    address: venue.address,
+    id: `bc-osr-${createHash('sha256').update(normalizeLabel(`${venue.sourceCity}:${venue.sourceName}`)).digest('hex').slice(0, 16)}`,
+    name: venue.sourceName,
+    city,
+  };
   const reviewed = fullTestVenues.get(normalizeLabel(venue.sourceName));
-  if (!reviewed) throw new Error('No reviewed full-test identity for this computer-test venue.');
-  if (!addressKey(venue.address).includes(addressKey(reviewed.sourceAddress))) {
-    throw new Error(`OSR address changed for full-test venue ${reviewed.slug}. Review the venue identity.`);
-  }
+  if (!reviewed || !addressKey(venue.address).includes(addressKey(reviewed.sourceAddress))) return osrOnly;
 
-  const matches = centres.filter((centre) => isChinaFullTestCentre(centre) &&
+  const sameVenue = (centre: Centre) => isChinaFullTestCentre(centre) &&
     (centre.ieltsOrgSlug === reviewed.slug || centre.mergedSlugs.includes(reviewed.slug)) &&
-    reviewed.directoryAddress.every((part) => directoryAddressContains(centre.address.raw, part)),
-  );
-  if (matches.length !== 1) {
-    throw new Error(`Expected one active mainland BC full-test match for ${reviewed.slug}; found ${matches.length}.`);
-  }
+    reviewed.directoryAddress.every((part) => directoryAddressContains(centre.address.raw, part));
+  const matches = centres.filter(sameVenue);
+  if (matches.length > 1) return osrOnly;
+  const legacy = historical.find(sameVenue);
+  const location = matches[0] ?? legacy;
+  if (!location) return osrOnly;
   return {
     sourceName: venue.sourceName,
     address: venue.address,
     fullTestSlug: reviewed.slug,
-    fullTestAddress: matches[0]!.address.raw,
+    fullTestAddress: location.address.raw,
+    fallback: { id: `bc-osr-${reviewed.slug}`, name: (legacy ?? location).name, city },
   };
 }
 
-export function scanChinaOsrVenues(html: string, centres: readonly Centre[]) {
+export function scanChinaOsrVenues(html: string, centres: readonly Centre[], historical: readonly Centre[] = []) {
   const venues = parseChinaOsrVenues(html);
   const records: ChinaOsrRecord[] = [];
   const issues: { venue: SourceVenue; message: string }[] = [];
@@ -145,7 +157,7 @@ export function scanChinaOsrVenues(html: string, centres: readonly Centre[]) {
     try {
       const label = normalizeLabel(venue.sourceName);
       records.push(/^BC雅思(?!单科重考).+(?:机考中心|机考考点)$/.test(label)
-        ? matchFullTestVenue(venue, centres)
+        ? matchFullTestVenue(venue, centres, historical)
         : translateVenue(venue));
     } catch (error) {
       issues.push({ venue, message: (error as Error).message });

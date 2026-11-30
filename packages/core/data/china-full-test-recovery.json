@@ -1,0 +1,2865 @@
+{
+  "generatedAt": "2026-11-30T02:46:28.241Z",
+  "centres": [
+    {
+      "id": "anhui-open-university",
+      "name": "Anhui Open University",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "anhui-open-university",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "No. 3, Jiuhuashan Road, Baohe District, Hefei, Anhui, 230022",
+        "lines": [
+          "No. 3, Jiuhuashan Road",
+          "Baohe District",
+          "Hefei",
+          "Anhui",
+          "230022"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": "230022",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJeTsCtJ5myzURJMml4lXVj00",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 1,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "anhui-open-university",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "anhui-open-university",
+          "url": "https://ielts.org/test-centres/anhui-open-university",
+          "seenAt": "2026-08-26T16:26:57.957Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "beijing-institute-of-technology",
+      "name": "Beijing Institute of Technology",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "beijing-institute-of-technology",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "The 1st Floor on Teaching Building No.8 BIT, No. 5, South Street, Zhongguancun, Haidian District, Beijing",
+        "lines": [
+          "The 1st Floor on Teaching Building No.8 BIT",
+          "No. 5, South Street, Zhongguancun",
+          "Haidian District",
+          "Beijing"
+        ],
+        "city": "Beijing",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJNdGovCFU8DUR4cwzmmFyf0k",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "beijing-institute-of-technology",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "beijing-institute-of-technology",
+          "url": "https://ielts.org/test-centres/beijing-institute-of-technology",
+          "seenAt": "2026-08-26T16:27:50.196Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "beijing-royal-school",
+      "name": "Beijing Royal School",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "beijing-royal-school",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Beijing Royal School, No.11 Wangfu Street, Beiqijia Tow, Changping District, Beijing, 102209",
+        "lines": [
+          "Beijing Royal School, No.11 Wangfu Street",
+          "Beiqijia Tow",
+          "Changping District",
+          "Beijing",
+          "102209"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": "102209",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJF8UGxmr-8DURpW7I3-vYF8g",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 1,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "beijing-royal-school",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "beijing-royal-school",
+          "url": "https://ielts.org/test-centres/beijing-royal-school",
+          "seenAt": "2026-08-26T16:26:50.794Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "british-council-beijing",
+      "name": "British Council Beijing",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "british-council-beijing",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "3F, Landmark Tower 1, 8 East Third Ring Road North, Chaoyang District, Beijing",
+        "lines": [
+          "3F, Landmark Tower 1",
+          "8 East Third Ring Road North",
+          "Chaoyang District",
+          "Beijing"
+        ],
+        "city": "Beijing",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJMaa4d9GF5TURWRhzCTZAowE",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "british-council-beijing",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "british-council-beijing",
+          "url": "https://ielts.org/test-centres/british-council-beijing",
+          "seenAt": "2026-08-26T16:23:12.574Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.687Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "british-council-beijing-cbd-venue",
+      "name": "British Council Beijing-CBD Venue",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "british-council-beijing-cbd-venue",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Tuanjiehu Tower, 17 Tuanjiehu Nanli, Chaoyang, Beijing",
+        "lines": [
+          "Tuanjiehu Tower, 17 Tuanjiehu Nanli",
+          "Chaoyang",
+          "Beijing"
+        ],
+        "city": "Beijing",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJcWfXP_es8TURM5TBGdkUaxI",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "british-council-beijing-cbd-venue",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "british-council-beijing-cbd-venue",
+          "url": "https://ielts.org/test-centres/british-council-beijing-cbd-venue",
+          "seenAt": "2026-08-26T16:23:40.822Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "british-council-beijing-chivast-education-international-chongwenmen",
+      "name": "British Council Beijing Chivast Education International (Chongwenmen)",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "british-council-beijing-chivast-education-international-chongwenmen",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "12/F, Office Building B, New World Centre, No.3 Chongwenmenwai St., Dongcheng District, Beijing, 100062",
+        "lines": [
+          "12/F, Office Building B, New World Centre",
+          "No.3 Chongwenmenwai St.",
+          "Dongcheng District",
+          "Beijing",
+          "100062"
+        ],
+        "city": "Beijing",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": "100062",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJHzzjL4es8TURfgtMBN8hIUM",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "british-council-beijing-chivast-education-international-chongwenmen",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "british-council-beijing-chivast-education-international-chongwenmen",
+          "url": "https://ielts.org/test-centres/british-council-beijing-chivast-education-international-chongwenmen",
+          "seenAt": "2026-08-26T16:35:18.578Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "british-council-chongqing",
+      "name": "British Council Chongqing",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "british-council-chongqing",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "RM5-7, 28F Metropolitan Oriental Plaza opposite to Agricultural Bank of China Yu Zhong sub branch, No. 68 Zourong Road, Yuzhong District, Chongqing",
+        "lines": [
+          "RM5-7, 28F Metropolitan Oriental Plaza opposite to Agricultural Bank of China Yu Zhong sub branch",
+          "No. 68 Zourong Road",
+          "Yuzhong District",
+          "Chongqing"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJr05dJIc0kzYRrwhxrMnqHKQ",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "british-council-chongqing",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "british-council-chongqing",
+          "url": "https://ielts.org/test-centres/british-council-chongqing",
+          "seenAt": "2026-08-26T16:35:26.424Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "british-council-guangzhou",
+      "name": "British Council Guangzhou",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "british-council-guangzhou",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Teem Tower, 208 Tianhe Road, Guangzhou, 510620",
+        "lines": [
+          "Teem Tower, 208 Tianhe Road",
+          "Guangzhou",
+          "510620"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": "510620",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJzwVT1Bz_AjQRRNDV-HT96xQ",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 1,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "british-council-guangzhou",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "british-council-guangzhou",
+          "url": "https://ielts.org/test-centres/british-council-guangzhou",
+          "seenAt": "2026-08-26T16:23:57.245Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "british-council-shanghai",
+      "name": "British Council Shanghai",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "british-council-shanghai",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Unit 1101, 11F Tower C, The Place, No.150, Zunyi Road, Changning District, Shanghai",
+        "lines": [
+          "Unit 1101, 11F Tower C, The Place",
+          "No.150, Zunyi Road",
+          "Changning District",
+          "Shanghai"
+        ],
+        "city": "Shanghai",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJ6yo1vQRwsjURy0kzh9pFj94",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "british-council-shanghai",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "british-council-shanghai",
+          "url": "https://ielts.org/test-centres/british-council-shanghai",
+          "seenAt": "2026-08-26T16:35:43.698Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.687Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "changchun-university-of-technology",
+      "name": "Changchun University of Technology",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "changchun-university-of-technology",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "2nd Floor, School of Materials Science and Engineering, Nanhu Campus of Changchun University of Technology, 2055 Yan�an Street, Chaoyang District, Changchun, Jilin Province, 130012",
+        "lines": [
+          "2nd Floor, School of Materials Science and Engineering, Nanhu Campus of Changchun University of Technology",
+          "2055 Yan�an Street",
+          "Chaoyang District",
+          "Changchun",
+          "Jilin Province",
+          "130012"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": "130012",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJI2s6p01cOF4RTMudDFqBcZA",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 1,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "changchun-university-of-technology",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "changchun-university-of-technology",
+          "url": "https://ielts.org/test-centres/changchun-university-of-technology",
+          "seenAt": "2026-08-26T16:22:41.625Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "changsha-insurance-professional-college",
+      "name": "(Changsha) Insurance Professional College",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "changsha-insurance-professional-college",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "2th Floor, N0.1 Teaching Building, Changsha Insurance Professional College, No. 196 Middle Pitang Road, Tianxin, Changsha, Hunan",
+        "lines": [
+          "2th Floor, N0.1 Teaching Building, Changsha Insurance Professional College",
+          "No. 196 Middle Pitang Road",
+          "Tianxin",
+          "Changsha",
+          "Hunan"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJV1E1koC1IDQR1pjEwaFifrc",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "changsha-insurance-professional-college",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "changsha-insurance-professional-college",
+          "url": "https://ielts.org/test-centres/changsha-insurance-professional-college",
+          "seenAt": "2026-08-26T16:26:11.281Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "dongbei-university-of-finance-and-economics",
+      "name": "Dongbei University of Finance and Economics",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "dongbei-university-of-finance-and-economics",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "1F, Zhixing Building,Yangshu Street Campus, Dongbei University of Finance and Economics, No. 35 Yangshu St, Shahekou District, Dalian, Liaoning Province",
+        "lines": [
+          "1F, Zhixing Building,Yangshu Street Campus, Dongbei University of Finance and Economics",
+          "No. 35 Yangshu St",
+          "Shahekou District",
+          "Dalian",
+          "Liaoning Province"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJC9qH_lphjzURQClJZsgBjso",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "dongbei-university-of-finance-and-economics",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "dongbei-university-of-finance-and-economics",
+          "url": "https://ielts.org/test-centres/dongbei-university-of-finance-and-economics",
+          "seenAt": "2026-08-26T16:21:02.665Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "fujian-provincial-education-association-for-international-exchange",
+      "name": "Fujian Provincial Education Association for International Exchange",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "fujian-provincial-education-association-for-international-exchange",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "20/F, Block A, Xinqiaolian Plaza, No.106 Wuyi North Road, Fuzhou, Fujian Province, 350001",
+        "lines": [
+          "20/F, Block A, Xinqiaolian Plaza, No.106 Wuyi North Road",
+          "Fuzhou",
+          "Fujian Province",
+          "350001"
+        ],
+        "city": "Fujian Province",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": "350001",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJCdTNcERRQDQR9UlXgY_WJI8",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "fujian-provincial-education-association-for-international-exchange",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "fujian-provincial-education-association-for-international-exchange",
+          "url": "https://ielts.org/test-centres/fujian-provincial-education-association-for-international-exchange",
+          "seenAt": "2026-08-26T16:23:10.608Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "guangdong-industry-polytechnic-university",
+      "name": "Guangdong Industry Polytechnic University",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "guangdong-industry-polytechnic-university",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "2/F, Industrial Building, East Gate, Haizhu Campus of Guangdong Industry Polytechnic University (West Campus Gate), No.152, Xingang West Road, Haizhu District, Guangzhou",
+        "lines": [
+          "2/F, Industrial Building, East Gate, Haizhu Campus of Guangdong Industry Polytechnic University (West Campus Gate)",
+          "No.152, Xingang West Road",
+          "Haizhu District",
+          "Guangzhou"
+        ],
+        "city": "Guangzhou",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJkxTWFPdVAjQRfh0Idz1KSyM",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "guangdong-industry-polytechnic-university",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "guangdong-industry-polytechnic-university",
+          "url": "https://ielts.org/test-centres/guangdong-industry-polytechnic-university",
+          "seenAt": "2026-08-26T16:22:43.643Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "harbin-engineering-university-ielts-on-computer-test-centre-songbei",
+      "name": "Harbin Engineering University IELTS On Computer Test Centre-Songbei",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "harbin-engineering-university-ielts-on-computer-test-centre-songbei",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "9100-5 Zhongyuan Street, Songbei District, Haerbin, 150001",
+        "lines": [
+          "9100-5 Zhongyuan Street",
+          "Songbei District",
+          "Haerbin",
+          "150001"
+        ],
+        "city": "Haerbin",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": "150001",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJ0XzYLZ1_RF4RbO0PoVKZO8s",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "harbin-engineering-university-ielts-on-computer-test-centre-songbei",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "harbin-engineering-university-ielts-on-computer-test-centre-songbei",
+          "url": "https://ielts.org/test-centres/harbin-engineering-university-ielts-on-computer-test-centre-songbei",
+          "seenAt": "2026-08-26T16:21:06.700Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "henan-university",
+      "name": "Henan University",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "henan-university",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Zengxianzi Building 4th floor, Jinming Campus, Henan University, Jinming Avenue, Jinming District, Kaifeng",
+        "lines": [
+          "Zengxianzi Building 4th floor, Jinming Campus, Henan University",
+          "Jinming Avenue",
+          "Jinming District",
+          "Kaifeng"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJYZeozk4G2jUR9w6n4Scyh1k",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "henan-university",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "henan-university",
+          "url": "https://ielts.org/test-centres/henan-university",
+          "seenAt": "2026-08-26T16:26:56.696Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "inner-mongolia-normal-university",
+      "name": "Inner Mongolia Normal University",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "inner-mongolia-normal-university",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "No.81 Zhaowuda Road, Saihan District, Huhehaote",
+        "lines": [
+          "No.81 Zhaowuda Road",
+          "Saihan District",
+          "Huhehaote"
+        ],
+        "city": "Huhehaote",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJlyXtw1tIBjYRF7OWr_teX18",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "inner-mongolia-normal-university",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "inner-mongolia-normal-university",
+          "url": "https://ielts.org/test-centres/inner-mongolia-normal-university",
+          "seenAt": "2026-08-26T16:23:59.537Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "international-school-of-dongguan",
+      "name": "International School of Dongguan",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "international-school-of-dongguan",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "The 5th Floor, Main teaching building, 11 Jin Feng Nan Road, Nancheng District, Dongguan, Guangdong, 523000",
+        "lines": [
+          "The 5th Floor, Main teaching building",
+          "11 Jin Feng Nan Road",
+          "Nancheng District",
+          "Dongguan",
+          "Guangdong",
+          "523000"
+        ],
+        "city": "Guangdong",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": "523000",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJh-nCS_KgAzQRu4Tz2U6x-nQ",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "international-school-of-dongguan",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "international-school-of-dongguan",
+          "url": "https://ielts.org/test-centres/international-school-of-dongguan",
+          "seenAt": "2026-08-26T16:35:46.237Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "jiangsu-communication-and-media-school-jsbc-gulou-litchi-plaza",
+      "name": "Jiangsu Communication and Media School (JSBC Gulou Litchi Plaza)",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "jiangsu-communication-and-media-school-jsbc-gulou-litchi-plaza",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "No.156 Yanghuihong Village, Yuhuatai District, Nanjing, Jiangsu",
+        "lines": [
+          "No.156 Yanghuihong Village",
+          "Yuhuatai District",
+          "Nanjing",
+          "Jiangsu"
+        ],
+        "city": "Jiangsu",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJO9t3fzCOtTURZvQGW65f9lQ",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "jiangsu-communication-and-media-school-jsbc-gulou-litchi-plaza",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "jiangsu-communication-and-media-school-jsbc-gulou-litchi-plaza",
+          "url": "https://ielts.org/test-centres/jiangsu-communication-and-media-school-jsbc-gulou-litchi-plaza",
+          "seenAt": "2026-08-26T16:24:15.016Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.685Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "jiangxi-university-of-finance-and-economics",
+      "name": "Jiangxi University of Finance and Economics",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "jiangxi-university-of-finance-and-economics",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Jiangxi University of Finance and Economics (via South Gate), No.169,Shuanggang East Street, Changbei National Economic and Technological Development Zone, Nanchang, Jiangxi Province, 330013",
+        "lines": [
+          "Jiangxi University of Finance and Economics (via South Gate)",
+          "No.169,Shuanggang East Street",
+          "Changbei National Economic and Technological Development Zone",
+          "Nanchang",
+          "Jiangxi Province",
+          "330013"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": "330013",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": null,
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 1,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "jiangxi-university-of-finance-and-economics",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "jiangxi-university-of-finance-and-economics",
+          "url": "https://ielts.org/test-centres/jiangxi-university-of-finance-and-economics",
+          "seenAt": "2026-08-26T16:21:03.822Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.685Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "nanjing-forestry-university",
+      "name": "Nanjing Forestry University",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "nanjing-forestry-university",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "No. 159 Longpan Road, Xuanwu District, Nanjing, Jiangsu Province, 210037",
+        "lines": [
+          "No. 159 Longpan Road",
+          "Xuanwu District",
+          "Nanjing",
+          "Jiangsu Province",
+          "210037"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": "210037",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJDcye1ynztTURvM0ZYEyDvCE",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 1,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "nanjing-forestry-university",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "nanjing-forestry-university",
+          "url": "https://ielts.org/test-centres/nanjing-forestry-university",
+          "seenAt": "2026-08-26T16:26:16.579Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.685Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "nanjing-university-of-aeronautics-and-astronautics",
+      "name": "Nanjing University of Aeronautics and Astronautics",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "nanjing-university-of-aeronautics-and-astronautics",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "29 Jiangjun Avenue, Jiangning District, Nanjing, Jiangsu Province",
+        "lines": [
+          "29 Jiangjun Avenue",
+          "Jiangning District",
+          "Nanjing",
+          "Jiangsu Province"
+        ],
+        "city": "Jiangsu Province",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJb_9NY3xsxjURkMto-gQ3Edc",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "nanjing-university-of-aeronautics-and-astronautics",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "nanjing-university-of-aeronautics-and-astronautics",
+          "url": "https://ielts.org/test-centres/nanjing-university-of-aeronautics-and-astronautics",
+          "seenAt": "2026-08-26T16:26:14.159Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.685Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "nanjing-university-of-information-science-and-technology",
+      "name": "Nanjing University of Information Science and Technology",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "nanjing-university-of-information-science-and-technology",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "No.219, Ningliu Road, Pukou District, Nanjing, 210044",
+        "lines": [
+          "No.219, Ningliu Road",
+          "Pukou District",
+          "Nanjing",
+          "210044"
+        ],
+        "city": "Nanjing",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": "210044",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJweoqlmCNtTURrSVTqHFOJVs",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "nanjing-university-of-information-science-and-technology",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "nanjing-university-of-information-science-and-technology",
+          "url": "https://ielts.org/test-centres/nanjing-university-of-information-science-and-technology",
+          "seenAt": "2026-08-26T16:21:21.696Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.685Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "nanjing-university-of-science-and-technology-zijin-college",
+      "name": "Nanjing University of Science and Technology ZiJin College",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "nanjing-university-of-science-and-technology-zijin-college",
+      "mergedSlugs": [
+        "nanjing-university-of-science-and-technology-zijin-college-2"
+      ],
+      "address": {
+        "raw": "No. 89, Wenlan Road, Qixia District, Nanjing, Jiangsu",
+        "lines": [
+          "No. 89, Wenlan Road",
+          "Qixia District",
+          "Nanjing",
+          "Jiangsu"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJ7RJ1KaHutTURwehhth4MwMw",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "nanjing-university-of-science-and-technology-zijin-college",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "nanjing-university-of-science-and-technology-zijin-college-2",
+          "url": "https://ielts.org/test-centres/nanjing-university-of-science-and-technology-zijin-college-2",
+          "seenAt": "2026-08-26T16:27:54.150Z",
+          "stillPresent": false
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "nanjing-university-of-science-and-technology-zijin-college",
+          "url": "https://ielts.org/test-centres/nanjing-university-of-science-and-technology-zijin-college",
+          "seenAt": "2026-08-26T16:35:14.735Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.685Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "ningbo-huamao-foreign-language-school",
+      "name": "Ningbo Huamao Foreign Language School",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "ningbo-huamao-foreign-language-school",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Building J1, No.2, Yinxian Avenue (Middle Section), Yinzhou District, Ningbo, Zhejiang, 315100",
+        "lines": [
+          "Building J1, No.2, Yinxian Avenue (Middle Section)",
+          "Yinzhou District",
+          "Ningbo",
+          "Zhejiang",
+          "315100"
+        ],
+        "city": "Zhejiang",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": "315100",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "EitZaW4gWGlhbiBEYSBEYW8sIE5pbmcgQm8gU2hpLCBDaGluYSwgMzE1MTAwIi4qLAoUChIJ505_Y2N8TTQRfJZ-FKL7TUASFAoSCQHS2JHkfE00ESUkAnljGOQx",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "ningbo-huamao-foreign-language-school",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "ningbo-huamao-foreign-language-school",
+          "url": "https://ielts.org/test-centres/ningbo-huamao-foreign-language-school",
+          "seenAt": "2026-08-26T16:26:36.236Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.685Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "northwest-normal-university",
+      "name": "Northwest Normal University",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "northwest-normal-university",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "967 Anning East Road, Lanzhou, Gansu Province",
+        "lines": [
+          "967 Anning East Road",
+          "Lanzhou",
+          "Gansu Province"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJWTCoGWSXWjYRcTr4fNiV5GM",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "northwest-normal-university",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "northwest-normal-university",
+          "url": "https://ielts.org/test-centres/northwest-normal-university",
+          "seenAt": "2026-08-26T16:35:16.858Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "qilu-university-of-technology",
+      "name": "Qilu University of Technology",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "qilu-university-of-technology",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Qilu University of Technology, No.3501,Daxue Road, Changqing District, Jinan, Shandong Province",
+        "lines": [
+          "Qilu University of Technology, No.3501,Daxue Road",
+          "Changqing District",
+          "Jinan",
+          "Shandong Province"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJy1gyU7gUwjURFHgVW8TMtyw",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "qilu-university-of-technology",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "qilu-university-of-technology",
+          "url": "https://ielts.org/test-centres/qilu-university-of-technology",
+          "seenAt": "2026-08-26T16:22:56.508Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "shandong-university-of-finance-and-economics",
+      "name": "Shandong University of Finance and Economics",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "shandong-university-of-finance-and-economics",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "West Side, 1F Postgraduate Teaching Building, Shungeng Campus, Shandong University of Finance and Economics, No. 42 Shungeng Road, Shizhong District, Jinan, Shandong Province, 250014",
+        "lines": [
+          "West Side, 1F Postgraduate Teaching Building, Shungeng Campus, Shandong University of Finance and Economics",
+          "No. 42 Shungeng Road",
+          "Shizhong District",
+          "Jinan",
+          "Shandong Province",
+          "250014"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": "250014",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJlxJ9ABoFwjURMuXfVtRS-iA",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 1,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "shandong-university-of-finance-and-economics",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "shandong-university-of-finance-and-economics",
+          "url": "https://ielts.org/test-centres/shandong-university-of-finance-and-economics",
+          "seenAt": "2026-08-26T16:35:19.628Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "shanghai-normal-university-ioc",
+      "name": "Shanghai Normal University IOC",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "shanghai-normal-university-ioc",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "4F, No.57 Teaching Building, No.81, Guilin Road, Xuhui District, Shanghai",
+        "lines": [
+          "4F, No.57 Teaching Building",
+          "No.81, Guilin Road",
+          "Xuhui District",
+          "Shanghai"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJBSr4EJVksjURbt6DGpNplbk",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "shanghai-normal-university-ioc",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "shanghai-normal-university-ioc",
+          "url": "https://ielts.org/test-centres/shanghai-normal-university-ioc",
+          "seenAt": "2026-08-26T16:35:43.636Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.685Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "south-china-university-of-technology",
+      "name": "South China University of Technology",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "south-china-university-of-technology",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "5/F, No.4 Building, South China University of Technology (Wushan Campus), 381 Wushan Road, Tianhe District, Guangzhou",
+        "lines": [
+          "5/F, No.4 Building, South China University of Technology (Wushan Campus)",
+          "381 Wushan Road",
+          "Tianhe District",
+          "Guangzhou"
+        ],
+        "city": "Guangzhou",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJYwteMkP-AjQRoUZDzhQIi6A",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "south-china-university-of-technology",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "south-china-university-of-technology",
+          "url": "https://ielts.org/test-centres/south-china-university-of-technology",
+          "seenAt": "2026-08-26T16:27:29.290Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "southwestern-university-of-finance-and-economics",
+      "name": "Southwestern University of Finance and Economics",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "southwestern-university-of-finance-and-economics",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Floor 1, Teaching Building West, Guanghua Campus, SWUFE, #57 Qing Jiang Zhong Lu, Qingyang District, Chengdu, 610074",
+        "lines": [
+          "Floor 1, Teaching Building West, Guanghua Campus, SWUFE",
+          "#57 Qing Jiang Zhong Lu",
+          "Qingyang District",
+          "Chengdu",
+          "610074"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": "610074",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJzRXHe6PE7zYRVNDcmsOeK78",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 1,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "southwestern-university-of-finance-and-economics",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "southwestern-university-of-finance-and-economics",
+          "url": "https://ielts.org/test-centres/southwestern-university-of-finance-and-economics",
+          "seenAt": "2026-08-26T16:21:02.975Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "zhejiang-university",
+      "name": "Zhejiang University",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "zhejiang-university",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "Zhejiang University (Huajiachi Campus), NO. 268 Kaixuan Road, Shangcheng District, Hangzhou, 310029",
+        "lines": [
+          "Zhejiang University (Huajiachi Campus)",
+          "NO. 268 Kaixuan Road",
+          "Shangcheng District",
+          "Hangzhou",
+          "310029"
+        ],
+        "city": null,
+        "citySource": null,
+        "region": null,
+        "postcode": "310029",
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJ_UhVO6WdTDQRYCWdYzKe8dQ",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 1,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "zhejiang-university",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "zhejiang-university",
+          "url": "https://ielts.org/test-centres/zhejiang-university",
+          "seenAt": "2026-08-26T16:26:31.384Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    },
+    {
+      "id": "zhejiang-university-of-science-and-technology",
+      "name": "Zhejiang University of Science and Technology",
+      "operator": "British Council",
+      "operatorSource": "booking_domain",
+      "externalId": null,
+      "ieltsOrgSlug": "zhejiang-university-of-science-and-technology",
+      "mergedSlugs": [],
+      "address": {
+        "raw": "No.359 Liuhe Road, Xihu District, Hangzhou, Zhejiang Province",
+        "lines": [
+          "No.359 Liuhe Road",
+          "Xihu District",
+          "Hangzhou",
+          "Zhejiang Province"
+        ],
+        "city": "Zhejiang Province",
+        "citySource": "legacy",
+        "region": null,
+        "postcode": null,
+        "country": "CN"
+      },
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "websites": [
+          "https://ielts.neea.cn/"
+        ]
+      },
+      "phone": null,
+      "geo": null,
+      "googlePlaceId": "ChIJ92I0gwd7SzQRBCFGu_MZr7U",
+      "formats": [
+        "computer_delivered"
+      ],
+      "offerings": [
+        {
+          "label": "Academic Test",
+          "kind": "academic",
+          "module": "academic",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        },
+        {
+          "label": "General Training Test",
+          "kind": "general_training",
+          "module": "general_training",
+          "category": "standard",
+          "format": "computer_delivered",
+          "priceText": "1990元",
+          "parsedCurrency": "CNY",
+          "parsedPrice": 1990,
+          "priceParseStatus": "verified"
+        }
+      ],
+      "priceFromText": "1990元",
+      "parsedPriceFrom": 1990,
+      "parsedCurrency": "CNY",
+      "bookingUrl": "https://ielts.neea.cn/",
+      "offersOneSkillRetake": false,
+      "oneSkillRetakeOnly": false,
+      "isPublishable": true,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "source": "NEEA admission register",
+          "url": "https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html",
+          "externalSlug": "zhejiang-university-of-science-and-technology",
+          "stillPresent": true,
+          "seenAt": "2026-11-30T02:46:28.241Z"
+        },
+        {
+          "source": "IELTS.org",
+          "externalSlug": "zhejiang-university-of-science-and-technology",
+          "url": "https://ielts.org/test-centres/zhejiang-university-of-science-and-technology",
+          "seenAt": "2026-08-26T16:22:56.386Z",
+          "stillPresent": false
+        }
+      ],
+      "firstSeenAt": "2026-07-27T12:28:24.686Z",
+      "lastSeenAt": "2026-11-30T02:46:28.241Z"
+    }
+  ]
+}

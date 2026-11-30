@@ -84,6 +84,12 @@ jobs:
           cd packages/ingest
           node --experimental-strip-types src/cli.ts "${args[@]}"
 
+      - name: Temporarily reconcile archived China venues with NEEA
+        id: china_recovery
+        if: (inputs.country || 'ALL') == 'ALL'
+        continue-on-error: true
+        run: npm run recover:china-full-tests -- --write
+
       - name: Upload automated centre-quality analysis
         id: quality_report
         if: always()
@@ -103,10 +109,16 @@ jobs:
         env:
           INGEST_WARNINGS: ${{ steps.ingest.outputs.warnings }}
           QUALITY_REPORT_OUTCOME: ${{ steps.quality_report.outcome }}
+          CHINA_RECOVERY_OUTCOME: ${{ steps.china_recovery.outcome }}
         run: |
           warnings="${INGEST_WARNINGS:-[]}"
           if [ "$QUALITY_REPORT_OUTCOME" = 'failure' ]; then
             message='The centre-quality report could not be uploaded.'
+            echo "::warning::$message"
+            warnings=$(jq -c --arg message "$message" '. + [$message]' <<< "$warnings")
+          fi
+          if [ "$CHINA_RECOVERY_OUTCOME" = 'failure' ]; then
+            message='NEEA China recovery failed. The previous recovery snapshot was kept.'
             echo "::warning::$message"
             warnings=$(jq -c --arg message "$message" '. + [$message]' <<< "$warnings")
           fi
@@ -128,7 +140,7 @@ jobs:
           node scripts/verify-site-deployment.mjs apps/web/out
 
       - name: Commit the refreshed dataset
-        if: steps.ingest.outputs.changed == 'true'
+        if: steps.ingest.outputs.changed == 'true' || steps.china_recovery.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -146,7 +158,7 @@ jobs:
 
       # Keep new provider answers even when the published records did not change.
       - name: Commit geocode cache only
-        if: steps.ingest.outputs.changed != 'true'
+        if: steps.ingest.outputs.changed != 'true' && steps.china_recovery.outputs.changed != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
