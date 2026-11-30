@@ -2,16 +2,16 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { BRITISH_COUNCIL_CHINA_OSR_GUIDE, type CentreDataset } from '@ielts-map/core';
-import { applyChinaFullTestRecovery, type ChinaFullTestRecovery, type ChinaOsrSnapshot } from '@ielts-map/core/china-osr';
+import type { ChinaOsrSnapshot } from '@ielts-map/core/china-osr';
 import { DATA_DIR, REPO_ROOT, REPORT_DIR } from './config.ts';
 import { readCentreHistory } from './centre-history.ts';
-import { preRemovalChinaCentres } from './china-full-test-recovery.ts';
 import { ChinaOsrVenueListMoved, scanChinaOsrVenues } from './china-osr.ts';
 import { fetchText } from './fetcher.ts';
 
 const sourceUrl = BRITISH_COUNCIL_CHINA_OSR_GUIDE;
 const snapshotFile = path.join(DATA_DIR, 'china-osr.json');
 const reportFile = path.join(REPORT_DIR, 'china-osr-scan.json');
+const preRemovalSnapshot = '2026-11-08T02:11:48.521Z';
 
 async function writeReport(report: object): Promise<void> {
   await fs.mkdir(REPORT_DIR, { recursive: true });
@@ -25,20 +25,22 @@ function reportError(message: string): void {
 
 async function main(): Promise<void> {
   const { values } = parseArgs({ options: { html: { type: 'string' }, write: { type: 'boolean' } } });
-  const [html, data, previousJson, historical, recoveryJson] = await Promise.all([
+  const [html, data, previousJson, history] = await Promise.all([
     values.html ? fs.readFile(values.html, 'utf8') : fetchText(sourceUrl).then(({ body }) => body),
     fs.readFile(path.join(DATA_DIR, 'centres.all.json'), 'utf8'),
     fs.readFile(snapshotFile, 'utf8'),
     readCentreHistory(path.join(REPO_ROOT, 'data', 'centre-history.json')),
-    fs.readFile(path.join(DATA_DIR, 'china-full-test-recovery.json'), 'utf8'),
   ]);
   const { centres } = JSON.parse(data) as CentreDataset;
   const previous = JSON.parse(previousJson) as ChinaOsrSnapshot;
-  const recovery = JSON.parse(recoveryJson) as ChinaFullTestRecovery;
+  const historical = history
+    .filter(({ archivedAt, centre }) => archivedAt === preRemovalSnapshot &&
+      centre.operator === 'British Council' && centre.address.country === 'CN')
+    .map(({ centre }) => centre);
   const generatedAt = new Date().toISOString();
   let scan: ReturnType<typeof scanChinaOsrVenues>;
   try {
-    scan = scanChinaOsrVenues(html, applyChinaFullTestRecovery(centres, recovery), preRemovalChinaCentres(historical));
+    scan = scanChinaOsrVenues(html, centres, historical);
   } catch (error) {
     if (!(error instanceof ChinaOsrVenueListMoved) || !previous.records.length || !previous.generatedAt) throw error;
     await writeReport({

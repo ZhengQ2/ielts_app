@@ -1,10 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import type { Centre } from '@ielts-map/core';
-import { applyChinaFullTestRecovery, applyChinaOsrSnapshot } from '@ielts-map/core/china-osr';
+import { applyChinaOsrSnapshot } from '@ielts-map/core/china-osr';
 import { filterCentres } from '@ielts-map/core';
 import { ChinaOsrVenueListMoved, parseChinaOsrVenues, scanChinaOsrVenues } from '../src/china-osr.ts';
-import { recoverChinaFullTestCentres } from '../src/china-full-test-recovery.ts';
 
 const beijingAddress = '北京市朝阳区东三环北路8号亮马河大厦办公楼1座3层';
 const officialTable = `
@@ -96,27 +95,19 @@ test('a newly listed district resolves from the administrative dataset', () => {
     record.name === "BC OSR Xi'an Weiyang District Test Centre"));
 });
 
-test('the NEEA register restores the archival name and supersedes its OSR-only fallback', () => {
+test('an archived venue retains its English OSR name and matches a returning full-test centre', () => {
   const historical = { ...fullTestCentre, id: 'british-council-beijing', ieltsOrgSlug: 'british-council-beijing', mergedSlugs: [] };
   const generatedAt = '2026-11-30T00:00:00.000Z';
   const snapshot = { generatedAt, records: scanChinaOsrVenues(officialTable, [], [historical]).records };
   const fallback = applyChinaOsrSnapshot([], snapshot).find((centre) => centre.name === historical.name);
   assert.equal(fallback?.oneSkillRetakeOnly, true);
+  assert.equal(fallback?.id, 'bc-osr-british-council-beijing');
+  assert.equal(fallback?.sources[0]?.source, 'British Council China');
 
-  const index = `<div class="content"><table>
-    <tr><td>考点名称</td><td>进校要求</td></tr>
-    <tr><td>British Council 北京雅思机考考点</td><td>详细要求</td></tr>
-  </table></div>`;
-  const fees = '<table><tr><td>雅思考试（IELTS）- 学术类/培训类</td><td>1990元</td></tr></table>';
-  const recovered = recoverChinaFullTestCentres(index, fees, [], [historical], generatedAt);
-  assert.equal(recovered.length, 1);
-  assert.equal(recovered[0]!.name, historical.name);
-  assert.equal(recovered[0]!.parsedPriceFrom, 1990);
-  const directory = applyChinaOsrSnapshot(applyChinaFullTestRecovery([], { generatedAt, centres: recovered }), snapshot);
-  const matches = directory.filter((centre) => centre.name === historical.name);
+  const active = { ...historical, oneSkillRetakeOnly: false };
+  const matches = applyChinaOsrSnapshot([active], snapshot)
+    .filter((centre) => centre.name === historical.name);
   assert.equal(matches.length, 1);
   assert.equal(matches[0]!.offersOneSkillRetake, true);
   assert.equal(matches[0]!.oneSkillRetakeOnly, false);
-  assert.equal(recoverChinaFullTestCentres(index, fees, [historical], [historical], generatedAt).length, 0);
-  assert.throws(() => recoverChinaFullTestCentres(index.replace('机考', '纸笔'), fees, [], [historical], generatedAt), /no recognized computer-test venues/);
 });

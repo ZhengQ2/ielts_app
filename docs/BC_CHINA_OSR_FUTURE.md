@@ -30,23 +30,3 @@ Update the reviewed full-test matches and official university names in
 The site loads the independent snapshot from
 [`packages/core/data/china-osr.json`](../packages/core/data/china-osr.json) for both
 the static directory feed and centre details.
-
-## Temporary full-test recovery
-
-After the worldwide refresh, the workflow cross-checks the [public NEEA admission register](https://news.neea.cn/IELTS/zh_CN/AE501EE2572D07FBE0530746C80AB527.html)
-against the IELTS.org records archived by the November 7 refresh. Each recovered venue uses
-its previous IELTS.org name and the [operator's standard fee](https://www.chinaielts.org/about-ielts/ielts).
-The recovered offerings are limited to archived standard computer tests at venues the
-register identifies for computer testing. Session availability comes from the booking portal.
-
-The recovery snapshot stays separate from the worldwide dataset. An active IELTS.org
-record at the same venue takes precedence. The OSR snapshot applies after that check.
-The Google map resolves recovered venues from their archived Place IDs and preserves
-the archival verification status. The browser keeps these coordinates in memory for
-the map session. The static centre files carry the IDs and verification status.
-Run `npm run recover:china-full-tests` to preview the matches and add `-- --write` to
-update the recovery snapshot.
-
-If a hosted runner cannot connect to NEEA, set the `NEEA_HTTPS_PROXY` GitHub Actions
-secret to a trusted proxy URL with Taiwan or Hong Kong egress. Only the admission-register
-request uses that proxy. The recovery, site build, and publication run on the existing runner.

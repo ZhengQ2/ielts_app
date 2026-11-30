@@ -23,38 +23,6 @@ export interface ChinaOsrSnapshot {
   records: ChinaOsrRecord[];
 }
 
-export interface ChinaFullTestRecovery {
-  generatedAt: string | null;
-  centres: Centre[];
-}
-
-export function applyChinaFullTestRecovery(
-  active: readonly Centre[],
-  recovery: ChinaFullTestRecovery,
-): Centre[] {
-  const identities = new Set<string>();
-  const addresses = new Set<string>();
-  const addressKey = (address: string) => address.normalize('NFKC').toLowerCase()
-    .replace(/[^\p{L}\p{N}]/gu, '');
-  const identity = ({ id, ieltsOrgSlug, mergedSlugs }: Centre) => [id, ieltsOrgSlug, ...mergedSlugs];
-  for (const centre of active) {
-    for (const key of identity(centre)) identities.add(key);
-    if (centre.operator === 'British Council' && centre.address.country === 'CN') {
-      addresses.add(addressKey(centre.address.raw));
-    }
-  }
-  const combined = [...active];
-  for (const centre of recovery.centres) {
-    const keys = identity(centre);
-    const address = addressKey(centre.address.raw);
-    if (keys.some((key) => identities.has(key)) || addresses.has(address)) continue;
-    for (const key of keys) identities.add(key);
-    addresses.add(address);
-    combined.push(centre);
-  }
-  return combined;
-}
-
 export function isChinaFullTestCentre(centre: Centre): boolean {
   return centre.operator === 'British Council' && centre.address.country === 'CN' &&
     centre.isPublishable && !centre.oneSkillRetakeOnly && centre.offerings.some((offering) => {
