@@ -47,6 +47,11 @@ the map session. The static centre files carry the IDs and verification status.
 Run `npm run recover:china-full-tests` to preview the matches and add `-- --write` to
 update the recovery snapshot.
 
-If a hosted runner cannot connect to NEEA, set the `NEEA_HTTPS_PROXY` GitHub Actions
-secret to a trusted proxy URL with Taiwan or Hong Kong egress. Only the admission-register
-request uses that proxy. The recovery, site build, and publication run on the existing runner.
+Set the `NORDVPN_SERVICE_USER` and `NORDVPN_SERVICE_PASSWORD` GitHub Actions secrets
+to the service credentials from Nord Account’s manual setup page. The worldwide refresh
+starts a temporary NordVPN Taiwan connection with Gluetun and a proxy bound to the
+runner’s localhost. Only the NEEA admission-register request uses that proxy.
+
+A trusted proxy URL in the `NEEA_HTTPS_PROXY` secret takes precedence. With neither
+proxy configured, the workflow requests the register directly. If recovery fails, the
+workflow keeps the previous recovery snapshot and continues to site publication.
