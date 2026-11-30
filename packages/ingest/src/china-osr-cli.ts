@@ -6,7 +6,7 @@ import { applyChinaFullTestRecovery, type ChinaFullTestRecovery, type ChinaOsrSn
 import { DATA_DIR, REPO_ROOT, REPORT_DIR } from './config.ts';
 import { readCentreHistory } from './centre-history.ts';
 import { preRemovalChinaCentres } from './china-full-test-recovery.ts';
-import { scanChinaOsrVenues } from './china-osr.ts';
+import { ChinaOsrVenueListMoved, scanChinaOsrVenues } from './china-osr.ts';
 import { fetchText } from './fetcher.ts';
 
 const sourceUrl = BRITISH_COUNCIL_CHINA_OSR_GUIDE;
@@ -35,8 +35,20 @@ async function main(): Promise<void> {
   const { centres } = JSON.parse(data) as CentreDataset;
   const previous = JSON.parse(previousJson) as ChinaOsrSnapshot;
   const recovery = JSON.parse(recoveryJson) as ChinaFullTestRecovery;
-  const scan = scanChinaOsrVenues(html, applyChinaFullTestRecovery(centres, recovery), preRemovalChinaCentres(historical));
   const generatedAt = new Date().toISOString();
+  let scan: ReturnType<typeof scanChinaOsrVenues>;
+  try {
+    scan = scanChinaOsrVenues(html, applyChinaFullTestRecovery(centres, recovery), preRemovalChinaCentres(historical));
+  } catch (error) {
+    if (!(error instanceof ChinaOsrVenueListMoved) || !previous.records.length || !previous.generatedAt) throw error;
+    await writeReport({
+      sourceUrl, generatedAt, changed: false, status: 'retained', reason: error.message,
+      retainedRecords: previous.records.length, snapshotGeneratedAt: previous.generatedAt,
+    });
+    const message = `${error.message} Kept the ${previous.records.length} previously verified venues.`;
+    console.warn(process.env.GITHUB_ACTIONS === 'true' ? `::warning::${message}` : message);
+    return;
+  }
   const changed = JSON.stringify(scan.records) !== JSON.stringify(previous.records);
   await writeReport({ sourceUrl, generatedAt, changed, ...scan });
 

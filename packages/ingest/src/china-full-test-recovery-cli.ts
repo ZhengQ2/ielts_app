@@ -1,6 +1,7 @@
+import { execFile } from 'node:child_process';
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { parseArgs } from 'node:util';
+import { parseArgs, promisify } from 'node:util';
 import type { CentreDataset } from '@ielts-map/core';
 import type { ChinaFullTestRecovery } from '@ielts-map/core/china-osr';
 import { readCentreHistory } from './centre-history.ts';
@@ -9,13 +10,35 @@ import { DATA_DIR, REPO_ROOT } from './config.ts';
 import { fetchText } from './fetcher.ts';
 
 const snapshotFile = path.join(DATA_DIR, 'china-full-test-recovery.json');
+const exec = promisify(execFile);
+
+async function readAdmissionRegister(): Promise<string> {
+  const proxy = process.env.NEEA_HTTPS_PROXY;
+  if (!proxy) return (await fetchText(NEEA_ADMISSION_REGISTER)).body;
+
+  try {
+    const { stdout } = await exec('curl', [
+      '--disable', '--fail', '--silent', '--show-error', '--proto', '=https',
+      '--retry', '2', '--retry-max-time', '45', '--connect-timeout', '10', '--max-time', '25',
+      '--noproxy', '', NEEA_ADMISSION_REGISTER,
+    ], {
+      // Scope the proxy to this one request. Keep credentials out of the command arguments.
+      env: { ...process.env, HTTPS_PROXY: proxy, https_proxy: proxy },
+      maxBuffer: 2 * 1024 * 1024,
+    });
+    return stdout;
+  } catch (error) {
+    const code = (error as NodeJS.ErrnoException).code;
+    throw new Error(`Could not fetch the NEEA register through the configured proxy (curl code ${code ?? 'unknown'}).`);
+  }
+}
 
 async function main(): Promise<void> {
   const { values } = parseArgs({ options: {
     html: { type: 'string' }, fees: { type: 'string' }, write: { type: 'boolean' },
   } });
   const [index, fees, data, previousJson, history] = await Promise.all([
-    values.html ? fs.readFile(values.html, 'utf8') : fetchText(NEEA_ADMISSION_REGISTER).then(({ body }) => body),
+    values.html ? fs.readFile(values.html, 'utf8') : readAdmissionRegister(),
     values.fees ? fs.readFile(values.fees, 'utf8') : fetchText(BC_CHINA_FEES).then(({ body }) => body),
     fs.readFile(path.join(DATA_DIR, 'centres.all.json'), 'utf8'),
     fs.readFile(snapshotFile, 'utf8'),

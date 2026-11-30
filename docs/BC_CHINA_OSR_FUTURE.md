@@ -17,7 +17,9 @@ and compares full-test candidates with the active worldwide directory.
 - Unrecognized district and university labels are flagged in the Actions
   log and in the `china-osr-scan` artifact. On `main`, the workflow publishes even when
   the snapshot is unchanged. A separate reporting job fails after publication finishes.
-  A failed fetch or invalid venue table stops the scan before publication.
+  When British Council explicitly sends readers to WeChat for venue addresses and dates,
+  the scanner reports that change and republishes the last verified snapshot. A failed fetch
+  or unexpected venue-table format stops the scan before publication.
 
 Run `npm run scan:china-osr` to check against the current directory and write a
 report to `.artifacts/china-osr-scan.json`. Add `-- --write` to update the snapshot.
@@ -44,3 +46,7 @@ the archival verification status. The browser keeps these coordinates in memory 
 the map session. The static centre files carry the IDs and verification status.
 Run `npm run recover:china-full-tests` to preview the matches and add `-- --write` to
 update the recovery snapshot.
+
+If a hosted runner cannot connect to NEEA, set the `NEEA_HTTPS_PROXY` GitHub Actions
+secret to a trusted proxy URL with Taiwan or Hong Kong egress. Only the admission-register
+request uses that proxy. The recovery, site build, and publication run on the existing runner.

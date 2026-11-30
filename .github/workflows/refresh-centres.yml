@@ -88,6 +88,8 @@ jobs:
         id: china_recovery
         if: (inputs.country || 'ALL') == 'ALL'
         continue-on-error: true
+        env:
+          NEEA_HTTPS_PROXY: ${{ secrets.NEEA_HTTPS_PROXY }}
         run: npm run recover:china-full-tests -- --write
 
       - name: Upload automated centre-quality analysis

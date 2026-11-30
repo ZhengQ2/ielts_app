@@ -3,7 +3,7 @@ import test from 'node:test';
 import type { Centre } from '@ielts-map/core';
 import { applyChinaFullTestRecovery, applyChinaOsrSnapshot } from '@ielts-map/core/china-osr';
 import { filterCentres } from '@ielts-map/core';
-import { parseChinaOsrVenues, scanChinaOsrVenues } from '../src/china-osr.ts';
+import { ChinaOsrVenueListMoved, parseChinaOsrVenues, scanChinaOsrVenues } from '../src/china-osr.ts';
 import { recoverChinaFullTestCentres } from '../src/china-full-test-recovery.ts';
 
 const beijingAddress = '北京市朝阳区东三环北路8号亮马河大厦办公楼1座3层';
@@ -74,6 +74,18 @@ test('rejects a truncated listing and flags an unreviewed translation while proc
   assert.equal(scan.venuesScanned, 5);
   assert.equal(scan.records.length, 4);
   assert.ok(scan.issues.some(({ venue }) => venue.sourceName.includes('重庆雁塔区')));
+});
+
+test('distinguishes the published WeChat venue notice from an unexpected missing table', () => {
+  const moved = `<h2>考点信息</h2><p>中国大陆地区考点已覆盖北京、上海。
+    详细考点地址和考试日期，请详见微信小程序“雅思考试官方服务平台”。</p>`;
+  assert.throws(() => parseChinaOsrVenues(moved), ChinaOsrVenueListMoved);
+  assert.throws(() => parseChinaOsrVenues(`<script>"${moved}"</script>`), {
+    message: 'Expected one China OSR venue table; found 0.',
+  });
+  assert.throws(() => parseChinaOsrVenues('<h1>Service temporarily unavailable</h1>'), {
+    message: 'Expected one China OSR venue table; found 0.',
+  });
 });
 
 test('a newly listed district resolves from the administrative dataset', () => {
