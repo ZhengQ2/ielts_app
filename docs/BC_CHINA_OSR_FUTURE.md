@@ -14,9 +14,9 @@ and compares full-test candidates with the active worldwide directory.
   uses the institution's official English name. These venues appear in the directory's
   OSR search with the operator's published Chinese address.
 - Unmatched computer-test centres and unrecognized labels are flagged in the Actions
-  log and in the `china-osr-scan` artifact. The action processes every row and can
-  publish verified changes before marking the scan job failed. A failed fetch or invalid
-  venue table leaves the previous snapshot in place.
+  log and in the `china-osr-scan` artifact. On `main`, the workflow publishes even when
+  the snapshot is unchanged. A separate reporting job fails after publication finishes.
+  A failed fetch or invalid venue table stops the scan before publication.
 
 Run `npm run scan:china-osr` to check against the current directory and write a
 report to `.artifacts/china-osr-scan.json`. Add `-- --write` to update the snapshot.

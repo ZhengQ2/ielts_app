@@ -43,8 +43,14 @@ async function main(): Promise<void> {
   }
 
   console.log(`China OSR: scanned ${scan.venuesScanned}, verified ${scan.records.length}, flagged ${scan.issues.length}.`);
-  for (const { venue, message } of scan.issues) reportError(`${venue.sourceName}: ${message}`);
-  if (scan.issues.length) process.exitCode = 1;
+  const review = scan.issues.map(({ venue, message }) => `${venue.sourceName}: ${message}`);
+  const output = process.env.GITHUB_OUTPUT;
+  if (output) {
+    await fs.appendFile(output, `review=${JSON.stringify(review)}\n`);
+  } else {
+    for (const message of review) reportError(message);
+    if (review.length) process.exitCode = 1;
+  }
 }
 
 main().catch(async (error: Error) => {
