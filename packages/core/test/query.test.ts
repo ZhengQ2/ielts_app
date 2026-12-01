@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
+  computePriceRange,
   filterCentres,
   geoWithinBounds,
   operatorFacets,
   priceFilterCurrencies,
+  priceFilterRange,
 } from '../src/query.ts';
 import type {
   Centre,
@@ -394,6 +396,82 @@ test('price facet currency comes from the operator-neutral result set', () => {
     ['EUR', 'RON'],
     'a British Council selection must not expose a RON slider while IDP alternatives use EUR',
   );
+  assert.equal(
+    priceFilterRange(centres, {
+      country: 'RO',
+      operators: ['British Council'],
+      maxPrice: 1100,
+    }),
+    null,
+  );
+});
+
+test('computePriceRange chooses tight, evenly stepped bounds across currency scales', () => {
+  const cad = computePriceRange('CAD', [330, 359, 431.55]);
+  assert.deepEqual(cad, {
+    currency: 'CAD',
+    rawMin: 330,
+    rawMax: 431.55,
+    min: 330,
+    max: 435,
+    step: 5,
+  });
+
+  const kwd = computePriceRange('KWD', [106, 110]);
+  assert.deepEqual(kwd, {
+    currency: 'KWD',
+    rawMin: 106,
+    rawMax: 110,
+    min: 106,
+    max: 110,
+    step: 1,
+  });
+
+  const vnd = computePriceRange('VND', [4414000, 4664000]);
+  assert.deepEqual(vnd, {
+    currency: 'VND',
+    rawMin: 4414000,
+    rawMax: 4664000,
+    min: 4420000,
+    max: 4670000,
+    step: 10000,
+  });
+
+  const single = computePriceRange('EUR', [286, 286]);
+  assert.deepEqual(single, {
+    currency: 'EUR',
+    rawMin: 286,
+    rawMax: 286,
+    min: 286,
+    max: 286,
+    step: 0,
+  });
+
+  const subUnit = computePriceRange('CAD', [359.1, 359.9]);
+  assert.ok(subUnit);
+  assert.ok(subUnit.step > 0 && subUnit.step < 1);
+  assert.ok(subUnit.min >= 359.1 && subUnit.max >= 359.9 && subUnit.min < subUnit.max);
+});
+
+test('priceFilterRange stays operator-neutral across operator toggles', () => {
+  const centres = [
+    operatorCentre('bc-ca', 'British Council', 'CA', 431.55, 'CAD'),
+    operatorCentre('idp-ca', 'IDP', 'CA', 330, 'CAD'),
+  ];
+
+  const range = priceFilterRange(centres, {
+    country: 'CA',
+    operators: ['IDP'],
+    maxPrice: 350,
+  });
+  assert.deepEqual(range, {
+    currency: 'CAD',
+    rawMin: 330,
+    rawMax: 431.55,
+    min: 330,
+    max: 435,
+    step: 5,
+  });
 });
 
 test('One Skill Retake filter requires explicit official-source evidence', () => {

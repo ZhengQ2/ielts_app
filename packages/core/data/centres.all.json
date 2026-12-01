@@ -4398,7 +4398,7 @@
           "format": "computer_delivered",
           "priceText": "HKD 2900.000",
           "parsedCurrency": "HKD",
-          "parsedPrice": 2900000,
+          "parsedPrice": 2900,
           "priceParseStatus": "verified"
         },
         {
@@ -4409,12 +4409,12 @@
           "format": "computer_delivered",
           "priceText": "HKD 2900.000",
           "parsedCurrency": "HKD",
-          "parsedPrice": 2900000,
+          "parsedPrice": 2900,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "HKD 2900.000",
-      "parsedPriceFrom": 2900000,
+      "parsedPriceFrom": 2900,
       "parsedCurrency": "HKD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=HK&location=13787&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -4504,7 +4504,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -4537,7 +4537,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -4682,7 +4682,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1514.290",
           "parsedCurrency": "AED",
-          "parsedPrice": 1514290,
+          "parsedPrice": 1514.29,
           "priceParseStatus": "verified"
         },
         {
@@ -4715,7 +4715,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1514.290",
           "parsedCurrency": "AED",
-          "parsedPrice": 1514290,
+          "parsedPrice": 1514.29,
           "priceParseStatus": "verified"
         },
         {
@@ -5099,7 +5099,7 @@
           "format": "computer_delivered",
           "priceText": "GHS 3720.000",
           "parsedCurrency": "GHS",
-          "parsedPrice": 3720000,
+          "parsedPrice": 3720,
           "priceParseStatus": "verified"
         },
         {
@@ -5132,7 +5132,7 @@
           "format": "computer_delivered",
           "priceText": "GHS 3720.000",
           "parsedCurrency": "GHS",
-          "parsedPrice": 3720000,
+          "parsedPrice": 3720,
           "priceParseStatus": "verified"
         },
         {
@@ -5258,7 +5258,7 @@
           "format": "computer_delivered",
           "priceText": "HKD 2900.000",
           "parsedCurrency": "HKD",
-          "parsedPrice": 2900000,
+          "parsedPrice": 2900,
           "priceParseStatus": "verified"
         },
         {
@@ -5291,7 +5291,7 @@
           "format": "computer_delivered",
           "priceText": "HKD 2900.000",
           "parsedCurrency": "HKD",
-          "parsedPrice": 2900000,
+          "parsedPrice": 2900,
           "priceParseStatus": "verified"
         },
         {
@@ -6384,7 +6384,7 @@
           "format": "computer_delivered",
           "priceText": "COP 1129000.000",
           "parsedCurrency": "COP",
-          "parsedPrice": 1129000000,
+          "parsedPrice": 1129000,
           "priceParseStatus": "verified"
         },
         {
@@ -6417,7 +6417,7 @@
           "format": "computer_delivered",
           "priceText": "COP 1129000.000",
           "parsedCurrency": "COP",
-          "parsedPrice": 1129000000,
+          "parsedPrice": 1129000,
           "priceParseStatus": "verified"
         },
         {
@@ -6561,7 +6561,7 @@
           "format": "computer_delivered",
           "priceText": "SAR 1636.000",
           "parsedCurrency": "SAR",
-          "parsedPrice": 1636000,
+          "parsedPrice": 1636,
           "priceParseStatus": "verified"
         },
         {
@@ -6605,7 +6605,7 @@
           "format": "computer_delivered",
           "priceText": "SAR 1636.000",
           "parsedCurrency": "SAR",
-          "parsedPrice": 1636000,
+          "parsedPrice": 1636,
           "priceParseStatus": "verified"
         },
         {
@@ -7802,7 +7802,7 @@
           "format": "computer_delivered",
           "priceText": "QAR 1460.000",
           "parsedCurrency": "QAR",
-          "parsedPrice": 1460000,
+          "parsedPrice": 1460,
           "priceParseStatus": "verified"
         },
         {
@@ -7835,7 +7835,7 @@
           "format": "computer_delivered",
           "priceText": "QAR 1460.000",
           "parsedCurrency": "QAR",
-          "parsedPrice": 1460000,
+          "parsedPrice": 1460,
           "priceParseStatus": "verified"
         },
         {
@@ -8318,7 +8318,7 @@
           "format": "computer_delivered",
           "priceText": "USD 375.000",
           "parsedCurrency": "USD",
-          "parsedPrice": 375000,
+          "parsedPrice": 375,
           "priceParseStatus": "verified"
         },
         {
@@ -8351,7 +8351,7 @@
           "format": "computer_delivered",
           "priceText": "USD 375.000",
           "parsedCurrency": "USD",
-          "parsedPrice": 375000,
+          "parsedPrice": 375,
           "priceParseStatus": "verified"
         },
         {
@@ -8854,7 +8854,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -8887,7 +8887,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -9713,7 +9713,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         },
         {
@@ -9746,7 +9746,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         },
         {
@@ -10018,7 +10018,7 @@
           "format": "computer_delivered",
           "priceText": "GHS 3720.000",
           "parsedCurrency": "GHS",
-          "parsedPrice": 3720000,
+          "parsedPrice": 3720,
           "priceParseStatus": "verified"
         },
         {
@@ -10051,7 +10051,7 @@
           "format": "computer_delivered",
           "priceText": "GHS 3720.000",
           "parsedCurrency": "GHS",
-          "parsedPrice": 3720000,
+          "parsedPrice": 3720,
           "priceParseStatus": "verified"
         },
         {
@@ -10498,7 +10498,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -10531,7 +10531,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -11139,7 +11139,7 @@
           "format": "computer_delivered",
           "priceText": "KES 41580.000",
           "parsedCurrency": "KES",
-          "parsedPrice": 41580000,
+          "parsedPrice": 41580,
           "priceParseStatus": "verified"
         },
         {
@@ -11183,7 +11183,7 @@
           "format": "computer_delivered",
           "priceText": "KES 41580.000",
           "parsedCurrency": "KES",
-          "parsedPrice": 41580000,
+          "parsedPrice": 41580,
           "priceParseStatus": "verified"
         },
         {
@@ -12050,7 +12050,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1514.290",
           "parsedCurrency": "AED",
-          "parsedPrice": 1514290,
+          "parsedPrice": 1514.29,
           "priceParseStatus": "verified"
         },
         {
@@ -12083,7 +12083,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1514.290",
           "parsedCurrency": "AED",
-          "parsedPrice": 1514290,
+          "parsedPrice": 1514.29,
           "priceParseStatus": "verified"
         },
         {
@@ -12109,8 +12109,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "AED 1590.00",
-      "parsedPriceFrom": 1590,
+      "priceFromText": "AED 1514.290",
+      "parsedPriceFrom": 1514.29,
       "parsedCurrency": "AED",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ukvi/find-test?country=AE&location=5495&examType=gt&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -13317,7 +13317,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -13339,7 +13339,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -13354,8 +13354,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "PHP 16230.00",
-      "parsedPriceFrom": 16230,
+      "priceFromText": "PHP 14700.000",
+      "parsedPriceFrom": 14700,
       "parsedCurrency": "PHP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=PH&location=102&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -13430,7 +13430,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -13441,12 +13441,12 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "PHP 14700.000",
-      "parsedPriceFrom": 14700000,
+      "parsedPriceFrom": 14700,
       "parsedCurrency": "PHP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=PH&location=803&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -13521,7 +13521,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -13532,12 +13532,12 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "PHP 14700.000",
-      "parsedPriceFrom": 14700000,
+      "parsedPriceFrom": 14700,
       "parsedCurrency": "PHP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=PH&location=94&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -13611,7 +13611,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -13633,7 +13633,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -13648,8 +13648,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "PHP 16230.00",
-      "parsedPriceFrom": 16230,
+      "priceFromText": "PHP 14700.000",
+      "parsedPriceFrom": 14700,
       "parsedCurrency": "PHP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=PH&location=101&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -13837,7 +13837,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -13859,7 +13859,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -13874,8 +13874,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "PHP 16230.00",
-      "parsedPriceFrom": 16230,
+      "priceFromText": "PHP 14700.000",
+      "parsedPriceFrom": 14700,
       "parsedCurrency": "PHP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=PH&location=13038&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -14131,7 +14131,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -14153,7 +14153,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -14168,8 +14168,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "PHP 16230.00",
-      "parsedPriceFrom": 16230,
+      "priceFromText": "PHP 14700.000",
+      "parsedPriceFrom": 14700,
       "parsedCurrency": "PHP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=PH&location=8710&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -14245,7 +14245,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -14256,12 +14256,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13435&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -14337,7 +14337,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -14348,12 +14348,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12302&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -14441,7 +14441,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         },
         {
@@ -14463,7 +14463,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         }
       ],
@@ -14640,7 +14640,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -14651,12 +14651,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=13632&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -14821,7 +14821,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1390.000",
           "parsedCurrency": "AED",
-          "parsedPrice": 1390000,
+          "parsedPrice": 1390,
           "priceParseStatus": "verified"
         },
         {
@@ -14843,7 +14843,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1390.000",
           "parsedCurrency": "AED",
-          "parsedPrice": 1390000,
+          "parsedPrice": 1390,
           "priceParseStatus": "verified"
         },
         {
@@ -14858,8 +14858,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "AED 1490.00",
-      "parsedPriceFrom": 1490,
+      "priceFromText": "AED 1390.000",
+      "parsedPriceFrom": 1390,
       "parsedCurrency": "AED",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=AE&location=11800&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -16227,7 +16227,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -16249,7 +16249,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -16264,8 +16264,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "PHP 16230.00",
-      "parsedPriceFrom": 16230,
+      "priceFromText": "PHP 14700.000",
+      "parsedPriceFrom": 14700,
       "parsedCurrency": "PHP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=PH&location=13018&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -16341,7 +16341,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -16352,12 +16352,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=13569&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -17794,7 +17794,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1514.290",
           "parsedCurrency": "AED",
-          "parsedPrice": 1514290,
+          "parsedPrice": 1514.29,
           "priceParseStatus": "verified"
         },
         {
@@ -17827,7 +17827,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1514.290",
           "parsedCurrency": "AED",
-          "parsedPrice": 1514290,
+          "parsedPrice": 1514.29,
           "priceParseStatus": "verified"
         },
         {
@@ -17853,8 +17853,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "AED 1590.00",
-      "parsedPriceFrom": 1590,
+      "priceFromText": "AED 1514.290",
+      "parsedPriceFrom": 1514.29,
       "parsedCurrency": "AED",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=AE&location=295&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -18354,7 +18354,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -18369,7 +18369,7 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "VND 4664000.00",
+      "priceFromText": "VND 4664000.000",
       "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=707&examType=gt&examFormat=cd",
@@ -20444,7 +20444,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -20466,7 +20466,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -20481,8 +20481,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "PHP 16230.00",
-      "parsedPriceFrom": 16230,
+      "priceFromText": "PHP 14700.000",
+      "parsedPriceFrom": 14700,
       "parsedCurrency": "PHP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ukvi/find-test?country=PH&location=99&examType=gt&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -20647,7 +20647,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -20658,12 +20658,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=13413&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -21225,7 +21225,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -21236,12 +21236,12 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "KRW 347000.000",
-      "parsedPriceFrom": 347000000,
+      "parsedPriceFrom": 347000,
       "parsedCurrency": "KRW",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=KR&location=13753&examType=gt&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -21316,7 +21316,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 264.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 264000,
+          "parsedPrice": 264,
           "priceParseStatus": "verified"
         },
         {
@@ -21327,7 +21327,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 264.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 264000,
+          "parsedPrice": 264,
           "priceParseStatus": "verified"
         },
         {
@@ -21338,12 +21338,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 270.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 270000,
+          "parsedPrice": 270,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 264.000",
-      "parsedPriceFrom": 264000,
+      "parsedPriceFrom": 264,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=3373&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -21418,7 +21418,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 229.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 229000,
+          "parsedPrice": 229,
           "priceParseStatus": "verified"
         },
         {
@@ -21429,7 +21429,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 229.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 229000,
+          "parsedPrice": 229,
           "priceParseStatus": "verified"
         },
         {
@@ -21440,12 +21440,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 235.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 235000,
+          "parsedPrice": 235,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 229.000",
-      "parsedPriceFrom": 229000,
+      "parsedPriceFrom": 229,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=3372&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -22400,7 +22400,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
@@ -22787,7 +22787,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         },
         {
@@ -22798,12 +22798,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 364.800",
-      "parsedPriceFrom": 364800,
+      "parsedPriceFrom": 364.8,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13105&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -22880,7 +22880,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         },
         {
@@ -22891,12 +22891,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 364.800",
-      "parsedPriceFrom": 364800,
+      "parsedPriceFrom": 364.8,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13383&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -22973,7 +22973,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         },
         {
@@ -22984,12 +22984,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 364.800",
-      "parsedPriceFrom": 364800,
+      "parsedPriceFrom": 364.8,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13102&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23065,7 +23065,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         },
         {
@@ -23076,12 +23076,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 364.800",
-      "parsedPriceFrom": 364800,
+      "parsedPriceFrom": 364.8,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13775&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23157,7 +23157,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         },
         {
@@ -23168,12 +23168,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 364.800",
           "parsedCurrency": "CAD",
-          "parsedPrice": 364800,
+          "parsedPrice": 364.8,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 364.800",
-      "parsedPriceFrom": 364800,
+      "parsedPriceFrom": 364.8,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13776&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23249,7 +23249,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -23260,12 +23260,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13163&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23342,7 +23342,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -23353,12 +23353,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13162&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23435,7 +23435,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -23446,12 +23446,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12292&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23528,7 +23528,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -23539,12 +23539,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12120&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23621,7 +23621,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -23632,12 +23632,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12398&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23714,7 +23714,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -23725,12 +23725,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=1227&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23807,7 +23807,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -23818,12 +23818,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=3340&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23900,7 +23900,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -23911,12 +23911,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12439&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -23993,7 +23993,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -24004,12 +24004,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13134&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24086,7 +24086,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -24097,12 +24097,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13135&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24179,7 +24179,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -24190,12 +24190,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13132&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24272,7 +24272,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -24283,12 +24283,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13136&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24365,7 +24365,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -24376,12 +24376,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13137&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24457,7 +24457,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -24468,12 +24468,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13143&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24549,7 +24549,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -24560,12 +24560,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13142&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24642,7 +24642,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -24653,12 +24653,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13133&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24733,7 +24733,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         },
         {
@@ -24744,12 +24744,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 361.600",
           "parsedCurrency": "CAD",
-          "parsedPrice": 361600,
+          "parsedPrice": 361.6,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 361.600",
-      "parsedPriceFrom": 361600,
+      "parsedPriceFrom": 361.6,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13774&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24826,7 +24826,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -24837,12 +24837,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12477&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -24918,7 +24918,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -24929,12 +24929,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13667&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -25010,7 +25010,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -25021,12 +25021,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13659&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -25102,7 +25102,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -25113,12 +25113,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13668&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -25195,7 +25195,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -25206,12 +25206,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13664&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -25287,7 +25287,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -25298,12 +25298,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13669&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -25379,7 +25379,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         },
         {
@@ -25390,12 +25390,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 346.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 346500,
+          "parsedPrice": 346.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 346.500",
-      "parsedPriceFrom": 346500,
+      "parsedPriceFrom": 346.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13661&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -25652,7 +25652,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -25674,7 +25674,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -25689,8 +25689,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "KRW 389000.00",
-      "parsedPriceFrom": 389000,
+      "priceFromText": "KRW 347000.000",
+      "parsedPriceFrom": 347000,
       "parsedCurrency": "KRW",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=KR&location=13743&examType=gt&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -27905,7 +27905,7 @@
           "format": "computer_delivered",
           "priceText": "TRY 12000.000",
           "parsedCurrency": "TRY",
-          "parsedPrice": 12000000,
+          "parsedPrice": 12000,
           "priceParseStatus": "verified"
         },
         {
@@ -27938,7 +27938,7 @@
           "format": "computer_delivered",
           "priceText": "TRY 12000.000",
           "parsedCurrency": "TRY",
-          "parsedPrice": 12000000,
+          "parsedPrice": 12000,
           "priceParseStatus": "verified"
         },
         {
@@ -28086,7 +28086,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -28097,12 +28097,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=11955&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -28903,7 +28903,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         },
         {
@@ -28914,12 +28914,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 369.000",
-      "parsedPriceFrom": 369000,
+      "parsedPriceFrom": 369,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13401&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -28994,7 +28994,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         },
         {
@@ -29005,12 +29005,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 369.000",
-      "parsedPriceFrom": 369000,
+      "parsedPriceFrom": 369,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13027&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -32554,7 +32554,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 330.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 330000,
+          "parsedPrice": 330,
           "priceParseStatus": "verified"
         },
         {
@@ -32565,12 +32565,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 330.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 330000,
+          "parsedPrice": 330,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 330.000",
-      "parsedPriceFrom": 330000,
+      "parsedPriceFrom": 330,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2279&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -32646,7 +32646,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 376.950",
           "parsedCurrency": "CAD",
-          "parsedPrice": 376950,
+          "parsedPrice": 376.95,
           "priceParseStatus": "verified"
         },
         {
@@ -32657,12 +32657,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 376.950",
           "parsedCurrency": "CAD",
-          "parsedPrice": 376950,
+          "parsedPrice": 376.95,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 376.950",
-      "parsedPriceFrom": 376950,
+      "parsedPriceFrom": 376.95,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12482&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -33315,7 +33315,7 @@
           "format": "computer_delivered",
           "priceText": "TWD 9000.000",
           "parsedCurrency": "TWD",
-          "parsedPrice": 9000000,
+          "parsedPrice": 9000,
           "priceParseStatus": "verified"
         },
         {
@@ -33326,12 +33326,12 @@
           "format": "computer_delivered",
           "priceText": "TWD 9000.000",
           "parsedCurrency": "TWD",
-          "parsedPrice": 9000000,
+          "parsedPrice": 9000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "TWD 9000.000",
-      "parsedPriceFrom": 9000000,
+      "parsedPriceFrom": 9000,
       "parsedCurrency": "TWD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TW&location=13670&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -34091,7 +34091,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -34102,12 +34102,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=5489&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -34271,7 +34271,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -34282,12 +34282,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=1031&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -34453,7 +34453,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -34464,12 +34464,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=13633&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -34724,7 +34724,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -34735,12 +34735,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=13637&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -35643,7 +35643,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -35654,12 +35654,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=122&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -36005,7 +36005,7 @@
           "format": "computer_delivered",
           "priceText": "SAR 1636.000",
           "parsedCurrency": "SAR",
-          "parsedPrice": 1636000,
+          "parsedPrice": 1636,
           "priceParseStatus": "verified"
         },
         {
@@ -36049,7 +36049,7 @@
           "format": "computer_delivered",
           "priceText": "SAR 1636.000",
           "parsedCurrency": "SAR",
-          "parsedPrice": 1636000,
+          "parsedPrice": 1636,
           "priceParseStatus": "verified"
         },
         {
@@ -37288,7 +37288,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 330.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 330000,
+          "parsedPrice": 330,
           "priceParseStatus": "verified"
         },
         {
@@ -37299,12 +37299,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 330.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 330000,
+          "parsedPrice": 330,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 330.000",
-      "parsedPriceFrom": 330000,
+      "parsedPriceFrom": 330,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12534&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -37718,7 +37718,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -38173,7 +38173,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -38184,12 +38184,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=13474&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -38622,7 +38622,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -38633,12 +38633,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=13643&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -38986,7 +38986,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 389.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 389000,
+          "parsedPrice": 389,
           "priceParseStatus": "verified"
         },
         {
@@ -38997,12 +38997,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 389.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 389000,
+          "parsedPrice": 389,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 389.000",
-      "parsedPriceFrom": 389000,
+      "parsedPriceFrom": 389,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13810&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -39078,7 +39078,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 389.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 389000,
+          "parsedPrice": 389,
           "priceParseStatus": "verified"
         },
         {
@@ -39089,12 +39089,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 389.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 389000,
+          "parsedPrice": 389,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 389.000",
-      "parsedPriceFrom": 389000,
+      "parsedPriceFrom": 389,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13405&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -39171,7 +39171,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 389.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 389000,
+          "parsedPrice": 389,
           "priceParseStatus": "verified"
         },
         {
@@ -39182,12 +39182,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 389.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 389000,
+          "parsedPrice": 389,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 389.000",
-      "parsedPriceFrom": 389000,
+      "parsedPriceFrom": 389,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2274&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -40306,7 +40306,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         },
         {
@@ -40328,7 +40328,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         },
         {
@@ -41060,7 +41060,7 @@
           "format": "computer_delivered",
           "priceText": "HKD 3140.000",
           "parsedCurrency": "HKD",
-          "parsedPrice": 3140000,
+          "parsedPrice": 3140,
           "priceParseStatus": "verified"
         },
         {
@@ -41150,7 +41150,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -41161,12 +41161,12 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "KRW 347000.000",
-      "parsedPriceFrom": 347000000,
+      "parsedPriceFrom": 347000,
       "parsedCurrency": "KRW",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=KR&location=13744&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -41240,7 +41240,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -41251,12 +41251,12 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "KRW 347000.000",
-      "parsedPriceFrom": 347000000,
+      "parsedPriceFrom": 347000,
       "parsedCurrency": "KRW",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=KR&location=13809&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -41330,7 +41330,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -41341,12 +41341,12 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "KRW 347000.000",
-      "parsedPriceFrom": 347000000,
+      "parsedPriceFrom": 347000,
       "parsedCurrency": "KRW",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=KR&location=13612&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -41512,7 +41512,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         },
         {
@@ -41523,12 +41523,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 360.000",
-      "parsedPriceFrom": 360000,
+      "parsedPriceFrom": 360,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2266&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -41605,7 +41605,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         },
         {
@@ -41616,12 +41616,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 360.000",
-      "parsedPriceFrom": 360000,
+      "parsedPriceFrom": 360,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2260&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -41696,7 +41696,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -41707,12 +41707,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=13460&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -42298,7 +42298,7 @@
           "format": "computer_delivered",
           "priceText": "XAF 217000.000",
           "parsedCurrency": "XAF",
-          "parsedPrice": 217000000,
+          "parsedPrice": 217000,
           "priceParseStatus": "verified"
         },
         {
@@ -42331,7 +42331,7 @@
           "format": "computer_delivered",
           "priceText": "XAF 217000.000",
           "parsedCurrency": "XAF",
-          "parsedPrice": 217000000,
+          "parsedPrice": 217000,
           "priceParseStatus": "verified"
         },
         {
@@ -42435,7 +42435,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -42446,12 +42446,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=3321&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -42527,7 +42527,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -42538,12 +42538,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13393&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -42618,7 +42618,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -42629,12 +42629,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=12514&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -42800,7 +42800,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -42811,12 +42811,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13567&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -43557,7 +43557,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -43568,12 +43568,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=13634&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -44736,7 +44736,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.950",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359950,
+          "parsedPrice": 359.95,
           "priceParseStatus": "verified"
         },
         {
@@ -44747,12 +44747,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.950",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359950,
+          "parsedPrice": 359.95,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.950",
-      "parsedPriceFrom": 359950,
+      "parsedPriceFrom": 359.95,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12952&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -44827,7 +44827,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.950",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359950,
+          "parsedPrice": 359.95,
           "priceParseStatus": "verified"
         },
         {
@@ -44838,12 +44838,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.950",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359950,
+          "parsedPrice": 359.95,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.950",
-      "parsedPriceFrom": 359950,
+      "parsedPriceFrom": 359.95,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13374&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -44919,7 +44919,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         },
         {
@@ -44930,12 +44930,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 369.000",
-      "parsedPriceFrom": 369000,
+      "parsedPriceFrom": 369,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2268&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -45010,7 +45010,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         },
         {
@@ -45021,12 +45021,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 369.000",
-      "parsedPriceFrom": 369000,
+      "parsedPriceFrom": 369,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13415&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -45103,7 +45103,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         },
         {
@@ -45114,12 +45114,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 369.000",
-      "parsedPriceFrom": 369000,
+      "parsedPriceFrom": 369,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=3335&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -45195,7 +45195,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         },
         {
@@ -45206,12 +45206,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 369.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 369000,
+          "parsedPrice": 369,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 369.000",
-      "parsedPriceFrom": 369000,
+      "parsedPriceFrom": 369,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2269&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -45390,7 +45390,7 @@
           "format": "computer_delivered",
           "priceText": "SAR 1636.000",
           "parsedCurrency": "SAR",
-          "parsedPrice": 1636000,
+          "parsedPrice": 1636,
           "priceParseStatus": "verified"
         },
         {
@@ -45445,7 +45445,7 @@
           "format": "computer_delivered",
           "priceText": "SAR 1636.000",
           "parsedCurrency": "SAR",
-          "parsedPrice": 1636000,
+          "parsedPrice": 1636,
           "priceParseStatus": "verified"
         },
         {
@@ -46268,7 +46268,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 339.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 339000,
+          "parsedPrice": 339,
           "priceParseStatus": "verified"
         },
         {
@@ -46279,12 +46279,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 339.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 339000,
+          "parsedPrice": 339,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 339.000",
-      "parsedPriceFrom": 339000,
+      "parsedPriceFrom": 339,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=5533&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -46646,7 +46646,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -46668,7 +46668,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
@@ -46851,7 +46851,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -46873,7 +46873,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
@@ -46966,7 +46966,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -46988,7 +46988,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
@@ -47161,7 +47161,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -47172,12 +47172,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13503&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -47253,7 +47253,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -47264,12 +47264,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=5442&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -47344,7 +47344,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -47355,12 +47355,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2256&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -48236,7 +48236,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359500,
+          "parsedPrice": 359.5,
           "priceParseStatus": "verified"
         },
         {
@@ -48247,12 +48247,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359500,
+          "parsedPrice": 359.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.500",
-      "parsedPriceFrom": 359500,
+      "parsedPriceFrom": 359.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13525&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -48328,7 +48328,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359500,
+          "parsedPrice": 359.5,
           "priceParseStatus": "verified"
         },
         {
@@ -48339,12 +48339,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359500,
+          "parsedPrice": 359.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.500",
-      "parsedPriceFrom": 359500,
+      "parsedPriceFrom": 359.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13606&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -48419,7 +48419,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359500,
+          "parsedPrice": 359.5,
           "priceParseStatus": "verified"
         },
         {
@@ -48430,12 +48430,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.500",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359500,
+          "parsedPrice": 359.5,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.500",
-      "parsedPriceFrom": 359500,
+      "parsedPriceFrom": 359.5,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13026&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -49055,7 +49055,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -49066,12 +49066,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13252&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -49473,7 +49473,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -49488,7 +49488,7 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "THB 8860.00",
+      "priceFromText": "THB 8860.000",
       "parsedPriceFrom": 8860,
       "parsedCurrency": "THB",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TH&location=13443&examType=gt&examFormat=cd",
@@ -50534,7 +50534,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         },
         {
@@ -50545,12 +50545,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 360.000",
-      "parsedPriceFrom": 360000,
+      "parsedPriceFrom": 360,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=11993&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -50627,7 +50627,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         },
         {
@@ -50638,12 +50638,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 360.000",
-      "parsedPriceFrom": 360000,
+      "parsedPriceFrom": 360,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=1256&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -50718,7 +50718,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         },
         {
@@ -50729,12 +50729,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 360.000",
-      "parsedPriceFrom": 360000,
+      "parsedPriceFrom": 360,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=1258&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -50811,7 +50811,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         },
         {
@@ -50822,12 +50822,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 360.000",
-      "parsedPriceFrom": 360000,
+      "parsedPriceFrom": 360,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=1259&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -51124,7 +51124,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -51135,12 +51135,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=13408&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -51214,7 +51214,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -51225,12 +51225,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=13320&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -51652,7 +51652,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -51663,12 +51663,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13572&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -52582,7 +52582,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -52593,12 +52593,12 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "KRW 347000.000",
-      "parsedPriceFrom": 347000000,
+      "parsedPriceFrom": 347000,
       "parsedCurrency": "KRW",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=KR&location=13739&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -52857,7 +52857,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         },
         {
@@ -52868,12 +52868,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 360.000",
-      "parsedPriceFrom": 360000,
+      "parsedPriceFrom": 360,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2238&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -52950,7 +52950,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         },
         {
@@ -52961,12 +52961,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 360.000",
-      "parsedPriceFrom": 360000,
+      "parsedPriceFrom": 360,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2237&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -53142,7 +53142,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         },
         {
@@ -53164,7 +53164,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         },
         {
@@ -53530,7 +53530,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -53552,7 +53552,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -53567,8 +53567,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "THB 9750.00",
-      "parsedPriceFrom": 9750,
+      "priceFromText": "THB 8860.000",
+      "parsedPriceFrom": 8860,
       "parsedCurrency": "THB",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TH&location=13601&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -53654,7 +53654,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 240.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 240000,
+          "parsedPrice": 240,
           "priceParseStatus": "verified"
         },
         {
@@ -53676,7 +53676,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 240.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 240000,
+          "parsedPrice": 240,
           "priceParseStatus": "verified"
         }
       ],
@@ -54493,7 +54493,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -54504,12 +54504,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=13631&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -54697,7 +54697,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -54730,7 +54730,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -55144,7 +55144,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -55159,7 +55159,7 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "IDR 3600000.00",
+      "priceFromText": "IDR 3600000.000",
       "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=12513&examType=gt&examFormat=cd",
@@ -55235,7 +55235,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -55246,12 +55246,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13741&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -55416,7 +55416,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -55427,12 +55427,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13740&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -56841,7 +56841,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -56852,12 +56852,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13772&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -57723,7 +57723,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -57734,12 +57734,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13497&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -57814,7 +57814,7 @@
           "format": "computer_delivered",
           "priceText": "HKD 3140.000",
           "parsedCurrency": "HKD",
-          "parsedPrice": 3140000,
+          "parsedPrice": 3140,
           "priceParseStatus": "verified"
         },
         {
@@ -57825,12 +57825,12 @@
           "format": "computer_delivered",
           "priceText": "HKD 3140.000",
           "parsedCurrency": "HKD",
-          "parsedPrice": 3140000,
+          "parsedPrice": 3140,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "HKD 3140.000",
-      "parsedPriceFrom": 3140000,
+      "parsedPriceFrom": 3140,
       "parsedCurrency": "HKD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MO&location=12532&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -57904,7 +57904,7 @@
           "format": "computer_delivered",
           "priceText": "HKD 3140.000",
           "parsedCurrency": "HKD",
-          "parsedPrice": 3140000,
+          "parsedPrice": 3140,
           "priceParseStatus": "verified"
         },
         {
@@ -57915,12 +57915,12 @@
           "format": "computer_delivered",
           "priceText": "HKD 3140.000",
           "parsedCurrency": "HKD",
-          "parsedPrice": 3140000,
+          "parsedPrice": 3140,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "HKD 3140.000",
-      "parsedPriceFrom": 3140000,
+      "parsedPriceFrom": 3140,
       "parsedCurrency": "HKD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MO&location=13152&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -58826,7 +58826,7 @@
           "format": "computer_delivered",
           "priceText": "UGX 1397000.000",
           "parsedCurrency": "UGX",
-          "parsedPrice": 1397000000,
+          "parsedPrice": 1397000,
           "priceParseStatus": "verified"
         },
         {
@@ -58859,7 +58859,7 @@
           "format": "computer_delivered",
           "priceText": "UGX 1397000.000",
           "parsedCurrency": "UGX",
-          "parsedPrice": 1397000000,
+          "parsedPrice": 1397000,
           "priceParseStatus": "verified"
         },
         {
@@ -59439,7 +59439,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -59461,7 +59461,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -59476,8 +59476,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "PHP 16230.00",
-      "parsedPriceFrom": 16230,
+      "priceFromText": "PHP 14700.000",
+      "parsedPriceFrom": 14700,
       "parsedCurrency": "PHP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=PH&location=13183&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -59917,7 +59917,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -59928,12 +59928,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=12378&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -61121,7 +61121,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         },
         {
@@ -61132,12 +61132,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 345.000",
-      "parsedPriceFrom": 345000,
+      "parsedPriceFrom": 345,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=11957&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -61212,7 +61212,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         },
         {
@@ -61223,12 +61223,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 345.000",
-      "parsedPriceFrom": 345000,
+      "parsedPriceFrom": 345,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12441&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -61304,7 +61304,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         },
         {
@@ -61315,12 +61315,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 345.000",
-      "parsedPriceFrom": 345000,
+      "parsedPriceFrom": 345,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13820&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -61396,7 +61396,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         },
         {
@@ -61407,12 +61407,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 345.000",
-      "parsedPriceFrom": 345000,
+      "parsedPriceFrom": 345,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13324&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -61488,7 +61488,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         },
         {
@@ -61499,12 +61499,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 345.000",
-      "parsedPriceFrom": 345000,
+      "parsedPriceFrom": 345,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=3313&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -61580,7 +61580,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         },
         {
@@ -61591,12 +61591,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 345.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 345000,
+          "parsedPrice": 345,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 345.000",
-      "parsedPriceFrom": 345000,
+      "parsedPriceFrom": 345,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13557&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -61672,7 +61672,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         },
         {
@@ -61683,12 +61683,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 260.000",
-      "parsedPriceFrom": 260000,
+      "parsedPriceFrom": 260,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=12212&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -61764,7 +61764,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         },
         {
@@ -61775,12 +61775,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 260.000",
-      "parsedPriceFrom": 260000,
+      "parsedPriceFrom": 260,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=3299&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -62132,7 +62132,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 235.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 235000,
+          "parsedPrice": 235,
           "priceParseStatus": "verified"
         },
         {
@@ -62143,12 +62143,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 235.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 235000,
+          "parsedPrice": 235,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 235.000",
-      "parsedPriceFrom": 235000,
+      "parsedPriceFrom": 235,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=3281&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -62224,7 +62224,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         },
         {
@@ -62235,12 +62235,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 260.000",
-      "parsedPriceFrom": 260000,
+      "parsedPriceFrom": 260,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=12207&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -62499,7 +62499,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         },
         {
@@ -62510,12 +62510,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 260.000",
-      "parsedPriceFrom": 260000,
+      "parsedPriceFrom": 260,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=3280&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -62684,7 +62684,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         },
         {
@@ -62695,12 +62695,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 260.000",
-      "parsedPriceFrom": 260000,
+      "parsedPriceFrom": 260,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=3302&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -62867,7 +62867,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         },
         {
@@ -62878,12 +62878,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 260.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 260000,
+          "parsedPrice": 260,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 260.000",
-      "parsedPriceFrom": 260000,
+      "parsedPriceFrom": 260,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=3300&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -63305,7 +63305,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         },
         {
@@ -63316,12 +63316,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 360.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 360000,
+          "parsedPrice": 360,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 360.000",
-      "parsedPriceFrom": 360000,
+      "parsedPriceFrom": 360,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2267&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -64061,7 +64061,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         },
         {
@@ -64083,7 +64083,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         }
       ],
@@ -64176,7 +64176,7 @@
           "format": "computer_delivered",
           "priceText": "EGP 10200.000",
           "parsedCurrency": "EGP",
-          "parsedPrice": 10200000,
+          "parsedPrice": 10200,
           "priceParseStatus": "verified"
         },
         {
@@ -64220,7 +64220,7 @@
           "format": "computer_delivered",
           "priceText": "EGP 10200.000",
           "parsedCurrency": "EGP",
-          "parsedPrice": 10200000,
+          "parsedPrice": 10200,
           "priceParseStatus": "verified"
         },
         {
@@ -65134,7 +65134,7 @@
           "format": "computer_delivered",
           "priceText": "GBP 245.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 245000,
+          "parsedPrice": 245,
           "priceParseStatus": "verified"
         },
         {
@@ -65145,12 +65145,12 @@
           "format": "computer_delivered",
           "priceText": "GBP 245.000",
           "parsedCurrency": "GBP",
-          "parsedPrice": 245000,
+          "parsedPrice": 245,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "GBP 245.000",
-      "parsedPriceFrom": 245000,
+      "parsedPriceFrom": 245,
       "parsedCurrency": "GBP",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=GB&location=13585&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -65406,7 +65406,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 431.550",
           "parsedCurrency": "CAD",
-          "parsedPrice": 431550,
+          "parsedPrice": 431.55,
           "priceParseStatus": "verified"
         },
         {
@@ -65417,12 +65417,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 431.550",
           "parsedCurrency": "CAD",
-          "parsedPrice": 431550,
+          "parsedPrice": 431.55,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 431.550",
-      "parsedPriceFrom": 431550,
+      "parsedPriceFrom": 431.55,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=1264&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -65498,7 +65498,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 379.400",
           "parsedCurrency": "CAD",
-          "parsedPrice": 379400,
+          "parsedPrice": 379.4,
           "priceParseStatus": "verified"
         },
         {
@@ -65509,12 +65509,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 379.400",
           "parsedCurrency": "CAD",
-          "parsedPrice": 379400,
+          "parsedPrice": 379.4,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 379.400",
-      "parsedPriceFrom": 379400,
+      "parsedPriceFrom": 379.4,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=1261&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -65590,7 +65590,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 407.850",
           "parsedCurrency": "CAD",
-          "parsedPrice": 407850,
+          "parsedPrice": 407.85,
           "priceParseStatus": "verified"
         },
         {
@@ -65601,12 +65601,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 407.850",
           "parsedCurrency": "CAD",
-          "parsedPrice": 407850,
+          "parsedPrice": 407.85,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 407.850",
-      "parsedPriceFrom": 407850,
+      "parsedPriceFrom": 407.85,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=2230&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -65682,7 +65682,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 367.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 367000,
+          "parsedPrice": 367,
           "priceParseStatus": "verified"
         },
         {
@@ -65693,12 +65693,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 367.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 367000,
+          "parsedPrice": 367,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 367.000",
-      "parsedPriceFrom": 367000,
+      "parsedPriceFrom": 367,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12257&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -65774,7 +65774,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 367.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 367000,
+          "parsedPrice": 367,
           "priceParseStatus": "verified"
         },
         {
@@ -65785,12 +65785,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 367.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 367000,
+          "parsedPrice": 367,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 367.000",
-      "parsedPriceFrom": 367000,
+      "parsedPriceFrom": 367,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12924&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -65865,7 +65865,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 362.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 362000,
+          "parsedPrice": 362,
           "priceParseStatus": "verified"
         },
         {
@@ -65876,12 +65876,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 362.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 362000,
+          "parsedPrice": 362,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 362.000",
-      "parsedPriceFrom": 362000,
+      "parsedPriceFrom": 362,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13454&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -65957,7 +65957,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 362.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 362000,
+          "parsedPrice": 362,
           "priceParseStatus": "verified"
         },
         {
@@ -65968,12 +65968,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 362.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 362000,
+          "parsedPrice": 362,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 362.000",
-      "parsedPriceFrom": 362000,
+      "parsedPriceFrom": 362,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=1268&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -66529,7 +66529,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -66551,11 +66551,11 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "VND 4664000.00",
+      "priceFromText": "VND 4664000.000",
       "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=11954&examType=ac&examFormat=cd",
@@ -67854,7 +67854,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         },
         {
@@ -67876,7 +67876,7 @@
           "format": "computer_delivered",
           "priceText": "NPR 36000.000",
           "parsedCurrency": "NPR",
-          "parsedPrice": 36000000,
+          "parsedPrice": 36000,
           "priceParseStatus": "verified"
         }
       ],
@@ -67957,7 +67957,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -67968,12 +67968,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=13409&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -68973,7 +68973,7 @@
           "format": "computer_delivered",
           "priceText": "OMR 106.000",
           "parsedCurrency": "OMR",
-          "parsedPrice": 106000,
+          "parsedPrice": 106,
           "priceParseStatus": "verified"
         },
         {
@@ -68984,12 +68984,12 @@
           "format": "computer_delivered",
           "priceText": "OMR 106.000",
           "parsedCurrency": "OMR",
-          "parsedPrice": 106000,
+          "parsedPrice": 106,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "OMR 106.000",
-      "parsedPriceFrom": 106000,
+      "parsedPriceFrom": 106,
       "parsedCurrency": "OMR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=OM&location=13411&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -69827,7 +69827,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -69838,12 +69838,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13022&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -70011,7 +70011,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -70022,12 +70022,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=13407&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -70101,7 +70101,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -70112,12 +70112,12 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "KRW 347000.000",
-      "parsedPriceFrom": 347000000,
+      "parsedPriceFrom": 347000,
       "parsedCurrency": "KRW",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=KR&location=13620&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -70192,7 +70192,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -70203,12 +70203,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13021&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -70963,7 +70963,7 @@
           "format": "computer_delivered",
           "priceText": "OMR 106.000",
           "parsedCurrency": "OMR",
-          "parsedPrice": 106000,
+          "parsedPrice": 106,
           "priceParseStatus": "verified"
         },
         {
@@ -70974,12 +70974,12 @@
           "format": "computer_delivered",
           "priceText": "OMR 106.000",
           "parsedCurrency": "OMR",
-          "parsedPrice": 106000,
+          "parsedPrice": 106,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "OMR 106.000",
-      "parsedPriceFrom": 106000,
+      "parsedPriceFrom": 106,
       "parsedCurrency": "OMR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=OM&location=12368&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -71057,7 +71057,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -71068,12 +71068,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=13638&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -71161,7 +71161,7 @@
           "format": "computer_delivered",
           "priceText": "TWD 9000.000",
           "parsedCurrency": "TWD",
-          "parsedPrice": 9000000,
+          "parsedPrice": 9000,
           "priceParseStatus": "verified"
         },
         {
@@ -71172,12 +71172,12 @@
           "format": "computer_delivered",
           "priceText": "TWD 9000.000",
           "parsedCurrency": "TWD",
-          "parsedPrice": 9000000,
+          "parsedPrice": 9000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "TWD 9000.000",
-      "parsedPriceFrom": 9000000,
+      "parsedPriceFrom": 9000,
       "parsedCurrency": "TWD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TW&location=13690&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -71837,7 +71837,7 @@
           "format": "computer_delivered",
           "priceText": "OMR 106.000",
           "parsedCurrency": "OMR",
-          "parsedPrice": 106000,
+          "parsedPrice": 106,
           "priceParseStatus": "verified"
         },
         {
@@ -71859,7 +71859,7 @@
           "format": "computer_delivered",
           "priceText": "OMR 106.000",
           "parsedCurrency": "OMR",
-          "parsedPrice": 106000,
+          "parsedPrice": 106,
           "priceParseStatus": "verified"
         }
       ],
@@ -72049,7 +72049,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -72060,12 +72060,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=13636&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -72139,7 +72139,7 @@
           "format": "computer_delivered",
           "priceText": "USD 210.000",
           "parsedCurrency": "USD",
-          "parsedPrice": 210000,
+          "parsedPrice": 210,
           "priceParseStatus": "verified"
         },
         {
@@ -72150,12 +72150,12 @@
           "format": "computer_delivered",
           "priceText": "USD 210.000",
           "parsedCurrency": "USD",
-          "parsedPrice": 210000,
+          "parsedPrice": 210,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "USD 210.000",
-      "parsedPriceFrom": 210000,
+      "parsedPriceFrom": 210,
       "parsedCurrency": "USD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MM&location=75&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -73656,7 +73656,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -73667,12 +73667,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=13392&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -73747,7 +73747,7 @@
           "format": "computer_delivered",
           "priceText": "PHP 14700.000",
           "parsedCurrency": "PHP",
-          "parsedPrice": 14700000,
+          "parsedPrice": 14700,
           "priceParseStatus": "verified"
         },
         {
@@ -75240,7 +75240,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -75251,12 +75251,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=132&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -78081,7 +78081,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -78092,12 +78092,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=66&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -78173,7 +78173,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -78184,12 +78184,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=12285&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -80216,7 +80216,7 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         },
         {
@@ -80227,12 +80227,12 @@
           "format": "computer_delivered",
           "priceText": "IDR 3600000.000",
           "parsedCurrency": "IDR",
-          "parsedPrice": 3600000000,
+          "parsedPrice": 3600000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "IDR 3600000.000",
-      "parsedPriceFrom": 3600000000,
+      "parsedPriceFrom": 3600000,
       "parsedCurrency": "IDR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=ID&location=12490&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -81601,7 +81601,7 @@
           "format": "computer_delivered",
           "priceText": "KES 41580.000",
           "parsedCurrency": "KES",
-          "parsedPrice": 41580000,
+          "parsedPrice": 41580,
           "priceParseStatus": "verified"
         },
         {
@@ -81634,7 +81634,7 @@
           "format": "computer_delivered",
           "priceText": "KES 41580.000",
           "parsedCurrency": "KES",
-          "parsedPrice": 41580000,
+          "parsedPrice": 41580,
           "priceParseStatus": "verified"
         },
         {
@@ -82137,7 +82137,7 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         },
         {
@@ -82148,12 +82148,12 @@
           "format": "computer_delivered",
           "priceText": "MYR 960.000",
           "parsedCurrency": "MYR",
-          "parsedPrice": 960000,
+          "parsedPrice": 960,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "MYR 960.000",
-      "parsedPriceFrom": 960000,
+      "parsedPriceFrom": 960,
       "parsedCurrency": "MYR",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=MY&location=12379&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -82366,7 +82366,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -82388,7 +82388,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
@@ -82475,7 +82475,7 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         },
         {
@@ -82486,12 +82486,12 @@
           "format": "computer_delivered",
           "priceText": "VND 4664000.000",
           "parsedCurrency": "VND",
-          "parsedPrice": 4664000000,
+          "parsedPrice": 4664000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "VND 4664000.000",
-      "parsedPriceFrom": 4664000000,
+      "parsedPriceFrom": 4664000,
       "parsedCurrency": "VND",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=VN&location=131&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -82848,7 +82848,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -82859,12 +82859,12 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "THB 8860.000",
-      "parsedPriceFrom": 8860000,
+      "parsedPriceFrom": 8860,
       "parsedCurrency": "THB",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TH&location=13593&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -82940,7 +82940,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -82951,12 +82951,12 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "THB 8860.000",
-      "parsedPriceFrom": 8860000,
+      "parsedPriceFrom": 8860,
       "parsedCurrency": "THB",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TH&location=922&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -83052,7 +83052,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -83144,7 +83144,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -83155,12 +83155,12 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "THB 8860.000",
-      "parsedPriceFrom": 8860000,
+      "parsedPriceFrom": 8860,
       "parsedCurrency": "THB",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TH&location=13602&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -83533,7 +83533,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -83544,12 +83544,12 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "THB 8860.000",
-      "parsedPriceFrom": 8860000,
+      "parsedPriceFrom": 8860,
       "parsedCurrency": "THB",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TH&location=13190&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -83627,7 +83627,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -83638,12 +83638,12 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "THB 8860.000",
-      "parsedPriceFrom": 8860000,
+      "parsedPriceFrom": 8860,
       "parsedCurrency": "THB",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TH&location=13388&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -83726,7 +83726,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -83737,12 +83737,12 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "THB 8860.000",
-      "parsedPriceFrom": 8860000,
+      "parsedPriceFrom": 8860,
       "parsedCurrency": "THB",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TH&location=13476&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -83818,7 +83818,7 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         },
         {
@@ -83829,12 +83829,12 @@
           "format": "computer_delivered",
           "priceText": "THB 8860.000",
           "parsedCurrency": "THB",
-          "parsedPrice": 8860000,
+          "parsedPrice": 8860,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "THB 8860.000",
-      "parsedPriceFrom": 8860000,
+      "parsedPriceFrom": 8860,
       "parsedCurrency": "THB",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TH&location=12986&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -84314,7 +84314,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -84325,12 +84325,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=1229&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -84407,7 +84407,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -84418,12 +84418,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13158&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -84500,7 +84500,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -84511,12 +84511,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13453&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -84593,7 +84593,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -84604,12 +84604,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13436&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -84685,7 +84685,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -84696,12 +84696,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=11759&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -84777,7 +84777,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -84788,12 +84788,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12252&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -84870,7 +84870,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -84881,12 +84881,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12405&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -84963,7 +84963,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -84974,12 +84974,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12423&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -85056,7 +85056,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -85067,12 +85067,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=12251&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -85149,7 +85149,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -85160,12 +85160,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=13129&examType=gt&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -85242,7 +85242,7 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         },
         {
@@ -85253,12 +85253,12 @@
           "format": "computer_delivered",
           "priceText": "CAD 359.000",
           "parsedCurrency": "CAD",
-          "parsedPrice": 359000,
+          "parsedPrice": 359,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "CAD 359.000",
-      "parsedPriceFrom": 359000,
+      "parsedPriceFrom": 359,
       "parsedCurrency": "CAD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=CA&location=3329&examType=ac&examFormat=cd",
       "offersOneSkillRetake": false,
@@ -85523,7 +85523,7 @@
           "format": "computer_delivered",
           "priceText": "XAF 217000.000",
           "parsedCurrency": "XAF",
-          "parsedPrice": 217000000,
+          "parsedPrice": 217000,
           "priceParseStatus": "verified"
         },
         {
@@ -85556,7 +85556,7 @@
           "format": "computer_delivered",
           "priceText": "XAF 217000.000",
           "parsedCurrency": "XAF",
-          "parsedPrice": 217000000,
+          "parsedPrice": 217000,
           "priceParseStatus": "verified"
         },
         {
@@ -86004,7 +86004,7 @@
           "format": "computer_delivered",
           "priceText": "TWD 9000.000",
           "parsedCurrency": "TWD",
-          "parsedPrice": 9000000,
+          "parsedPrice": 9000,
           "priceParseStatus": "verified"
         },
         {
@@ -86015,12 +86015,12 @@
           "format": "computer_delivered",
           "priceText": "TWD 9000.000",
           "parsedCurrency": "TWD",
-          "parsedPrice": 9000000,
+          "parsedPrice": 9000,
           "priceParseStatus": "verified"
         }
       ],
       "priceFromText": "TWD 9000.000",
-      "parsedPriceFrom": 9000000,
+      "parsedPriceFrom": 9000,
       "parsedCurrency": "TWD",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=TW&location=13671&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,
@@ -89041,7 +89041,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -89063,7 +89063,7 @@
           "format": "computer_delivered",
           "priceText": "KRW 347000.000",
           "parsedCurrency": "KRW",
-          "parsedPrice": 347000000,
+          "parsedPrice": 347000,
           "priceParseStatus": "verified"
         },
         {
@@ -90246,7 +90246,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1514.290",
           "parsedCurrency": "AED",
-          "parsedPrice": 1514290,
+          "parsedPrice": 1514.29,
           "priceParseStatus": "verified"
         },
         {
@@ -90268,7 +90268,7 @@
           "format": "computer_delivered",
           "priceText": "AED 1514.290",
           "parsedCurrency": "AED",
-          "parsedPrice": 1514290,
+          "parsedPrice": 1514.29,
           "priceParseStatus": "verified"
         },
         {
@@ -90283,8 +90283,8 @@
           "priceParseStatus": "verified"
         }
       ],
-      "priceFromText": "AED 1590.00",
-      "parsedPriceFrom": 1590,
+      "priceFromText": "AED 1514.290",
+      "parsedPriceFrom": 1514.29,
       "parsedCurrency": "AED",
       "bookingUrl": "https://ieltsregistration.britishcouncil.org/ors/find-test?country=AE&location=5494&examType=ac&examFormat=cd",
       "offersOneSkillRetake": true,

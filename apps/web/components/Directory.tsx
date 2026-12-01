@@ -16,13 +16,16 @@ import {
   offeringDeliveryMode,
   offeringModule,
   filterCentres,
+  formatPriceFilterValue,
   geoWithinBounds,
   isDirectoryVisible,
   isOsrDestinationCountryAllowed,
   inPersonCountryOrRegionCodes,
+  normalizeCentrePrices,
   onlineCountryOrRegionCodes,
   operatorFacets,
   priceFilterCurrencies,
+  priceFilterRange,
   operatorShape,
   operatorStyle,
   osrDestinationCountry,
@@ -88,7 +91,10 @@ export function Directory() {
       })
       .then((next) => {
         if (!Array.isArray(next.centres)) throw new Error('Directory response has no centres');
-        setDataset(next);
+        setDataset({
+          ...next,
+          centres: next.centres.map(normalizeCentrePrices),
+        });
       })
       .catch((error: unknown) => {
         if (error instanceof DOMException && error.name === 'AbortError') return;
@@ -418,30 +424,14 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
     oneSkillRetake: directoryMode === 'osr' ? true : undefined,
   };
   const prePriceFilter: CentreFilter = baseFilter;
-  // Currencies present in the result set once everything except price is
-  // applied. A raw number only means something within one currency — CAD 400
-  // and IDR 400 are not remotely comparable — so the price control is only
-  // ever shown when exactly one currency is in view (typically because a
-  // country has been picked).
-  const prePriceResults = useMemo(
-    () => filterCentres(directoryCentres, prePriceFilter),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [
-      directoryCentres,
-      query,
-      searchLocation,
-      country,
-      operators,
-      testModules,
-      testCategories,
-      deliveryModes,
-      directoryMode,
-    ],
-  );
-  // Use the same operator-neutral universe as the operator badges. A slider
-  // derived only from the selected operator could otherwise expose (say) RON
-  // while its alternative operators are priced in EUR, making their counts
-  // numerically incomparable.
+  // Currencies and slider bounds in the result set once everything except
+  // operator and price is applied. A raw number only means something within
+  // one currency — CAD 400 and IDR 400 are not remotely comparable — so the
+  // price control is only ever shown when exactly one currency is in view
+  // (typically because a country has been picked). Using the same
+  // operator-neutral universe as the operator badges keeps the scale stable
+  // when toggling operators and prevents exposing a single-operator currency
+  // while alternative operators are priced in another.
   const priceCurrencies = useMemo(
     () =>
       directoryMode === 'full_test'
@@ -456,24 +446,34 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
       testModules,
       testCategories,
       deliveryModes,
+      directoryMode,
     ],
   );
-  const priceCurrency = priceCurrencies.length === 1 ? priceCurrencies[0]! : null;
-  const priceCeiling = useMemo(() => {
-    if (!priceCurrency) return null;
-    const prices = prePriceResults
-      .filter((c) => c.parsedCurrency === priceCurrency)
-      .map((c) => c.parsedPriceFrom)
-      .filter((p): p is number => p !== null);
-    return prices.length ? Math.ceil(Math.max(...prices)) : null;
-  }, [prePriceResults, priceCurrency]);
+  const priceRange = useMemo(
+    () =>
+      directoryMode === 'full_test'
+        ? priceFilterRange(directoryCentres, prePriceFilter)
+        : null,
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [
+      directoryCentres,
+      query,
+      searchLocation,
+      country,
+      testModules,
+      testCategories,
+      deliveryModes,
+      directoryMode,
+    ],
+  );
+  const priceCurrency = priceRange?.currency ?? null;
 
-  // A max price set while browsing one currency is meaningless once the
-  // currency context turns ambiguous again (e.g. the country filter is
-  // cleared) — reset it rather than silently keep an unusable value around.
+  // A max price only makes sense within one currency and country context —
+  // reset it whenever the currency clears or switches (e.g. CAD -> INR) or
+  // the selected country changes.
   useEffect(() => {
-    if (!priceCurrency) setMaxPrice(null);
-  }, [priceCurrency]);
+    setMaxPrice(null);
+  }, [priceCurrency, effectiveCountry]);
 
   const filteredResults = useMemo(() => {
     const filter: CentreFilter = {
@@ -928,6 +928,7 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
               onChange={(event) =>
                 updateFilter(() => {
                   setCountry(event.target.value);
+                  setMaxPrice(null);
                   if (searchLocation) {
                     setQuery('');
                     setSearchLocation(null);
@@ -949,33 +950,78 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
           </label>
         )}
 
-        {directoryMode === 'full_test' && <label className="flex flex-col gap-1 text-sm">
-          <span className="font-medium">
-            Max price
-            {priceCurrency && maxPrice !== null && (
-              <span className="text-muted"> · {priceCurrency} {maxPrice}</span>
+        {directoryMode === 'full_test' && (
+          <div className="flex flex-col gap-1 text-sm">
+            <div className="flex items-baseline justify-between gap-2">
+              {priceRange && priceRange.step > 0 ? (
+                <label htmlFor="max-price-filter" className="font-medium">
+                  Max price
+                  {maxPrice !== null && (
+                    <span className="text-muted">
+                      {' '}· {formatPriceFilterValue(priceRange.currency, maxPrice)}
+                    </span>
+                  )}
+                </label>
+              ) : (
+                <span className="font-medium">
+                  Max price
+                  {priceCurrency && maxPrice !== null && (
+                    <span className="text-muted">
+                      {' '}· {formatPriceFilterValue(priceCurrency, maxPrice)}
+                    </span>
+                  )}
+                </span>
+              )}
+              {priceRange && priceRange.step === 0 && maxPrice !== null && (
+                <button
+                  type="button"
+                  onClick={() => updateFilter(() => setMaxPrice(null))}
+                  className="text-xs text-brand hover:underline"
+                >
+                  Reset
+                </button>
+              )}
+            </div>
+            {priceRange && priceRange.step > 0 ? (
+              <>
+                <input
+                  id="max-price-filter"
+                  type="range"
+                  min={priceRange.min}
+                  max={priceRange.max}
+                  step={priceRange.step}
+                  value={
+                    maxPrice === null
+                      ? priceRange.max
+                      : Math.min(Math.max(maxPrice, priceRange.min), priceRange.max)
+                  }
+                  onChange={(event) => {
+                    const next = Number(event.target.value);
+                    updateFilter(() =>
+                      setMaxPrice(next >= priceRange.max ? null : next),
+                    );
+                  }}
+                  className="mt-2 accent-brand"
+                />
+                <div className="flex justify-between text-xs text-muted">
+                  <span>{formatPriceFilterValue(priceRange.currency, priceRange.min)}</span>
+                  <span>{formatPriceFilterValue(priceRange.currency, priceRange.max)}</span>
+                </div>
+              </>
+            ) : priceRange ? (
+              <p className="mt-2 text-xs italic text-muted">
+                All priced centres in view start at{' '}
+                {formatPriceFilterValue(priceRange.currency, priceRange.rawMin)}
+              </p>
+            ) : (
+              <p className="mt-2 text-xs italic text-muted">
+                {priceCurrencies.length === 0
+                  ? 'No published prices in view'
+                  : 'Pick a country or region to filter by price — currencies vary too much to compare directly'}
+              </p>
             )}
-          </span>
-          {priceCurrency ? (
-            <input
-              type="range"
-              min={0}
-              max={priceCeiling ?? 600}
-              step={5}
-              value={maxPrice ?? priceCeiling ?? 600}
-              onChange={(event) =>
-                updateFilter(() => setMaxPrice(Number(event.target.value)))
-              }
-              className="mt-3 accent-brand"
-            />
-          ) : (
-            <p className="mt-2 text-xs italic text-muted">
-              {priceCurrencies.length === 0
-                ? 'No published prices in view'
-                : 'Pick a country or region to filter by price — currencies vary too much to compare directly'}
-            </p>
-          )}
-        </label>}
+          </div>
+        )}
 
         <label className="flex flex-col gap-1 text-sm">
           <span className="font-medium">Sort by</span>

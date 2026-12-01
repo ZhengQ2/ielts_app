@@ -1,7 +1,28 @@
-import type { TestOffering } from './types.ts';
+import type { Centre, TestOffering } from './types.ts';
 
 const CURRENCY_RE = /\b([A-Z]{3})\b/;
 const PRICE_NUMBER_RE = /[\p{Number}][\p{Number}\s.,'’٬٫]*/u;
+
+/**
+ * Currencies strong enough that a 2-digit IELTS fee (e.g. `KWD 64.000`,
+ * `OMR 78.000`, `BHD 88.000`) is plausible while a 10,000–99,999 fee is not.
+ * Used only when a single dot is followed by exactly three digits (`dd.ddd`).
+ */
+const TWO_DIGIT_DECIMAL_CURRENCIES = new Set([
+  'AUD', 'BHD', 'BND', 'CAD', 'CHF', 'EUR', 'GBP', 'GIP',
+  'JOD', 'KWD', 'KYD', 'NZD', 'OMR', 'SGD', 'TND', 'USD',
+]);
+
+/**
+ * Low-unit currencies whose IELTS fees sit in the 100,000–999,999 range, where
+ * a single dot followed by three digits (`ddd.ddd`, e.g. `CLP 273.000`) is a
+ * thousands separator rather than three fractional places.
+ */
+const HUNDRED_THOUSAND_DOT_GROUP_CURRENCIES = new Set([
+  'AMD', 'ARS', 'CLP', 'COP', 'CRC', 'GNF', 'HUF', 'IDR', 'IQD', 'IRR',
+  'KHR', 'KRW', 'KZT', 'LAK', 'LBP', 'MMK', 'MNT', 'MWK', 'NGN', 'PYG',
+  'RWF', 'SLL', 'SYP', 'TZS', 'UGX', 'UZS', 'VND', 'XAF', 'XOF', 'YER',
+]);
 
 const DIGIT_ZEROES = [
   0x0030, // ASCII
@@ -54,7 +75,7 @@ export function parsePublishedPrice(priceText: string | null): ParsedPublishedPr
   const parsedCurrency = currencyMatch[1]!;
   const afterCurrency = source.slice(currencyMatch.index + currencyMatch[0].length);
   const numberMatch = PRICE_NUMBER_RE.exec(afterCurrency);
-  const normalized = numberMatch ? normalizePriceNumber(numberMatch[0]) : null;
+  const normalized = numberMatch ? normalizePriceNumber(numberMatch[0], parsedCurrency) : null;
   const parsedPrice = normalized === null ? null : Number(normalized);
 
   return {
@@ -65,7 +86,93 @@ export function parsePublishedPrice(priceText: string | null): ParsedPublishedPr
   };
 }
 
-function normalizePriceNumber(value: string): string | null {
+export interface PublishedPriceSummary {
+  priceFromText: string | null;
+  parsedPriceFrom: number | null;
+  parsedCurrency: string | null;
+}
+
+/** Derive the lowest comparable published fee summary from a set of offerings. */
+export function summarizePublishedPrices(
+  offerings: readonly Pick<
+    TestOffering,
+    'priceText' | 'parsedCurrency' | 'parsedPrice' | 'priceParseStatus'
+  >[],
+): PublishedPriceSummary {
+  const published = offerings.filter((offering) => Boolean(offering.priceText));
+  if (!published.length) {
+    return { priceFromText: null, parsedPriceFrom: null, parsedCurrency: null };
+  }
+
+  const parsed = published.filter(
+    (offering) =>
+      offering.priceParseStatus === 'verified' &&
+      offering.parsedPrice !== null &&
+      offering.parsedCurrency !== null,
+  );
+  const currencies = new Set(parsed.map((offering) => offering.parsedCurrency!));
+  if (parsed.length > 0 && currencies.size === 1) {
+    const cheapest = [...parsed].sort(
+      (left, right) => left.parsedPrice! - right.parsedPrice!,
+    )[0]!;
+    return {
+      priceFromText: cheapest.priceText,
+      parsedPriceFrom: cheapest.parsedPrice,
+      parsedCurrency: cheapest.parsedCurrency,
+    };
+  }
+
+  // Preserve the source fee even when numeric comparison is unavailable.
+  return {
+    priceFromText: published[0]!.priceText,
+    parsedPriceFrom: null,
+    parsedCurrency: null,
+  };
+}
+
+/** Re-derive numeric offering and summary price fields from authoritative source text. */
+export function normalizeCentrePrices<
+  T extends Pick<
+    Centre,
+    'offerings' | 'priceFromText' | 'parsedPriceFrom' | 'parsedCurrency'
+  >,
+>(centre: T): T {
+  let offeringsChanged = false;
+  const offerings = centre.offerings.map((offering) => {
+    const parsed = parsePublishedPrice(offering.priceText);
+    if (
+      parsed.priceText === offering.priceText &&
+      parsed.parsedCurrency === offering.parsedCurrency &&
+      parsed.parsedPrice === offering.parsedPrice &&
+      parsed.priceParseStatus === offering.priceParseStatus
+    ) {
+      return offering;
+    }
+    offeringsChanged = true;
+    return {
+      ...offering,
+      ...parsed,
+    };
+  });
+
+  const summary = summarizePublishedPrices(offerings);
+  if (
+    !offeringsChanged &&
+    summary.priceFromText === centre.priceFromText &&
+    summary.parsedPriceFrom === centre.parsedPriceFrom &&
+    summary.parsedCurrency === centre.parsedCurrency
+  ) {
+    return centre;
+  }
+
+  return {
+    ...centre,
+    offerings,
+    ...summary,
+  };
+}
+
+function normalizePriceNumber(value: string, currency: string): string | null {
   let normalizedDigits = '';
   for (const char of value.trim()) {
     if (/\p{Number}/u.test(char)) {
@@ -77,7 +184,10 @@ function normalizePriceNumber(value: string): string | null {
     }
   }
 
-  const compact = normalizedDigits.replace(/[\s'’]/g, '').replace(/٬/g, ',').replace(/٫/g, '.');
+  const withoutSpaces = normalizedDigits.replace(/[\s'’]/g, '');
+  const hasArabicThousands = withoutSpaces.includes('٬');
+  const hasArabicDecimal = withoutSpaces.includes('٫');
+  const compact = withoutSpaces.replace(/٬/g, ',').replace(/٫/g, '.');
   if (!/^\d[\d,.]*$/.test(compact)) return null;
 
   const lastComma = compact.lastIndexOf(',');
@@ -86,15 +196,42 @@ function normalizePriceNumber(value: string): string | null {
 
   if (lastComma !== -1 && lastDot !== -1) {
     decimalSeparator = lastComma > lastDot ? ',' : '.';
-  } else {
-    const separator = lastComma !== -1 ? ',' : lastDot !== -1 ? '.' : null;
-    if (separator) {
-      const pieces = compact.split(separator);
-      const tailLength = pieces.at(-1)?.length ?? 0;
-      const everyGrouped = pieces.length > 1 && pieces.slice(1).every((piece) => piece.length === 3);
-      if (!everyGrouped && (tailLength === 1 || tailLength === 2)) {
-        decimalSeparator = separator;
+  } else if (lastComma !== -1) {
+    const pieces = compact.split(',');
+    const head = pieces[0]!;
+    const tail = pieces.at(-1)!;
+    if (!hasArabicThousands) {
+      if (pieces.length === 2 && (tail.length === 1 || tail.length === 2)) {
+        decimalSeparator = ',';
+      } else if (pieces.length === 2 && tail.length === 3 && (head.length >= 4 || head === '0')) {
+        decimalSeparator = ',';
       }
+    }
+    if (decimalSeparator === null && !isValidGrouping(pieces, true)) {
+      return null;
+    }
+  } else if (lastDot !== -1) {
+    const pieces = compact.split('.');
+    const head = pieces[0]!;
+    const tail = pieces.at(-1)!;
+    if (pieces.length === 2) {
+      if (tail.length === 1 || tail.length === 2) {
+        decimalSeparator = '.';
+      } else if (tail.length === 3) {
+        if (
+          hasArabicDecimal ||
+          head.length >= 4 ||
+          head === '0' ||
+          (head.length === 2 && TWO_DIGIT_DECIMAL_CURRENCIES.has(currency)) ||
+          (head.length === 3 && !HUNDRED_THOUSAND_DOT_GROUP_CURRENCIES.has(currency))
+        ) {
+          decimalSeparator = '.';
+        }
+      } else {
+        return null;
+      }
+    } else if (!isValidGrouping(pieces, false)) {
+      return null;
     }
   }
 
@@ -104,13 +241,39 @@ function normalizePriceNumber(value: string): string | null {
     const index = compact.lastIndexOf(decimalSeparator);
     integerPart = compact.slice(0, index);
     fractionPart = compact.slice(index + 1);
+    const groupSeparator = decimalSeparator === '.' ? ',' : '.';
+    if (integerPart.includes(decimalSeparator)) return null;
+    if (integerPart.includes(groupSeparator)) {
+      const groupPieces = integerPart.split(groupSeparator);
+      if (!isValidGrouping(groupPieces, groupSeparator === ',')) return null;
+    }
   }
 
   integerPart = integerPart.replace(/[,.]/g, '');
-  if (!/^\d+$/.test(integerPart) || (fractionPart && !/^\d{1,2}$/.test(fractionPart))) {
+  if (!/^\d+$/.test(integerPart) || (fractionPart && !/^\d{1,3}$/.test(fractionPart))) {
     return null;
   }
   return fractionPart ? `${integerPart}.${fractionPart}` : integerPart;
+}
+
+function isValidGrouping(pieces: string[], allowIndianGrouping: boolean): boolean {
+  if (pieces.length < 2) return false;
+  const head = pieces[0]!;
+  const rest = pieces.slice(1);
+  if (head.length >= 1 && head.length <= 3 && rest.every((piece) => piece.length === 3)) {
+    return true;
+  }
+  if (
+    allowIndianGrouping &&
+    pieces.length >= 3 &&
+    head.length >= 1 &&
+    head.length <= 2 &&
+    rest.slice(0, -1).every((piece) => piece.length === 2) &&
+    rest.at(-1)?.length === 3
+  ) {
+    return true;
+  }
+  return false;
 }
 
 function unicodeDigit(char: string): string | null {
