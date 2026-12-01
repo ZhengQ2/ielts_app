@@ -11,6 +11,7 @@ import type {
 import { haversineKm, isPinnable } from './geo.ts';
 import { normaliseText } from './text.ts';
 import { offeringCategory, offeringModule } from './offerings.ts';
+import { summarizePublishedPrices } from './price.ts';
 import { isDirectoryVisible } from './publication.ts';
 import { countryName } from './country-names.ts';
 
@@ -254,36 +255,13 @@ function projectCentreOfferings(
   centre: Centre,
   offerings: TestOffering[],
 ): Centre {
-  const published = offerings.filter((offering) => Boolean(offering.priceText));
-  const parsed = published.filter(
-    (offering) =>
-      offering.priceParseStatus === 'verified' &&
-      offering.parsedPrice !== null &&
-      offering.parsedCurrency !== null,
-  );
-  const currencies = new Set(parsed.map((offering) => offering.parsedCurrency!));
-
-  let priceFromText: string | null = null;
-  let parsedPriceFrom: number | null = null;
-  let parsedCurrency: string | null = null;
-  if (parsed.length > 0 && currencies.size === 1) {
-    const cheapest = [...parsed].sort(
-      (left, right) => left.parsedPrice! - right.parsedPrice!,
-    )[0]!;
-    priceFromText = cheapest.priceText;
-    parsedPriceFrom = cheapest.parsedPrice;
-    parsedCurrency = cheapest.parsedCurrency;
-  } else if (published.length > 0) {
-    priceFromText = published[0]!.priceText;
-  }
+  const summary = summarizePublishedPrices(offerings);
 
   return {
     ...centre,
     offerings,
     formats: [...new Set(offerings.map((offering) => offering.format))],
-    priceFromText,
-    parsedPriceFrom,
-    parsedCurrency,
+    ...summary,
   };
 }
 
@@ -368,6 +346,132 @@ export function currenciesIn(centres: Centre[]): string[] {
         .filter((currency): currency is string => Boolean(currency)),
     ),
   ].sort();
+}
+
+const PRICE_RANGE_TARGET_STEPS = 45;
+const NICE_STEP_MULTIPLIERS = [1, 2, 2.5, 5, 10] as const;
+
+export interface PriceFilterRange {
+  currency: string;
+  /** Lowest published price among matching centres. */
+  rawMin: number;
+  /** Highest published price among matching centres. */
+  rawMax: number;
+  /** Leftmost slider value (aligned to `step`, >= `rawMin`). */
+  min: number;
+  /** Rightmost slider value (aligned to `step`, >= `rawMax`). */
+  max: number;
+  /** Human-friendly slider increment, or 0 when all matching centres share one price. */
+  step: number;
+}
+
+/**
+ * Derive a tight, human-friendly slider range from the prices in one currency.
+ *
+ * The minimum is rounded up to the chosen step so the leftmost slider position
+ * still includes the cheapest centre, and the maximum is rounded up so the
+ * rightmost position includes every centre and lands on an exact step multiple.
+ */
+export function computePriceRange(
+  currency: string,
+  prices: readonly number[],
+): PriceFilterRange | null {
+  const finite = prices.filter((price) => Number.isFinite(price) && price >= 0);
+  if (finite.length === 0) return null;
+
+  let rawMin = finite[0]!;
+  let rawMax = finite[0]!;
+  for (const price of finite) {
+    if (price < rawMin) rawMin = price;
+    if (price > rawMax) rawMax = price;
+  }
+
+  if (rawMin === rawMax) {
+    return {
+      currency,
+      rawMin,
+      rawMax,
+      min: rawMin,
+      max: rawMax,
+      step: 0,
+    };
+  }
+
+  const span = rawMax - rawMin;
+  let step = nicePriceStep(span, PRICE_RANGE_TARGET_STEPS);
+  let min = ceilToStep(rawMin, step);
+  let max = ceilToStep(rawMax, step);
+
+  // If rounding to a coarse step collapsed the endpoints (e.g. a sub-unit span
+  // like 359.10–359.90), fall back to finer decimal steps.
+  for (const fallbackStep of [1, 0.5, 0.1, 0.05, 0.01]) {
+    if (min < max) break;
+    step = fallbackStep;
+    min = ceilToStep(rawMin, step);
+    max = ceilToStep(rawMax, step);
+  }
+
+  if (min >= max) {
+    return {
+      currency,
+      rawMin,
+      rawMax,
+      min: rawMin,
+      max: rawMax,
+      step: 0,
+    };
+  }
+
+  return { currency, rawMin, rawMax, min, max, step };
+}
+
+function nicePriceStep(span: number, targetSteps: number): number {
+  const raw = span / targetSteps;
+  if (raw <= 1) return 1;
+  const exponent = Math.floor(Math.log10(raw));
+  const magnitude = 10 ** exponent;
+  const fraction = raw / magnitude;
+  for (const multiplier of NICE_STEP_MULTIPLIERS) {
+    // Only use 2.5 at 10+ (25, 250, 2500...) so steps stay whole integers.
+    if (multiplier === 2.5 && exponent < 1) continue;
+    if (fraction <= multiplier) {
+      return Math.round(multiplier * magnitude);
+    }
+  }
+  return Math.round(10 * magnitude);
+}
+
+function ceilToStep(value: number, step: number): number {
+  const decimals = step < 1 ? Math.max(0, Math.ceil(-Math.log10(step))) : 0;
+  const scaled = value / step;
+  const snapped = Math.ceil(scaled - 1e-9) * step;
+  return decimals > 0 ? Number(snapped.toFixed(decimals)) : Math.round(snapped);
+}
+
+/**
+ * Operator-neutral price slider range for the current non-price filters.
+ *
+ * Uses the same universe as `priceFilterCurrencies` so operator toggles never
+ * destabilise the slider scale or expose a single-operator currency while
+ * alternative operators remain in another currency.
+ */
+export function priceFilterRange(
+  centres: Centre[],
+  filter: CentreFilter = {},
+): PriceFilterRange | null {
+  const matching = filterCentres(centres, {
+    ...filter,
+    operators: undefined,
+    maxPrice: undefined,
+  });
+  const currencies = currenciesIn(matching);
+  if (currencies.length !== 1) return null;
+  const currency = currencies[0]!;
+  const prices = matching
+    .filter((centre) => centre.parsedCurrency === currency)
+    .map((centre) => centre.parsedPriceFrom)
+    .filter((price): price is number => price !== null);
+  return computePriceRange(currency, prices);
 }
 
 /**

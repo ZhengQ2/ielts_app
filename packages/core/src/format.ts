@@ -7,9 +7,18 @@ import type {
 
 /** Presentation helpers shared by web and mobile so labels never drift apart. */
 
+const FILTER_PRICE_FORMATTER = new Intl.NumberFormat('en', {
+  maximumFractionDigits: 2,
+});
+
 /** Source-published fee text is authoritative and must not be reformatted. */
 export function formatPublishedPrice(priceText: string | null): string {
   return priceText ?? 'Price not published';
+}
+
+/** Format a numeric slider/filter threshold (distinct from verbatim published fees). */
+export function formatPriceFilterValue(currency: string, amount: number): string {
+  return `${currency} ${FILTER_PRICE_FORMATTER.format(amount)}`;
 }
 
 export function formatFormat(f: TestFormat): string {
