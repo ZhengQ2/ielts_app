@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-30T17:00:29.451Z",
+  "generatedAt": "2026-12-01T08:21:59.541Z",
   "quality": {
-    "generatedAt": "2026-11-30T17:00:29.451Z",
+    "generatedAt": "2026-12-01T08:21:59.541Z",
     "country": "ALL",
     "summary": {
       "centresAnalysed": 1542,
-      "newSourcePages": 24,
-      "newCentres": 17,
-      "readyNewCentres": 14,
-      "newCentresNeedingReview": 3,
-      "quarantinedNewCentres": 0,
-      "unresolvedNewSourcePages": 0,
+      "newSourcePages": 4,
+      "newCentres": 0,
+      "readyNewCentres": 0,
+      "newCentresNeedingReview": 0,
+      "quarantinedNewCentres": 4,
+      "unresolvedNewSourcePages": 4,
       "ongoingUnresolvedSourcePages": 0,
       "failedPreviouslyKnownSourcePages": 22,
-      "newSourcePagesMergedIntoExistingCentres": 7,
+      "newSourcePagesMergedIntoExistingCentres": 0,
       "nonPinnableLocationsAcrossDataset": 242,
       "issuesAcrossDataset": {
         "error": 4,
@@ -22,33 +22,29 @@
       }
     },
     "discovery": {
-      "newSourceSlugs": [
-        "british-council-arab-academy-for-science-technology-and-maritime-transport-wabur-elmaya",
-        "british-council-bm-school-in-olmalik",
-        "british-council-canadian-college-of-technology-and-trades",
-        "british-council-cefol",
-        "british-council-institute-of-public-administration",
-        "british-council-lebanon",
-        "british-council-mauritius-2",
-        "british-council-royal-mira-all-saints-international-school",
-        "british-council-talal-abu-ghazaleh-university",
-        "british-council-universidad-de-oviedo",
-        "british-council-zayed-university-abu-dhabi",
-        "british-council-zayed-university-dubai",
-        "cambridge-english-languages-hkv-aarau",
-        "edu-action-tashkent-ielts-zone",
-        "ialf-universitas-mataram",
-        "idp-ielts-australia-sydney",
-        "idp-ielts-indonesia-cahaya-rancamaya-school-bogor",
-        "idp-ielts-indonesia-spk-kinderfield-highfield-school-cirebon",
-        "idp-ielts-indonesia-taruna-nusantara-malang",
-        "idp-ielts-philippines-english-fella-cebu",
-        "idp-ielts-philippines-ev-academy-cebu",
-        "idp-ielts-philippines-jic-baguio",
-        "idp-ielts-south-korea-ajou-motor-college",
-        "students-international-armenia-yerevan"
+      "newSourceSlugs": [],
+      "unresolvedNewSourcePages": [
+        {
+          "slug": "british-council-english-cultural-center",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-english-cultural-center after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-english-cultural-center",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-epi",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-epi after 2 attempts: HTTP 404 for https://ielts.org/test-centres/british-council-epi",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-four-skills-training-institute-2",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-four-skills-training-institute-2 after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-four-skills-training-institute-2",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-montego-bay-overseas-examinations-commission",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-montego-bay-overseas-examinations-commission after 2 attempts: HTTP 404 for https://ielts.org/test-centres/british-council-montego-bay-overseas-examinations-commission",
+          "disposition": "retryable"
+        }
       ],
-      "unresolvedNewSourcePages": [],
       "ongoingUnresolvedSourcePages": [],
       "failedPreviouslyKnownSourcePages": [
         {
@@ -162,833 +158,9 @@
           "disposition": "retryable"
         }
       ],
-      "mergedIntoExistingCentres": [
-        {
-          "slug": "british-council-arab-academy-for-science-technology-and-maritime-transport-wabur-elmaya",
-          "centreId": "bc-403",
-          "centreName": "British Council, New El Quds International School"
-        },
-        {
-          "slug": "british-council-institute-of-public-administration",
-          "centreId": "bc-339",
-          "centreName": "British Council C13 - Computer Lab"
-        },
-        {
-          "slug": "british-council-lebanon",
-          "centreId": "bc-995",
-          "centreName": "British Council, ALLC International House Beirut"
-        },
-        {
-          "slug": "british-council-mauritius-2",
-          "centreId": "bc-3370",
-          "centreName": "British Council, LEXCORP Training Institute (LCTI)"
-        },
-        {
-          "slug": "british-council-royal-mira-all-saints-international-school",
-          "centreId": "bc-12542",
-          "centreName": "British Council, ROYAL MIRA ALL SAINTS INTERNATIONAL SCH"
-        },
-        {
-          "slug": "british-council-talal-abu-ghazaleh-university",
-          "centreId": "bc-299",
-          "centreName": "British Council Jordan"
-        },
-        {
-          "slug": "british-council-zayed-university-dubai",
-          "centreId": "bc-11969",
-          "centreName": "British Council, Zayed University Dubai"
-        }
-      ]
+      "mergedIntoExistingCentres": []
     },
-    "newCentres": [
-      {
-        "id": "idp-ielts-south-korea-ajou-motor-college",
-        "name": "IDP IELTS South Korea - Ajou Motor College",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "idp-ielts-south-korea-ajou-motor-college"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "KR",
-          "city": "Boryeong-si",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "KRW"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "page_embed"
-            ],
-            "agreementKm": 0.118,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "idp-ielts-indonesia-cahaya-rancamaya-school-bogor",
-        "name": "IDP IELTS Indonesia - Cahaya Rancamaya School Bogor",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "idp-ielts-indonesia-cahaya-rancamaya-school-bogor"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "ID",
-          "city": "Kota Bogor",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "IDR"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "venue_name"
-            ],
-            "agreementKm": 0.52,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "idp-ielts-philippines-jic-baguio",
-        "name": "IDP IELTS Philippines - JIC Baguio",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "idp-ielts-philippines-jic-baguio"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "PH",
-          "city": "Baguio",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "PHP"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "page_embed",
-              "venue_name"
-            ],
-            "agreementKm": 0.067,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "cambridge-english-languages-hkv-aarau",
-        "name": "Cambridge English Languages - HKV Aarau",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "cambridge-english-languages-hkv-aarau"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "CH",
-          "city": "Aarau",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "CHF"
-          ],
-          "contactValueCount": 2,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "page_embed"
-            ],
-            "agreementKm": 0.012,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "bc-13437",
-        "name": "British Council, Canadian College of Technology and Trades",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "british-council-canadian-college-of-technology-and-trades"
-          ],
-          "sourceCount": 1,
-          "operator": "British Council",
-          "operatorSource": "booking_domain",
-          "country": "CA",
-          "city": "Niagara Region",
-          "citySource": "address_rule",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "CAD"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "venue_name"
-            ],
-            "agreementKm": 0,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "bc-13730",
-        "name": "British Council, BM School in Olmalik",
-        "isNew": true,
-        "decision": "needs_review",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "british-council-bm-school-in-olmalik"
-          ],
-          "sourceCount": 1,
-          "operator": "British Council",
-          "operatorSource": "booking_domain",
-          "country": "UZ",
-          "city": null,
-          "citySource": null,
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "UZS"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": false,
-            "precision": "approximate",
-            "verification": "conflicted",
-            "evidencePaths": [
-              "address",
-              "venue_name"
-            ],
-            "agreementKm": 5.584,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [
-          {
-            "code": "missing_city",
-            "severity": "warning",
-            "action": "review",
-            "message": "The global address rules and verified geocoder did not produce a city."
-          },
-          {
-            "code": "location_not_verified",
-            "severity": "warning",
-            "action": "suppress_map_pin",
-            "message": "Location is conflicted; precise pin display remains disabled."
-          }
-        ],
-        "automatedActions": [
-          "review",
-          "suppress_map_pin"
-        ]
-      },
-      {
-        "id": "bc-954",
-        "name": "British Council, CEFOL",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "british-council-cefol"
-          ],
-          "sourceCount": 1,
-          "operator": "British Council",
-          "operatorSource": "booking_domain",
-          "country": "FR",
-          "city": "Saint-Herblain",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "EUR"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "page_embed"
-            ],
-            "agreementKm": 0.015,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "bc-11923",
-        "name": "British Council, Universidad de Oviedo",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "british-council-universidad-de-oviedo"
-          ],
-          "sourceCount": 1,
-          "operator": "British Council",
-          "operatorSource": "booking_domain",
-          "country": "ES",
-          "city": "Oviedo",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "EUR"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "street",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "page_embed"
-            ],
-            "agreementKm": 0.131,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "bc-6603",
-        "name": "British Council, Zayed University Abu Dhabi",
-        "isNew": true,
-        "decision": "needs_review",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "british-council-zayed-university-abu-dhabi"
-          ],
-          "sourceCount": 1,
-          "operator": "British Council",
-          "operatorSource": "booking_domain",
-          "country": "AE",
-          "city": null,
-          "citySource": null,
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "AED"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": false,
-            "precision": "approximate",
-            "verification": "conflicted",
-            "evidencePaths": [
-              "address",
-              "venue_name"
-            ],
-            "agreementKm": 5.136,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [
-          {
-            "code": "missing_city",
-            "severity": "warning",
-            "action": "review",
-            "message": "The global address rules and verified geocoder did not produce a city."
-          },
-          {
-            "code": "location_not_verified",
-            "severity": "warning",
-            "action": "suppress_map_pin",
-            "message": "Location is conflicted; precise pin display remains disabled."
-          }
-        ],
-        "automatedActions": [
-          "review",
-          "suppress_map_pin"
-        ]
-      },
-      {
-        "id": "edu-action-tashkent-ielts-zone",
-        "name": "Edu Action Tashkent - IELTS Zone",
-        "isNew": true,
-        "decision": "needs_review",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "edu-action-tashkent-ielts-zone"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "UZ",
-          "city": null,
-          "citySource": null,
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "UZS"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": false,
-            "precision": "approximate",
-            "verification": "conflicted",
-            "evidencePaths": [
-              "page_embed",
-              "venue_name"
-            ],
-            "agreementKm": 2.233,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": [
-            "edu-action-tashkent-inha"
-          ]
-        },
-        "issues": [
-          {
-            "code": "missing_city",
-            "severity": "warning",
-            "action": "review",
-            "message": "The global address rules and verified geocoder did not produce a city."
-          },
-          {
-            "code": "location_not_verified",
-            "severity": "warning",
-            "action": "suppress_map_pin",
-            "message": "Location is conflicted; precise pin display remains disabled."
-          },
-          {
-            "code": "pending_duplicate_candidate",
-            "severity": "warning",
-            "action": "review",
-            "message": "Possible duplicate source page(s) require more identity evidence: edu-action-tashkent-inha."
-          }
-        ],
-        "automatedActions": [
-          "review",
-          "suppress_map_pin"
-        ]
-      },
-      {
-        "id": "ialf-universitas-mataram",
-        "name": "IALF - Universitas Mataram",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "ialf-universitas-mataram"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "ID",
-          "city": "Kota Mataram",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "IDR"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "page_embed"
-            ],
-            "agreementKm": 0.156,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "idp-ielts-australia-sydney",
-        "name": "IDP IELTS Australia - Sydney",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "idp-ielts-australia-sydney"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "AU",
-          "city": "Haymarket",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "AUD"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "page_embed"
-            ],
-            "agreementKm": 0.024,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "idp-ielts-indonesia-spk-kinderfield-highfield-school-cirebon",
-        "name": "IDP IELTS Indonesia - SPK Kinderfield Highfield School Cirebon",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "idp-ielts-indonesia-spk-kinderfield-highfield-school-cirebon"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "ID",
-          "city": "Kota Cirebon",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "IDR"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "venue_name"
-            ],
-            "agreementKm": 0.007,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "idp-ielts-indonesia-taruna-nusantara-malang",
-        "name": "IDP IELTS Indonesia - Taruna Nusantara Malang",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "idp-ielts-indonesia-taruna-nusantara-malang"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "ID",
-          "city": "Kabupaten Malang",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "IDR"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "page_embed",
-              "venue_name"
-            ],
-            "agreementKm": 0.039,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "idp-ielts-philippines-english-fella-cebu",
-        "name": "IDP IELTS Philippines - English Fella Cebu",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "idp-ielts-philippines-english-fella-cebu"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "PH",
-          "city": "Cebu City",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "PHP"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "venue_name"
-            ],
-            "agreementKm": 0.496,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "idp-ielts-philippines-ev-academy-cebu",
-        "name": "IDP IELTS Philippines - EV Academy Cebu",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "idp-ielts-philippines-ev-academy-cebu"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "PH",
-          "city": "Cebu City",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "PHP"
-          ],
-          "contactValueCount": 1,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "venue_name"
-            ],
-            "agreementKm": 0.33,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      },
-      {
-        "id": "students-international-armenia-yerevan",
-        "name": "Students International Armenia Yerevan",
-        "isNew": true,
-        "decision": "ready",
-        "publishableBefore": true,
-        "publishableAfter": true,
-        "signals": {
-          "sourceSlugs": [
-            "students-international-armenia-yerevan"
-          ],
-          "sourceCount": 1,
-          "operator": "IDP",
-          "operatorSource": "booking_domain",
-          "country": "AM",
-          "city": "Yerevan",
-          "citySource": "geocoder",
-          "offeringCount": 2,
-          "pricedOfferingCount": 2,
-          "unparsedPriceCount": 0,
-          "currencies": [
-            "AMD"
-          ],
-          "contactValueCount": 2,
-          "location": {
-            "present": true,
-            "pinnable": true,
-            "precision": "rooftop",
-            "verification": "verified",
-            "evidencePaths": [
-              "address",
-              "page_embed"
-            ],
-            "agreementKm": 0.001,
-            "origin": "google_maps_platform",
-            "displayRights": "google_maps_only",
-            "appleDisplayable": false
-          },
-          "pendingDuplicateSlugs": []
-        },
-        "issues": [],
-        "automatedActions": []
-      }
-    ],
+    "newCentres": [],
     "deferredChecks": [
       "Opening and registration status are not automated; curated future openings are display warnings only.",
       "No public operator feed currently supports centre-specific live dates or seat counts.",
@@ -1005,103 +177,41 @@
       "rejected": 0,
       "skippedAdmin": 0,
       "skippedOverLimit": 242,
-      "unresolvedPagesRetried": 0,
+      "unresolvedPagesRetried": 22,
       "pendingDuplicatesEvaluated": 4,
       "providerCalls": {
         "before": {
-          "google": 21,
-          "googlePlaces": 29,
+          "google": 0,
+          "googlePlaces": 0,
           "nominatim": 0,
-          "amap": 10,
-          "amapPlaces": 1,
+          "amap": 9,
+          "amapPlaces": 0,
           "mappls": 12,
-          "cacheHits": 779,
+          "cacheHits": 800,
           "budgetSkips": 0
         },
         "after": {
-          "google": 121,
-          "googlePlaces": 280,
+          "google": 100,
+          "googlePlaces": 252,
           "nominatim": 0,
           "amap": 99,
           "amapPlaces": 52,
           "mappls": 12,
-          "cacheHits": 779,
+          "cacheHits": 800,
           "budgetSkips": 0
         },
         "delta": {
           "google": 100,
-          "googlePlaces": 251,
+          "googlePlaces": 252,
           "nominatim": 0,
-          "amap": 89,
-          "amapPlaces": 51,
+          "amap": 90,
+          "amapPlaces": 52,
           "mappls": 0,
           "cacheHits": 0,
           "budgetSkips": 0
         }
       },
       "attempts": [
-        {
-          "id": "edu-action-tashkent-ielts-zone",
-          "name": "Edu Action Tashkent - IELTS Zone",
-          "country": "UZ",
-          "targetedIssues": [
-            "missing_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "location_not_verified",
-            "missing_city",
-            "pending_duplicate_candidate"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "location_not_verified",
-            "missing_city",
-            "pending_duplicate_candidate"
-          ],
-          "changedFields": []
-        },
-        {
-          "id": "bc-13730",
-          "name": "British Council, BM School in Olmalik",
-          "country": "UZ",
-          "targetedIssues": [
-            "missing_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "location_not_verified",
-            "missing_city"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "location_not_verified",
-            "missing_city"
-          ],
-          "changedFields": []
-        },
-        {
-          "id": "bc-6603",
-          "name": "British Council, Zayed University Abu Dhabi",
-          "country": "AE",
-          "targetedIssues": [
-            "missing_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "location_not_verified",
-            "missing_city"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "location_not_verified",
-            "missing_city"
-          ],
-          "changedFields": []
-        },
         {
           "id": "els-san-francisco",
           "name": "ELS San Francisco",
@@ -1183,6 +293,28 @@
             "location_not_verified",
             "missing_contact_information",
             "no_published_price"
+          ],
+          "changedFields": []
+        },
+        {
+          "id": "edu-action-tashkent-ielts-zone",
+          "name": "Edu Action Tashkent - IELTS Zone",
+          "country": "UZ",
+          "targetedIssues": [
+            "missing_city",
+            "location_not_verified"
+          ],
+          "beforeIssues": [
+            "location_not_verified",
+            "missing_city",
+            "pending_duplicate_candidate"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "location_not_verified",
+            "missing_city",
+            "pending_duplicate_candidate"
           ],
           "changedFields": []
         },
@@ -2237,6 +1369,26 @@
           "changedFields": []
         },
         {
+          "id": "bc-13730",
+          "name": "British Council, BM School in Olmalik",
+          "country": "UZ",
+          "targetedIssues": [
+            "missing_city",
+            "location_not_verified"
+          ],
+          "beforeIssues": [
+            "location_not_verified",
+            "missing_city"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "location_not_verified",
+            "missing_city"
+          ],
+          "changedFields": []
+        },
+        {
           "id": "edu-action-bukhara",
           "name": "Edu Action Bukhara",
           "country": "UZ",
@@ -2493,6 +1645,26 @@
           "afterIssues": [
             "legacy_city",
             "location_not_verified"
+          ],
+          "changedFields": []
+        },
+        {
+          "id": "bc-6603",
+          "name": "British Council, Zayed University Abu Dhabi",
+          "country": "AE",
+          "targetedIssues": [
+            "missing_city",
+            "location_not_verified"
+          ],
+          "beforeIssues": [
+            "location_not_verified",
+            "missing_city"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "location_not_verified",
+            "missing_city"
           ],
           "changedFields": []
         },
@@ -3059,6 +2231,20 @@
       ],
       "pendingDuplicateEvidence": [
         {
+          "a": "edu-action-tashkent-inha",
+          "b": "edu-action-tashkent-ielts-zone",
+          "reason": "name_postcode",
+          "strength": 0.833,
+          "sameOperator": true,
+          "sameAddress": false,
+          "samePostcode": true,
+          "sharedPhones": [],
+          "sharedEmails": [],
+          "sharedWebsites": [],
+          "distanceKm": null,
+          "conclusion": "insufficient_identity_evidence"
+        },
+        {
           "a": "cambridge-english-languages-gmbh-st-gallen",
           "b": "cambridge-english-languages-pb-selt",
           "reason": "name_proximity",
@@ -3091,20 +2277,6 @@
           "conclusion": "insufficient_identity_evidence"
         },
         {
-          "a": "edu-action-tashkent-ielts-zone",
-          "b": "edu-action-tashkent-inha",
-          "reason": "name_postcode",
-          "strength": 0.833,
-          "sameOperator": true,
-          "sameAddress": false,
-          "samePostcode": true,
-          "sharedPhones": [],
-          "sharedEmails": [],
-          "sharedWebsites": [],
-          "distanceKm": null,
-          "conclusion": "insufficient_identity_evidence"
-        },
-        {
           "a": "idp-education-limited-idp-cebu",
           "b": "idp-education-limited-cebu",
           "reason": "name_postcode",
@@ -3123,203 +2295,32 @@
     "trend": {
       "initialized": false,
       "summary": {
-        "newIssues": 1,
+        "newIssues": 0,
         "resolvedIssues": 0,
-        "newCentreIssues": 7,
+        "newCentreIssues": 0,
         "decisionRegressions": 0,
         "decisionImprovements": 0,
         "newlyNonPinnable": 0,
         "restoredPinnable": 0
       },
-      "newIssues": [
-        {
-          "id": "edu-action-tashkent-inha",
-          "name": "Edu Action Tashkent - INHA",
-          "country": "UZ",
-          "severity": "warning",
-          "code": "pending_duplicate_candidate"
-        }
-      ],
+      "newIssues": [],
       "resolvedIssues": [],
-      "newCentreIssues": [
-        {
-          "id": "bc-6603",
-          "name": "British Council, Zayed University Abu Dhabi",
-          "country": "AE",
-          "severity": "warning",
-          "code": "location_not_verified"
-        },
-        {
-          "id": "bc-6603",
-          "name": "British Council, Zayed University Abu Dhabi",
-          "country": "AE",
-          "severity": "warning",
-          "code": "missing_city"
-        },
-        {
-          "id": "bc-13730",
-          "name": "British Council, BM School in Olmalik",
-          "country": "UZ",
-          "severity": "warning",
-          "code": "location_not_verified"
-        },
-        {
-          "id": "bc-13730",
-          "name": "British Council, BM School in Olmalik",
-          "country": "UZ",
-          "severity": "warning",
-          "code": "missing_city"
-        },
-        {
-          "id": "edu-action-tashkent-ielts-zone",
-          "name": "Edu Action Tashkent - IELTS Zone",
-          "country": "UZ",
-          "severity": "warning",
-          "code": "location_not_verified"
-        },
-        {
-          "id": "edu-action-tashkent-ielts-zone",
-          "name": "Edu Action Tashkent - IELTS Zone",
-          "country": "UZ",
-          "severity": "warning",
-          "code": "missing_city"
-        },
-        {
-          "id": "edu-action-tashkent-ielts-zone",
-          "name": "Edu Action Tashkent - IELTS Zone",
-          "country": "UZ",
-          "severity": "warning",
-          "code": "pending_duplicate_candidate"
-        }
-      ],
+      "newCentreIssues": [],
       "decisionRegressions": [],
       "decisionImprovements": [],
       "newlyNonPinnable": [],
       "restoredPinnable": [],
-      "byCountry": [
-        {
-          "country": "AE",
-          "centres": 0,
-          "ready": -1,
-          "needsReview": 1,
-          "quarantined": 0,
-          "nonPinnable": 1,
-          "issueChanges": {
-            "location_not_verified": 1,
-            "missing_city": 1
-          }
-        },
-        {
-          "country": "AM",
-          "centres": 1,
-          "ready": 1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "AU",
-          "centres": 1,
-          "ready": 1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "CA",
-          "centres": 1,
-          "ready": 1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "CH",
-          "centres": 1,
-          "ready": 1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "ES",
-          "centres": 1,
-          "ready": 1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "FR",
-          "centres": 1,
-          "ready": 1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "ID",
-          "centres": 4,
-          "ready": 4,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "KR",
-          "centres": 1,
-          "ready": 1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "PH",
-          "centres": 3,
-          "ready": 3,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "TN",
-          "centres": -2,
-          "ready": 0,
-          "needsReview": -2,
-          "quarantined": 0,
-          "nonPinnable": -2,
-          "issueChanges": {
-            "legacy_city": -1,
-            "location_not_verified": -2,
-            "missing_city": -1
-          }
-        },
-        {
-          "country": "UZ",
-          "centres": 2,
-          "ready": 0,
-          "needsReview": 2,
-          "quarantined": 0,
-          "nonPinnable": 2,
-          "issueChanges": {
-            "location_not_verified": 2,
-            "missing_city": 2,
-            "pending_duplicate_candidate": 2
-          }
-        }
-      ]
+      "byCountry": []
     }
   },
   "pendingMerges": [
+    {
+      "a": "edu-action-tashkent-inha",
+      "b": "edu-action-tashkent-ielts-zone",
+      "reason": "name_postcode",
+      "strength": 0.833,
+      "decision": "pending"
+    },
     {
       "a": "cambridge-english-languages-gmbh-st-gallen",
       "b": "cambridge-english-languages-pb-selt",
@@ -3330,13 +2331,6 @@
     {
       "a": "aeo-karachi-razi-tower-clifton",
       "b": "idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
-      "reason": "name_postcode",
-      "strength": 0.833,
-      "decision": "pending"
-    },
-    {
-      "a": "edu-action-tashkent-ielts-zone",
-      "b": "edu-action-tashkent-inha",
       "reason": "name_postcode",
       "strength": 0.833,
       "decision": "pending"
@@ -3361,6 +2355,26 @@
       "disposition": "retryable"
     },
     {
+      "slug": "british-council-epi",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-epi after 2 attempts: HTTP 404 for https://ielts.org/test-centres/british-council-epi",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-four-skills-training-institute-2",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-four-skills-training-institute-2 after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-four-skills-training-institute-2",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-english-cultural-center",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-english-cultural-center after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-english-cultural-center",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-montego-bay-overseas-examinations-commission",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-montego-bay-overseas-examinations-commission after 2 attempts: HTTP 404 for https://ielts.org/test-centres/british-council-montego-bay-overseas-examinations-commission",
+      "disposition": "retryable"
+    },
+    {
       "slug": "british-council-swiss-exams-winterthur-2",
       "error": "Failed to fetch https://ielts.org/test-centres/british-council-swiss-exams-winterthur-2 after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-swiss-exams-winterthur-2",
       "disposition": "retryable"
@@ -3371,18 +2385,13 @@
       "disposition": "retryable"
     },
     {
-      "slug": "british-council-institute-of-dynamic-learning",
-      "error": "Failed to fetch https://ielts.org/test-centres/british-council-institute-of-dynamic-learning after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-institute-of-dynamic-learning",
-      "disposition": "retryable"
-    },
-    {
       "slug": "british-council-anglo-continental",
       "error": "Failed to fetch https://ielts.org/test-centres/british-council-anglo-continental after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-anglo-continental",
       "disposition": "retryable"
     },
     {
-      "slug": "british-council-prepmyenglish",
-      "error": "Failed to fetch https://ielts.org/test-centres/british-council-prepmyenglish after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-prepmyenglish",
+      "slug": "british-council-institute-of-dynamic-learning",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-institute-of-dynamic-learning after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-institute-of-dynamic-learning",
       "disposition": "retryable"
     },
     {
@@ -3398,6 +2407,11 @@
     {
       "slug": "british-council-universidad-intercontinental-de-la-empresa-campus-de-a-coruna",
       "error": "Failed to fetch https://ielts.org/test-centres/british-council-universidad-intercontinental-de-la-empresa-campus-de-a-coruna after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-universidad-intercontinental-de-la-empresa-campus-de-a-coruna",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-prepmyenglish",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-prepmyenglish after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-prepmyenglish",
       "disposition": "retryable"
     },
     {
@@ -3421,11 +2435,6 @@
       "disposition": "retryable"
     },
     {
-      "slug": "ialf-jakarta-sun-pekanbaru",
-      "error": "Failed to fetch https://ielts.org/test-centres/ialf-jakarta-sun-pekanbaru after 1 attempt: HTTP 404 for https://ielts.org/test-centres/ialf-jakarta-sun-pekanbaru",
-      "disposition": "retryable"
-    },
-    {
       "slug": "idp-ielts-pakistan-australian-education-counsel-multan",
       "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-pakistan-australian-education-counsel-multan after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-pakistan-australian-education-counsel-multan",
       "disposition": "retryable"
@@ -3438,6 +2447,11 @@
     {
       "slug": "exam-centre-of-ireland-limerick",
       "error": "Failed to fetch https://ielts.org/test-centres/exam-centre-of-ireland-limerick after 1 attempt: HTTP 404 for https://ielts.org/test-centres/exam-centre-of-ireland-limerick",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "ialf-jakarta-sun-pekanbaru",
+      "error": "Failed to fetch https://ielts.org/test-centres/ialf-jakarta-sun-pekanbaru after 1 attempt: HTTP 404 for https://ielts.org/test-centres/ialf-jakarta-sun-pekanbaru",
       "disposition": "retryable"
     },
     {
@@ -3583,7 +2597,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 5.621
+      "agreementKm": 11.925
     },
     {
       "id": "bc-2275",
@@ -3785,12 +2799,12 @@
     {
       "id": "bc-12186",
       "name": "British Council, Best Education Centre",
-      "verification": "conflicted",
+      "verification": "approximate",
       "evidencePaths": [
         "page_embed",
         "venue_name"
       ],
-      "agreementKm": 862.439
+      "agreementKm": 1.539
     },
     {
       "id": "bc-13303",
@@ -3920,7 +2934,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 17.99
+      "agreementKm": 10.629
     },
     {
       "id": "bc-122",
@@ -4457,7 +3471,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 4.366
+      "agreementKm": 3.996
     },
     {
       "id": "bc-5567",
@@ -4741,10 +3755,10 @@
       "name": "Edu Action Karshi",
       "verification": "conflicted",
       "evidencePaths": [
-        "page_embed",
-        "venue_name"
+        "address",
+        "page_embed"
       ],
-      "agreementKm": 36.78
+      "agreementKm": 2.689
     },
     {
       "id": "edu-action-nukus",
@@ -4794,7 +3808,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 9.392
+      "agreementKm": 9.18
     },
     {
       "id": "els-language-centers-st-petersburg-fl",
@@ -5721,7 +4735,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 1.44
+      "agreementKm": 1.701
     },
     {
       "id": "shanghai-polytechnic-university-jingan-campus",
