@@ -56,10 +56,18 @@ function venueTableRows(table: string): string[][] {
   );
 }
 
+export class ChinaOsrVenueListMoved extends Error {}
+
 export function parseChinaOsrVenues(html: string): SourceVenue[] {
   const tables = [...html.matchAll(/<table\b[^>]*>[\s\S]*?<\/table\s*>/gi)]
     .map((table) => venueTableRows(table[0]))
     .filter((rows) => rows[0]?.join(' ') === '城市 考点名称 考点位置');
+  if (tables.length === 0) {
+    const content = normalizeLabel(stripTags(html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, ' ')));
+    if (/考点信息中国大陆地区考点.{0,400}详细考点地址和考试日期.{0,100}微信小程序.{0,30}雅思考试官方服务平台/u.test(content)) {
+      throw new ChinaOsrVenueListMoved('British Council China now lists individual OSR venue details in its WeChat Mini Program.');
+    }
+  }
   if (tables.length !== 1) throw new Error(`Expected one China OSR venue table; found ${tables.length}.`);
 
   const venues: SourceVenue[] = [];

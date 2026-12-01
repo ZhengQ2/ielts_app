@@ -1,14 +1,8 @@
 import type { Centre, CentreDataset } from './types.ts';
 import raw from '../data/centres.all.json' with { type: 'json' };
-import chinaFullTestRecoveryRaw from '../data/china-full-test-recovery.json' with { type: 'json' };
 import chinaOsrRaw from '../data/china-osr.json' with { type: 'json' };
 import futureOpeningsRaw from '../data/future-openings.json' with { type: 'json' };
-import {
-  applyChinaFullTestRecovery,
-  applyChinaOsrSnapshot,
-  type ChinaFullTestRecovery,
-  type ChinaOsrSnapshot,
-} from './china-osr.ts';
+import { applyChinaOsrSnapshot, type ChinaOsrSnapshot } from './china-osr.ts';
 import { isDirectoryVisible } from './publication.ts';
 
 interface FutureOpeningRecord {
@@ -34,12 +28,10 @@ interface FutureOpeningSnapshot {
  * is what turns this into a query instead of a bundle.
  */
 const committed = raw as unknown as CentreDataset;
-const chinaFullTestRecovery = chinaFullTestRecoveryRaw as unknown as ChinaFullTestRecovery;
 const chinaOsr = chinaOsrRaw as ChinaOsrSnapshot;
 const futureOpenings = futureOpeningsRaw as FutureOpeningSnapshot;
 
-const recoveredCentres = applyChinaFullTestRecovery(committed.centres, chinaFullTestRecovery);
-const centresWithFutureOpenings = applyChinaOsrSnapshot(recoveredCentres, chinaOsr).map((centre) => {
+const centresWithFutureOpenings = applyChinaOsrSnapshot(committed.centres, chinaOsr).map((centre) => {
   const opening = futureOpenings.records[centre.id];
   if (!opening) return centre;
   return {
@@ -63,7 +55,7 @@ export const futureOpeningCount = centresWithFutureOpenings.filter(
 
 export const dataset: CentreDataset = {
   ...committed,
-  generatedAt: [committed.generatedAt, chinaOsr.generatedAt ?? '', chinaFullTestRecovery.generatedAt ?? ''].sort().at(-1)!,
+  generatedAt: [committed.generatedAt, chinaOsr.generatedAt ?? ''].sort().at(-1)!,
   centres: centresWithFutureOpenings.filter(isDirectoryVisible),
 };
 

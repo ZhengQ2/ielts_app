@@ -19,7 +19,6 @@ import {
   geoWithinBounds,
   isDirectoryVisible,
   isOsrDestinationCountryAllowed,
-  isPlausibleForCountry,
   inPersonCountryOrRegionCodes,
   onlineCountryOrRegionCodes,
   operatorFacets,
@@ -41,7 +40,6 @@ import {
 } from '@ielts-map/core';
 import { CentreCard } from './CentreCard';
 import { SelectedCentrePanel } from './SelectedCentrePanel';
-import { useChinaRecoveryLocations } from '@/lib/china-recovery-locations';
 import {
   DEFAULT_TEST_CATEGORIES,
   DEFAULT_DELIVERY_MODES,
@@ -497,11 +495,6 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
     maxPrice,
     priceCurrency,
   ]);
-  const browsingChina = effectiveCountry === 'CN' || (!effectiveCountry && (
-    query.trim().length > 0 || (viewport && viewport.zoom >= 4 &&
-      isPlausibleForCountry(viewport.center.lat, viewport.center.lng, 'CN'))
-  ));
-  const locatedResults = useChinaRecoveryLocations(filteredResults, Boolean(browsingChina));
 
   // Facet counts answer "how many would this operator have under the other
   // active filters?" The selected operator buttons are intentionally omitted,
@@ -547,10 +540,10 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
   const effectiveSort: SortKey = sort ?? (distanceOrigin ? 'distance' : 'name');
   const results = useMemo(() => {
     const ranked = distanceOrigin
-      ? filterCentres(locatedResults, { near: distanceOrigin })
-      : locatedResults;
+      ? filterCentres(filteredResults, { near: distanceOrigin })
+      : filteredResults;
     return sortCentres(ranked, effectiveSort);
-  }, [locatedResults, distanceOrigin, effectiveSort]);
+  }, [filteredResults, distanceOrigin, effectiveSort]);
 
   const mapAreaResults = useMemo(() => {
     if (!viewport) return [];
@@ -1259,7 +1252,7 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
 
         <div className="h-[24rem] overflow-hidden rounded-lg border border-line lg:sticky lg:top-6 lg:h-[calc(100vh-8rem)]">
           <CentreMap
-            centres={locatedResults}
+            centres={filteredResults}
             focusLocation={searchLocation}
             highlightedId={highlightedId}
             selectedId={selectedId}
