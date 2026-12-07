@@ -1,7 +1,7 @@
 {
   "version": 1,
   "country": "ALL",
-  "centreCount": 1542,
+  "centreCount": 1554,
   "affected": [
     {
       "id": "aeo-islamabad-pakistan",
@@ -357,6 +357,26 @@
       ]
     },
     {
+      "id": "bc-12135",
+      "country": "TN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "bc-12136",
+      "country": "TN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "bc-12176",
       "country": "KZ",
       "decision": "needs_review",
@@ -493,6 +513,16 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "bc-12373",
+      "country": "JM",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
@@ -651,6 +681,16 @@
       ]
     },
     {
+      "id": "bc-12996",
+      "country": "TN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "bc-13023",
       "country": "MK",
       "decision": "ready",
@@ -727,6 +767,16 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "bc-13097",
+      "country": "BD",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
       ]
     },
     {
@@ -1313,16 +1363,6 @@
     {
       "id": "bc-331",
       "country": "SA",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
-      "id": "bc-3321",
-      "country": "VN",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
@@ -3185,16 +3225,6 @@
       ]
     },
     {
-      "id": "idp-ielts-south-korea-daejeon-cnu",
-      "country": "KR",
-      "decision": "needs_review",
-      "pinnable": false,
-      "issues": [
-        "warning:legacy_city",
-        "warning:location_not_verified"
-      ]
-    },
-    {
       "id": "idp-ielts-sri-lanka-british-college-of-education-jaffna",
       "country": "LK",
       "decision": "needs_review",
@@ -3773,10 +3803,9 @@
     }
   ],
   "unresolvedSourceSlugs": [
-    "british-council-english-cultural-center",
-    "british-council-epi",
     "british-council-four-skills-training-institute-2",
-    "british-council-montego-bay-overseas-examinations-commission"
+    "cosmos-immigration-abu-dhabi-university-of-wollongong-in-dubai",
+    "ielts-aguascalientes-international-house-mexico-2"
   ],
   "byCountry": {
     "AE": {
@@ -3859,15 +3888,15 @@
       "issues": {}
     },
     "BD": {
-      "centres": 41,
-      "ready": 33,
-      "needsReview": 8,
+      "centres": 43,
+      "ready": 34,
+      "needsReview": 9,
       "quarantined": 0,
-      "nonPinnable": 3,
+      "nonPinnable": 4,
       "issues": {
         "legacy_city": 6,
-        "location_not_verified": 3,
-        "missing_city": 2
+        "location_not_verified": 4,
+        "missing_city": 3
       }
     },
     "BE": {
@@ -4090,8 +4119,8 @@
       "issues": {}
     },
     "EG": {
-      "centres": 20,
-      "ready": 10,
+      "centres": 21,
+      "ready": 11,
       "needsReview": 10,
       "quarantined": 0,
       "nonPinnable": 7,
@@ -4151,8 +4180,8 @@
       }
     },
     "GB": {
-      "centres": 61,
-      "ready": 45,
+      "centres": 64,
+      "ready": 48,
       "needsReview": 16,
       "quarantined": 0,
       "nonPinnable": 9,
@@ -4318,6 +4347,17 @@
       "nonPinnable": 0,
       "issues": {}
     },
+    "JM": {
+      "centres": 2,
+      "ready": 1,
+      "needsReview": 1,
+      "quarantined": 0,
+      "nonPinnable": 1,
+      "issues": {
+        "location_not_verified": 1,
+        "missing_city": 1
+      }
+    },
     "JO": {
       "centres": 4,
       "ready": 2,
@@ -4383,14 +4423,13 @@
       }
     },
     "KR": {
-      "centres": 20,
-      "ready": 18,
-      "needsReview": 2,
+      "centres": 21,
+      "ready": 20,
+      "needsReview": 1,
       "quarantined": 0,
-      "nonPinnable": 1,
+      "nonPinnable": 0,
       "issues": {
-        "legacy_city": 2,
-        "location_not_verified": 1
+        "legacy_city": 1
       }
     },
     "KW": {
@@ -4967,14 +5006,15 @@
       "issues": {}
     },
     "TN": {
-      "centres": 2,
+      "centres": 5,
       "ready": 1,
-      "needsReview": 1,
+      "needsReview": 4,
       "quarantined": 0,
-      "nonPinnable": 1,
+      "nonPinnable": 4,
       "issues": {
         "legacy_city": 1,
-        "location_not_verified": 1
+        "location_not_verified": 4,
+        "missing_city": 3
       }
     },
     "TO": {
@@ -5080,13 +5120,13 @@
     },
     "VN": {
       "centres": 62,
-      "ready": 50,
-      "needsReview": 12,
+      "ready": 51,
+      "needsReview": 11,
       "quarantined": 0,
-      "nonPinnable": 11,
+      "nonPinnable": 10,
       "issues": {
-        "legacy_city": 8,
-        "location_not_verified": 11,
+        "legacy_city": 7,
+        "location_not_verified": 10,
         "missing_city": 4
       }
     },
