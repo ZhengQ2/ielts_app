@@ -100,9 +100,11 @@ export function parseDirectoryUrl(search: string): DirectoryUrlState {
 
   const offering = mode === 'full_test' ? offeringFilterFromSearch(params) : null;
 
-  const maxPriceValue = Number(params.get('maxPrice'));
+  // Zero is a real slider value; an empty or missing param is not.
+  const maxPriceParam = params.get('maxPrice')?.trim();
+  const maxPriceValue = maxPriceParam ? Number(maxPriceParam) : Number.NaN;
   const maxPrice =
-    mode === 'full_test' && params.has('maxPrice') && maxPriceValue > 0
+    mode === 'full_test' && Number.isFinite(maxPriceValue) && maxPriceValue >= 0
       ? maxPriceValue
       : null;
 
