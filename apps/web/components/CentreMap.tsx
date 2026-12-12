@@ -27,6 +27,11 @@ interface Props {
   selectedId: string | null;
   detailFilterSearch: string;
   displayMode?: 'full_test' | 'osr';
+  /**
+   * Camera restored from the URL. While set, the first marker build and
+   * city focus leave the camera alone so Back returns to the same map area.
+   */
+  initialView?: { center: { lat: number; lng: number }; zoom: number } | null;
   onSelect: (id: string | null) => void;
   onViewportChange: (
     viewport: GeoBounds & { zoom: number; center: { lat: number; lng: number } },
@@ -74,6 +79,7 @@ export default function CentreMap({
   selectedId,
   detailFilterSearch,
   displayMode = 'full_test',
+  initialView = null,
   onSelect,
   onViewportChange,
 }: Props) {
@@ -90,6 +96,9 @@ export default function CentreMap({
   const detailFilterSearchRef = useRef(detailFilterSearch);
   const displayModeRef = useRef(displayMode);
   const focusLocationRef = useRef(focusLocation);
+  const initialViewRef = useRef(initialView);
+  // Cleared after the first marker build: later filter changes fit as usual.
+  const keepInitialView = useRef(Boolean(initialView));
   const markerEventGuard = useRef<MarkerEventGuard>({
     events: new WeakSet<Event>(),
     signatures: new Set<string>(),
@@ -148,8 +157,8 @@ export default function CentreMap({
       .then(({ maps }) => {
         if (cancelled) return;
         const instance = new maps.Map(containerElement, {
-          center: { lat: 18, lng: 5 },
-          zoom: 2,
+          center: initialViewRef.current?.center ?? { lat: 18, lng: 5 },
+          zoom: initialViewRef.current?.zoom ?? 2,
           minZoom: 2,
           mapId: googleMapId,
           streetViewControl: false,
@@ -322,6 +331,8 @@ export default function CentreMap({
       const selectedLocated = openId
         ? located.find((centre) => centre.id === openId)
         : null;
+      const keepRestoredView = keepInitialView.current;
+      keepInitialView.current = false;
       if (located.length > 0) {
         clusterer.current = new MarkerClusterer({
           map: instance,
@@ -331,7 +342,7 @@ export default function CentreMap({
         // A selected centre is an explicit camera position chosen by the
         // reader. Filtering must not pull them away from it just because the
         // marker set was rebuilt.
-        if (!selectedLocated && !focusLocationRef.current) {
+        if (!selectedLocated && !focusLocationRef.current && !keepRestoredView) {
           instance.fitBounds(bounds, 60);
           google.maps.event.addListenerOnce(instance, 'idle', () => {
             if ((instance.getZoom() ?? 2) > 13) instance.setZoom(13);
@@ -391,6 +402,7 @@ export default function CentreMap({
 
     if (focusLocation) {
       previousLocationKey.current = `${focusLocation.center.lat}:${focusLocation.center.lng}`;
+      if (keepInitialView.current) return;
       if (focusLocation.bounds) {
         instance.fitBounds(focusLocation.bounds, 60);
       } else {

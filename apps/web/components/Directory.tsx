@@ -50,6 +50,11 @@ import {
   TEST_MODULE_OPTIONS,
 } from '@/lib/offering-filter';
 import { CitySearch, type CitySearchSelection } from './CitySearch';
+import {
+  directoryUrlSearch,
+  parseDirectoryUrl,
+  type DirectoryMode,
+} from '@/lib/directory-url';
 
 // Google Maps touches `window` on load, so it stays out of the server render.
 const CentreMap = dynamic(() => import('./CentreMap'), {
@@ -69,7 +74,8 @@ type MapViewport = GeoBounds & {
 };
 
 const LIST_PAGE_SIZE = 40;
-type DirectoryMode = 'full_test' | 'osr';
+// Typing replaces the URL at most this often; Safari throttles history calls.
+const URL_WRITE_DELAY_MS = 250;
 /**
  * Load the directory after the static page shell is visible. Previously the
  * complete dataset was serialized into the home page's React payload, making
@@ -127,27 +133,33 @@ export function Directory() {
 }
 
 function DirectoryView({ centres }: { centres: Centre[] }) {
-  const [directoryMode, setDirectoryMode] = useState<DirectoryMode>('full_test');
-  const [originalOperator, setOriginalOperator] = useState<Operator | ''>('');
-  const [originalCountry, setOriginalCountry] = useState('');
-  const [query, setQuery] = useState('');
-  const [country, setCountry] = useState('');
-  const [searchLocation, setSearchLocation] = useState<CitySearchSelection | null>(null);
-  const [operators, setOperators] = useState<Operator[]>([]);
-  const [testModules, setTestModules] = useState<TestModule[]>([
-    ...DEFAULT_TEST_MODULES,
-  ]);
-  const [testCategories, setTestCategories] = useState<TestCategory[]>([
-    ...DEFAULT_TEST_CATEGORIES,
-  ]);
-  const [deliveryModes, setDeliveryModes] = useState<OfferingDeliveryMode[]>([
-    ...DEFAULT_DELIVERY_MODES,
-  ]);
-  const [maxPrice, setMaxPrice] = useState<number | null>(null);
+  // The search lives in the URL so Back from a centre page (or a shared link)
+  // rebuilds it. This view only mounts in the browser, after the dataset
+  // fetch, so reading `window` during the first render is safe.
+  const [initialUrl] = useState(() => parseDirectoryUrl(window.location.search));
+  const [directoryMode, setDirectoryMode] = useState<DirectoryMode>(initialUrl.mode);
+  const [originalOperator, setOriginalOperator] = useState<Operator | ''>(
+    initialUrl.originalOperator,
+  );
+  const [originalCountry, setOriginalCountry] = useState(initialUrl.originalCountry);
+  const [query, setQuery] = useState(initialUrl.query);
+  const [country, setCountry] = useState(initialUrl.country);
+  const [searchLocation, setSearchLocation] = useState<CitySearchSelection | null>(
+    initialUrl.city,
+  );
+  const [operators, setOperators] = useState<Operator[]>(initialUrl.operators);
+  const [testModules, setTestModules] = useState<TestModule[]>(initialUrl.testModules);
+  const [testCategories, setTestCategories] = useState<TestCategory[]>(
+    initialUrl.testCategories,
+  );
+  const [deliveryModes, setDeliveryModes] = useState<OfferingDeliveryMode[]>(
+    initialUrl.deliveryModes,
+  );
+  const [maxPrice, setMaxPrice] = useState<number | null>(initialUrl.maxPrice);
   // Null means "use the contextual default": name worldwide, distance once a
   // selected city hint or country supplies an origin. Any explicit menu choice
   // overrides it.
-  const [sort, setSort] = useState<SortKey | null>(null);
+  const [sort, setSort] = useState<SortKey | null>(initialUrl.sort);
   const [viewport, setViewport] = useState<MapViewport | null>(null);
   const [userLocation, setUserLocation] = useState<{ lat: number; lng: number } | null>(null);
   const [geolocationStatus, setGeolocationStatus] = useState<
@@ -585,6 +597,40 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
     sort,
     userLocation,
   ]);
+
+  // replaceState rather than pushState: Back should leave the directory with
+  // the search intact, not step through every filter click. Keeping
+  // history.state preserves the Next.js router's own entry data.
+  const mapView = viewport
+    ? { center: viewport.center, zoom: viewport.zoom }
+    : initialUrl.map;
+  const urlSearch = directoryUrlSearch({
+    mode: directoryMode,
+    originalOperator,
+    originalCountry,
+    query,
+    city: searchLocation,
+    country,
+    operators,
+    testModules,
+    testCategories,
+    deliveryModes,
+    maxPrice: priceCurrency ? maxPrice : null,
+    sort,
+    map: mapView,
+  });
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      if (window.location.pathname !== '/') return;
+      if (window.location.search === urlSearch) return;
+      window.history.replaceState(
+        window.history.state,
+        '',
+        `${window.location.pathname}${urlSearch}${window.location.hash}`,
+      );
+    }, URL_WRITE_DELAY_MS);
+    return () => window.clearTimeout(timer);
+  }, [urlSearch]);
 
   const updateFilter = (update: () => void) => {
     // Keep the directory anchored in the viewport while controls change the
@@ -1262,6 +1308,7 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
               selectionSource.current = 'map';
               setSelectedId(id);
             }}
+            initialView={initialUrl.map}
             onViewportChange={setViewport}
           />
         </div>
