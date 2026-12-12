@@ -161,6 +161,7 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
   // overrides it.
   const [sort, setSort] = useState<SortKey | null>(initialUrl.sort);
   const [viewport, setViewport] = useState<MapViewport | null>(null);
+  const [restoredMap, setRestoredMap] = useState(initialUrl.map);
   const [userLocation, setUserLocation] = useState<{ lat: number; lng: number } | null>(null);
   const [geolocationStatus, setGeolocationStatus] = useState<
     'idle' | 'requesting' | 'ready' | 'error' | 'update_error'
@@ -603,7 +604,7 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
   // history.state preserves the Next.js router's own entry data.
   const mapView = viewport
     ? { center: viewport.center, zoom: viewport.zoom }
-    : initialUrl.map;
+    : restoredMap;
   const urlSearch = directoryUrlSearch({
     mode: directoryMode,
     originalOperator,
@@ -619,16 +620,24 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
     sort,
     map: mapView,
   });
+  const pendingUrlSearch = useRef<string | null>(null);
   useEffect(() => {
-    const timer = window.setTimeout(() => {
-      if (window.location.pathname !== '/') return;
-      if (window.location.search === urlSearch) return;
-      window.history.replaceState(
-        window.history.state,
-        '',
-        `${window.location.pathname}${urlSearch}${window.location.hash}`,
-      );
-    }, URL_WRITE_DELAY_MS);
+    const flush = () => flushDirectoryUrl(pendingUrlSearch);
+    // A link, card or marker can navigate within the debounce window. These
+    // capture-phase listeners run before React or the map handle the event,
+    // while the directory still owns the current history entry.
+    const events = ['pointerdown', 'keydown', 'pagehide'] as const;
+    for (const event of events) window.addEventListener(event, flush, true);
+    return () => {
+      for (const event of events) window.removeEventListener(event, flush, true);
+    };
+  }, []);
+  useEffect(() => {
+    pendingUrlSearch.current = urlSearch;
+    const timer = window.setTimeout(
+      () => flushDirectoryUrl(pendingUrlSearch),
+      URL_WRITE_DELAY_MS,
+    );
     return () => window.clearTimeout(timer);
   }, [urlSearch]);
 
@@ -1308,8 +1317,13 @@ function DirectoryView({ centres }: { centres: Centre[] }) {
               selectionSource.current = 'map';
               setSelectedId(id);
             }}
-            initialView={initialUrl.map}
-            onViewportChange={setViewport}
+            initialView={restoredMap}
+            onViewportChange={(next) => {
+              setViewport(next);
+              // The URL camera belongs to the first map only. A map remounted
+              // later (e.g. after choosing an OSR origin) fits its own results.
+              setRestoredMap(null);
+            }}
           />
         </div>
       </div>
@@ -1354,6 +1368,19 @@ function FilterCheckbox({
       <span>{label}</span>
       <span className="text-xs opacity-70">({count})</span>
     </label>
+  );
+}
+
+/** Write a pending directory search into the current history entry, once. */
+function flushDirectoryUrl(pending: { current: string | null }): void {
+  const search = pending.current;
+  pending.current = null;
+  if (search === null || window.location.pathname !== '/') return;
+  if (window.location.search === search) return;
+  window.history.replaceState(
+    window.history.state,
+    '',
+    `${window.location.pathname}${search}${window.location.hash}`,
   );
 }
 
