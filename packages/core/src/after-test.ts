@@ -14,7 +14,7 @@ export const BRITISH_COUNCIL_CHINA_MINI_PROGRAM_QR =
 export const BRITISH_COUNCIL_CHINA_OSR_GUIDE =
   'https://www.chinaielts.org/book-ielts/one-skill-retake';
 const BRITISH_COUNCIL_RAW_SCORE_FORM = 'https://forms.office.com/r/qj0ECRwGuD';
-const IDP_PRIVACY_EMAIL = 'privacyofficer@idp.com';
+const IDP_SCORE_BREAKDOWN_FORM = 'https://ielts.idp.com/results/scorebreakdownrequest';
 
 /**
  * Mainland British Council candidates use the official WeChat mini-program
@@ -52,37 +52,14 @@ export function resultsActionLabel(): string {
 }
 
 /**
- * British Council and IELTS USA use one request form. IDP asks candidates to
- * email its privacy office, so the mail link includes a fill-in template while
- * deliberately leaving all personal identifiers blank.
+ * British Council and IELTS USA share one raw-score request form. IDP now
+ * takes score breakdown requests through its own online form (this replaced
+ * emailing its privacy office).
  */
 export function rawScoreInquiryUrl(centre: InquiryCentre): string | null {
   if (centre.operator === 'British Council' || centre.operator === 'IELTS USA') {
     return BRITISH_COUNCIL_RAW_SCORE_FORM;
   }
-  if (centre.operator !== 'IDP') return null;
-
-  const subject = `IELTS raw score inquiry — ${centre.name}`;
-  const body = [
-    'Hello IDP Privacy Officer,',
-    '',
-    'I would like to request the raw scores recorded for my IELTS test.',
-    '',
-    'Full legal name:',
-    'Candidate number:',
-    'Test date (YYYY-MM-DD):',
-    `Test centre: ${centre.name}`,
-    `Country or region of test: ${centre.address.country ?? ''}`,
-    'Test module (Academic / General Training / Life Skills):',
-    'Test category (Standard IELTS / UKVI or SELT):',
-    'Modules requested:',
-    'Preferred contact email:',
-    '',
-    'Please let me know what identification or authorization you require to process this request.',
-    '',
-    'Kind regards,',
-    '[Your name]',
-  ].join('\n');
-
-  return `mailto:${IDP_PRIVACY_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  if (centre.operator === 'IDP') return IDP_SCORE_BREAKDOWN_FORM;
+  return null;
 }
