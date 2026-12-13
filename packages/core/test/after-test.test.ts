@@ -90,13 +90,11 @@ test('British Council and IELTS USA use the raw-score request form', () => {
   assert.equal(rawScoreInquiryUrl(centre('IELTS USA', 'US')), form);
 });
 
-test('IDP gets a prefilled privacy-office email with blank personal fields', () => {
-  const url = new URL(rawScoreInquiryUrl(centre('IDP', 'CA', 'Downtown Centre'))!);
-  assert.equal(url.protocol, 'mailto:');
-  assert.equal(url.pathname, 'privacyofficer@idp.com');
-  assert.match(url.searchParams.get('subject') ?? '', /Downtown Centre/);
-  assert.match(url.searchParams.get('body') ?? '', /Candidate number:\n/);
-  assert.match(url.searchParams.get('body') ?? '', /Test centre: Downtown Centre/);
+test('IDP uses its online score breakdown request form', () => {
+  const form = 'https://ielts.idp.com/results/scorebreakdownrequest';
+  assert.equal(rawScoreInquiryUrl(centre('IDP', 'CA')), form);
+  assert.equal(rawScoreInquiryUrl(centre('IDP', 'IN')), form);
+  assert.equal(rawScoreInquiryUrl(centre('IDP', 'CN')), form);
 });
 
 test('unknown operators do not receive a potentially wrong after-test link', () => {
