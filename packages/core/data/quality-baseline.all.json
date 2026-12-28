@@ -1,7 +1,7 @@
 {
   "version": 1,
   "country": "ALL",
-  "centreCount": 1531,
+  "centreCount": 1552,
   "affected": [
     {
       "id": "aeo-islamabad-i-8-markaz",
@@ -29,15 +29,6 @@
       "issues": [
         "warning:location_not_verified",
         "warning:missing_city"
-      ]
-    },
-    {
-      "id": "aeo-karachi-razi-tower-clifton",
-      "country": "PK",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:pending_duplicate_candidate"
       ]
     },
     {
@@ -104,6 +95,15 @@
       "pinnable": true,
       "issues": [
         "warning:legacy_city"
+      ]
+    },
+    {
+      "id": "bc-100",
+      "country": "PH",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
       ]
     },
     {
@@ -197,6 +197,16 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "bc-1158",
+      "country": "AR",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:missing_city",
+        "warning:missing_location"
       ]
     },
     {
@@ -318,6 +328,15 @@
       ]
     },
     {
+      "id": "bc-11875",
+      "country": "GB",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
       "id": "bc-11912",
       "country": "ES",
       "decision": "needs_review",
@@ -433,7 +452,7 @@
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
-        "warning:legacy_city"
+        "warning:unparsed_price"
       ]
     },
     {
@@ -454,7 +473,8 @@
       "pinnable": false,
       "issues": [
         "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:unparsed_price"
       ]
     },
     {
@@ -612,6 +632,15 @@
       ]
     },
     {
+      "id": "bc-12206",
+      "country": "GB",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
       "id": "bc-12207",
       "country": "GB",
       "decision": "needs_review",
@@ -744,13 +773,41 @@
       ]
     },
     {
+      "id": "bc-12319",
+      "country": "TH",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
+      "id": "bc-12323",
+      "country": "TH",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
+      "id": "bc-12324",
+      "country": "TH",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
       "id": "bc-12354",
       "country": "MO",
       "decision": "needs_review",
       "pinnable": false,
       "issues": [
         "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:unparsed_price"
       ]
     },
     {
@@ -825,6 +882,15 @@
     {
       "id": "bc-12398",
       "country": "CA",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
+      "id": "bc-12399",
+      "country": "AE",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
@@ -980,7 +1046,8 @@
       "pinnable": false,
       "issues": [
         "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:unparsed_price"
       ]
     },
     {
@@ -1194,6 +1261,25 @@
     {
       "id": "bc-12986",
       "country": "TH",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
+      "id": "bc-12995",
+      "country": "TN",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "bc-130",
+      "country": "VN",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
@@ -3041,6 +3127,15 @@
       ]
     },
     {
+      "id": "bc-291",
+      "country": "AE",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
       "id": "bc-292",
       "country": "AE",
       "decision": "needs_review",
@@ -3161,15 +3256,6 @@
         "warning:legacy_city",
         "warning:location_not_verified",
         "warning:unparsed_price"
-      ]
-    },
-    {
-      "id": "bc-3298",
-      "country": "DZ",
-      "decision": "needs_review",
-      "pinnable": true,
-      "issues": [
-        "warning:legacy_city"
       ]
     },
     {
@@ -3547,6 +3633,15 @@
       ]
     },
     {
+      "id": "bc-4433",
+      "country": "SG",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
       "id": "bc-467",
       "country": "UZ",
       "decision": "needs_review",
@@ -3842,6 +3937,15 @@
       ]
     },
     {
+      "id": "bc-65",
+      "country": "ID",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
       "id": "bc-6582",
       "country": "AE",
       "decision": "needs_review",
@@ -3877,7 +3981,8 @@
       "pinnable": false,
       "issues": [
         "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:unparsed_price"
       ]
     },
     {
@@ -3957,6 +4062,15 @@
     },
     {
       "id": "bc-67",
+      "country": "ID",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
+      "id": "bc-694",
       "country": "ID",
       "decision": "needs_review",
       "pinnable": true,
@@ -4067,6 +4181,15 @@
       ]
     },
     {
+      "id": "bc-806",
+      "country": "MY",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
+      ]
+    },
+    {
       "id": "bc-810",
       "country": "MY",
       "decision": "needs_review",
@@ -4102,7 +4225,8 @@
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
-        "warning:legacy_city"
+        "warning:legacy_city",
+        "warning:unparsed_price"
       ]
     },
     {
@@ -4122,6 +4246,15 @@
       "issues": [
         "warning:legacy_city",
         "warning:location_not_verified"
+      ]
+    },
+    {
+      "id": "bc-92",
+      "country": "PH",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
       ]
     },
     {
@@ -4151,7 +4284,27 @@
       "pinnable": false,
       "issues": [
         "warning:legacy_city",
-        "warning:location_not_verified"
+        "warning:location_not_verified",
+        "warning:unparsed_price"
+      ]
+    },
+    {
+      "id": "bc-926",
+      "country": "TH",
+      "decision": "needs_review",
+      "pinnable": false,
+      "issues": [
+        "warning:location_not_verified",
+        "warning:missing_city"
+      ]
+    },
+    {
+      "id": "bc-93",
+      "country": "PH",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
       ]
     },
     {
@@ -4180,6 +4333,15 @@
       "pinnable": true,
       "issues": [
         "warning:missing_city"
+      ]
+    },
+    {
+      "id": "bc-9736",
+      "country": "SG",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:unparsed_price"
       ]
     },
     {
@@ -4399,8 +4561,7 @@
       "pinnable": false,
       "issues": [
         "warning:location_not_verified",
-        "warning:missing_city",
-        "warning:pending_duplicate_candidate"
+        "warning:missing_city"
       ]
     },
     {
@@ -4410,8 +4571,7 @@
       "pinnable": false,
       "issues": [
         "warning:location_not_verified",
-        "warning:missing_city",
-        "warning:pending_duplicate_candidate"
+        "warning:missing_city"
       ]
     },
     {
@@ -4762,6 +4922,24 @@
       ]
     },
     {
+      "id": "idp-ielts-bangladesh-banani-compass-education",
+      "country": "BD",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:legacy_city"
+      ]
+    },
+    {
+      "id": "idp-ielts-bangladesh-banani-pie-international-education",
+      "country": "BD",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "idp-ielts-bangladesh-chattagram-penston-english-institute",
       "country": "BD",
       "decision": "needs_review",
@@ -4790,12 +4968,12 @@
       ]
     },
     {
-      "id": "idp-ielts-bangladesh-gulshan-idp-office",
+      "id": "idp-ielts-bangladesh-khulna-momentous-education",
       "country": "BD",
       "decision": "needs_review",
       "pinnable": true,
       "issues": [
-        "warning:missing_city"
+        "warning:legacy_city"
       ]
     },
     {
@@ -5387,6 +5565,15 @@
       ]
     },
     {
+      "id": "idp-ielts-kiribati-betio",
+      "country": "KI",
+      "decision": "needs_review",
+      "pinnable": true,
+      "issues": [
+        "warning:missing_city"
+      ]
+    },
+    {
       "id": "idp-ielts-kuwait-kuwait-university-in-al-shadadiya",
       "country": "KW",
       "decision": "needs_review",
@@ -5459,8 +5646,7 @@
       "pinnable": false,
       "issues": [
         "warning:legacy_city",
-        "warning:location_not_verified",
-        "warning:pending_duplicate_candidate"
+        "warning:location_not_verified"
       ]
     },
     {
@@ -6120,16 +6306,16 @@
   "unresolvedSourceSlugs": [],
   "byCountry": {
     "AE": {
-      "centres": 56,
-      "ready": 23,
-      "needsReview": 33,
+      "centres": 57,
+      "ready": 22,
+      "needsReview": 35,
       "quarantined": 0,
       "nonPinnable": 9,
       "issues": {
-        "legacy_city": 14,
+        "legacy_city": 13,
         "location_not_verified": 9,
         "missing_city": 7,
-        "unparsed_price": 16
+        "unparsed_price": 21
       }
     },
     "AL": {
@@ -6149,14 +6335,16 @@
       "issues": {}
     },
     "AR": {
-      "centres": 6,
+      "centres": 7,
       "ready": 3,
-      "needsReview": 3,
+      "needsReview": 4,
       "quarantined": 0,
-      "nonPinnable": 3,
+      "nonPinnable": 4,
       "issues": {
         "legacy_city": 3,
-        "location_not_verified": 3
+        "location_not_verified": 3,
+        "missing_city": 1,
+        "missing_location": 1
       }
     },
     "AT": {
@@ -6198,13 +6386,13 @@
       "issues": {}
     },
     "BD": {
-      "centres": 42,
-      "ready": 26,
-      "needsReview": 16,
+      "centres": 46,
+      "ready": 28,
+      "needsReview": 18,
       "quarantined": 0,
       "nonPinnable": 3,
       "issues": {
-        "legacy_city": 8,
+        "legacy_city": 10,
         "location_not_verified": 3,
         "missing_city": 2,
         "unparsed_price": 7
@@ -6249,8 +6437,8 @@
       "issues": {}
     },
     "BR": {
-      "centres": 16,
-      "ready": 13,
+      "centres": 18,
+      "ready": 15,
       "needsReview": 3,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -6280,8 +6468,8 @@
       }
     },
     "CA": {
-      "centres": 156,
-      "ready": 57,
+      "centres": 160,
+      "ready": 61,
       "needsReview": 99,
       "quarantined": 0,
       "nonPinnable": 2,
@@ -6365,8 +6553,8 @@
       "issues": {}
     },
     "CY": {
-      "centres": 14,
-      "ready": 10,
+      "centres": 15,
+      "ready": 11,
       "needsReview": 4,
       "quarantined": 0,
       "nonPinnable": 4,
@@ -6404,13 +6592,11 @@
     },
     "DZ": {
       "centres": 2,
-      "ready": 1,
-      "needsReview": 1,
+      "ready": 2,
+      "needsReview": 0,
       "quarantined": 0,
       "nonPinnable": 0,
-      "issues": {
-        "legacy_city": 1
-      }
+      "issues": {}
     },
     "EC": {
       "centres": 4,
@@ -6497,15 +6683,15 @@
     },
     "GB": {
       "centres": 62,
-      "ready": 29,
-      "needsReview": 33,
+      "ready": 27,
+      "needsReview": 35,
       "quarantined": 0,
       "nonPinnable": 7,
       "issues": {
         "location_not_verified": 7,
         "missing_city": 14,
         "missing_contact_information": 1,
-        "unparsed_price": 23
+        "unparsed_price": 25
       }
     },
     "GE": {
@@ -6560,7 +6746,7 @@
       "issues": {
         "legacy_city": 2,
         "missing_city": 4,
-        "unparsed_price": 2
+        "unparsed_price": 3
       }
     },
     "HR": {
@@ -6582,16 +6768,16 @@
       "issues": {}
     },
     "ID": {
-      "centres": 59,
-      "ready": 38,
-      "needsReview": 21,
+      "centres": 62,
+      "ready": 39,
+      "needsReview": 23,
       "quarantined": 0,
       "nonPinnable": 3,
       "issues": {
         "legacy_city": 3,
         "location_not_verified": 3,
         "missing_city": 1,
-        "unparsed_price": 19
+        "unparsed_price": 22
       }
     },
     "IE": {
@@ -6725,6 +6911,16 @@
       "quarantined": 0,
       "nonPinnable": 0,
       "issues": {}
+    },
+    "KI": {
+      "centres": 1,
+      "ready": 0,
+      "needsReview": 1,
+      "quarantined": 0,
+      "nonPinnable": 0,
+      "issues": {
+        "missing_city": 1
+      }
     },
     "KR": {
       "centres": 20,
@@ -6914,7 +7110,7 @@
         "legacy_city": 3,
         "location_not_verified": 3,
         "missing_city": 2,
-        "unparsed_price": 4
+        "unparsed_price": 5
       }
     },
     "MT": {
@@ -6965,14 +7161,14 @@
     },
     "MY": {
       "centres": 31,
-      "ready": 17,
-      "needsReview": 14,
+      "ready": 16,
+      "needsReview": 15,
       "quarantined": 0,
       "nonPinnable": 3,
       "issues": {
         "legacy_city": 4,
         "location_not_verified": 3,
-        "unparsed_price": 12
+        "unparsed_price": 13
       }
     },
     "MZ": {
@@ -7037,8 +7233,8 @@
       }
     },
     "NZ": {
-      "centres": 9,
-      "ready": 6,
+      "centres": 10,
+      "ready": 7,
       "needsReview": 3,
       "quarantined": 0,
       "nonPinnable": 1,
@@ -7083,8 +7279,8 @@
     },
     "PH": {
       "centres": 47,
-      "ready": 24,
-      "needsReview": 23,
+      "ready": 21,
+      "needsReview": 26,
       "quarantined": 0,
       "nonPinnable": 1,
       "issues": {
@@ -7092,13 +7288,13 @@
         "location_not_verified": 1,
         "missing_city": 2,
         "pending_duplicate_candidate": 2,
-        "unparsed_price": 18
+        "unparsed_price": 21
       }
     },
     "PK": {
       "centres": 65,
-      "ready": 35,
-      "needsReview": 30,
+      "ready": 36,
+      "needsReview": 29,
       "quarantined": 0,
       "nonPinnable": 10,
       "issues": {
@@ -7106,7 +7302,6 @@
         "location_not_verified": 10,
         "missing_city": 7,
         "missing_contact_information": 1,
-        "pending_duplicate_candidate": 2,
         "unparsed_price": 18
       }
     },
@@ -7214,12 +7409,13 @@
     },
     "SG": {
       "centres": 4,
-      "ready": 3,
-      "needsReview": 1,
+      "ready": 1,
+      "needsReview": 3,
       "quarantined": 0,
       "nonPinnable": 0,
       "issues": {
-        "legacy_city": 1
+        "legacy_city": 1,
+        "unparsed_price": 2
       }
     },
     "SI": {
@@ -7273,15 +7469,16 @@
       }
     },
     "TH": {
-      "centres": 39,
-      "ready": 25,
-      "needsReview": 14,
+      "centres": 40,
+      "ready": 22,
+      "needsReview": 18,
       "quarantined": 0,
-      "nonPinnable": 4,
+      "nonPinnable": 5,
       "issues": {
         "legacy_city": 4,
-        "location_not_verified": 4,
-        "unparsed_price": 10
+        "location_not_verified": 5,
+        "missing_city": 1,
+        "unparsed_price": 14
       }
     },
     "TJ": {
@@ -7292,15 +7489,23 @@
       "nonPinnable": 0,
       "issues": {}
     },
-    "TN": {
-      "centres": 3,
+    "TL": {
+      "centres": 1,
       "ready": 1,
-      "needsReview": 2,
+      "needsReview": 0,
       "quarantined": 0,
-      "nonPinnable": 2,
+      "nonPinnable": 0,
+      "issues": {}
+    },
+    "TN": {
+      "centres": 4,
+      "ready": 1,
+      "needsReview": 3,
+      "quarantined": 0,
+      "nonPinnable": 3,
       "issues": {
-        "location_not_verified": 2,
-        "missing_city": 2
+        "location_not_verified": 3,
+        "missing_city": 3
       }
     },
     "TO": {
@@ -7394,8 +7599,7 @@
       "issues": {
         "legacy_city": 9,
         "location_not_verified": 10,
-        "missing_city": 6,
-        "pending_duplicate_candidate": 2
+        "missing_city": 6
       }
     },
     "VE": {
@@ -7408,15 +7612,15 @@
     },
     "VN": {
       "centres": 62,
-      "ready": 33,
-      "needsReview": 29,
+      "ready": 32,
+      "needsReview": 30,
       "quarantined": 0,
       "nonPinnable": 8,
       "issues": {
         "legacy_city": 5,
         "location_not_verified": 8,
         "missing_city": 4,
-        "unparsed_price": 21
+        "unparsed_price": 22
       }
     },
     "XK": {

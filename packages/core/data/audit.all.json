@@ -1,77 +1,377 @@
 {
-  "generatedAt": "2026-12-21T13:04:25.850Z",
+  "generatedAt": "2026-12-28T14:22:43.209Z",
   "quality": {
-    "generatedAt": "2026-12-21T13:04:25.850Z",
+    "generatedAt": "2026-12-28T14:22:43.209Z",
     "country": "ALL",
     "summary": {
-      "centresAnalysed": 1531,
-      "newSourcePages": 5,
-      "newCentres": 2,
-      "readyNewCentres": 0,
-      "newCentresNeedingReview": 2,
+      "centresAnalysed": 1552,
+      "newSourcePages": 24,
+      "newCentres": 21,
+      "readyNewCentres": 16,
+      "newCentresNeedingReview": 5,
       "quarantinedNewCentres": 0,
       "unresolvedNewSourcePages": 0,
       "ongoingUnresolvedSourcePages": 0,
-      "failedPreviouslyKnownSourcePages": 0,
+      "failedPreviouslyKnownSourcePages": 47,
       "newSourcePagesMergedIntoExistingCentres": 3,
-      "nonPinnableLocationsAcrossDataset": 239,
+      "nonPinnableLocationsAcrossDataset": 242,
       "issuesAcrossDataset": {
         "error": 4,
-        "warning": 902,
+        "warning": 928,
         "info": 47
       }
     },
     "discovery": {
       "newSourceSlugs": [
-        "british-council-be-yldz-eitim",
-        "british-council-cardiff-celt-ioc-international-house-trust-assessment-ihta",
-        "british-council-les-ateliers-fl-paris-4",
-        "british-council-macau-productivity-and-technology-transfer-center",
-        "british-council-tsim-sha-tsui"
+        "british-council-bahrain-institute-of-banking-and-finance",
+        "british-council-branditall-gem-institute",
+        "british-council-canadian-college-of-technology-and-trades",
+        "british-council-infoplus",
+        "british-council-khon-kaen-university-international-college",
+        "british-council-main-office",
+        "british-council-rosario-examinations-centre",
+        "british-council-sao-paulo-open-centre",
+        "british-council-timmins-college-boreal-timmins-campus",
+        "british-council-united-arab-emirates-university-uae-university",
+        "centennial-college-progress-campus",
+        "ces-exams-kitchener",
+        "ialf-bali-universitas-lambung-mangkurat-banjarmasin",
+        "idp-ielts-bangladesh-banani-pie-international-education",
+        "idp-ielts-bangladesh-bogura-bilingual-learning-center",
+        "idp-ielts-bangladesh-siddheswari-pie-international-education",
+        "idp-ielts-bangladesh-uttara-pie-international-education",
+        "idp-ielts-indonesia-specta",
+        "idp-ielts-indonesia-your-english-school-palembang",
+        "idp-ielts-kiribati-betio",
+        "idp-ielts-new-zealand-palmerston-north",
+        "ielts-cyprus-dr-suat-kyrenia-college",
+        "winner-idiomas",
+        "winner-idiomas-goiania"
       ],
       "unresolvedNewSourcePages": [],
       "ongoingUnresolvedSourcePages": [],
-      "failedPreviouslyKnownSourcePages": [],
+      "failedPreviouslyKnownSourcePages": [
+        {
+          "slug": "british-council-brited-colegio-britanico-de-costa-rica",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-brited-colegio-britanico-de-costa-rica after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-brited-colegio-britanico-de-costa-rica",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-british-language-training-centre-pullman-brussels-centre-midi",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-british-language-training-centre-pullman-brussels-centre-midi after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-british-language-training-centre-pullman-brussels-centre-midi",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-doubletree-by-hilton-hotel-istanbul-moda",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-doubletree-by-hilton-hotel-istanbul-moda after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-doubletree-by-hilton-hotel-istanbul-moda",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-future-university-in-egypt",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-future-university-in-egypt after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-future-university-in-egypt",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-godfrey-okoye-university-enugu",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-godfrey-okoye-university-enugu after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-godfrey-okoye-university-enugu",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-jantar-international-house-split-jantar-ljubljana",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-jantar-international-house-split-jantar-ljubljana after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-jantar-international-house-split-jantar-ljubljana",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-komar-university",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-komar-university after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-komar-university",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-lillangues",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-lillangues after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-lillangues",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-magok-daekyo-language-square",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-magok-daekyo-language-square after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-magok-daekyo-language-square",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-mauritius-2",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-mauritius-2 after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-mauritius-2",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-mind-smart-review-center",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-mind-smart-review-center after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-mind-smart-review-center",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-newton-university-prague",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-newton-university-prague after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-newton-university-prague",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-nostalgia-institute-hq",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-nostalgia-institute-hq after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-nostalgia-institute-hq",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-prepmyenglish-brotteaux",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-prepmyenglish-brotteaux after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-prepmyenglish-brotteaux",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-presidential-school-in-gulistan",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-presidential-school-in-gulistan after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-presidential-school-in-gulistan",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-royal-mira-all-saints-international-school",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-royal-mira-all-saints-international-school after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-royal-mira-all-saints-international-school",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-sekolah-kristen-immanuel",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-sekolah-kristen-immanuel after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-sekolah-kristen-immanuel",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-talal-abu-ghazaleh-university",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-talal-abu-ghazaleh-university after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-talal-abu-ghazaleh-university",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-tiempo-business-centre",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-tiempo-business-centre after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-tiempo-business-centre",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-uninter-curitiba",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-uninter-curitiba after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-uninter-curitiba",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "british-council-universidad-intercontinental-de-la-empresa-campus-vigo",
+          "error": "Failed to fetch https://ielts.org/test-centres/british-council-universidad-intercontinental-de-la-empresa-campus-vigo after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-universidad-intercontinental-de-la-empresa-campus-vigo",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "buenos-aires-life-skills",
+          "error": "Failed to fetch https://ielts.org/test-centres/buenos-aires-life-skills after 1 attempt: HTTP 404 for https://ielts.org/test-centres/buenos-aires-life-skills",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "clifton-karachiukvi-life-skills",
+          "error": "Failed to fetch https://ielts.org/test-centres/clifton-karachiukvi-life-skills after 1 attempt: HTTP 404 for https://ielts.org/test-centres/clifton-karachiukvi-life-skills",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "edu-action-tashkent-ielts-zone",
+          "error": "Failed to fetch https://ielts.org/test-centres/edu-action-tashkent-ielts-zone after 1 attempt: HTTP 404 for https://ielts.org/test-centres/edu-action-tashkent-ielts-zone",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "ialf-universitas-mataram",
+          "error": "Failed to fetch https://ielts.org/test-centres/ialf-universitas-mataram after 1 attempt: HTTP 404 for https://ielts.org/test-centres/ialf-universitas-mataram",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-education-limited-cebu-life-skills",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-education-limited-cebu-life-skills after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-education-limited-cebu-life-skills",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-abu-dhabi-military-camp-sweihan",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-abu-dhabi-military-camp-sweihan after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-abu-dhabi-military-camp-sweihan",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-abuja-ls",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-abuja-ls after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-abuja-ls",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-bangladesh-banani-pie-education",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-bangladesh-banani-pie-education after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-bangladesh-banani-pie-education",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-bangladesh-siddheswari-pie-education",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-bangladesh-siddheswari-pie-education after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-bangladesh-siddheswari-pie-education",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-bangladesh-uttara-pie-education",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-bangladesh-uttara-pie-education after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-bangladesh-uttara-pie-education",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-egypt-sheikh-zayed",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-egypt-sheikh-zayed after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-egypt-sheikh-zayed",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-indonesia-kaplan",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-indonesia-kaplan after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-indonesia-kaplan",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-indonesia-spk-kinderfield-highfield-school-cirebon",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-indonesia-spk-kinderfield-highfield-school-cirebon after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-indonesia-spk-kinderfield-highfield-school-cirebon",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-malaysia-melaka-international-school-johor-bahru-inactive",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-malaysia-melaka-international-school-johor-bahru-inactive after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-malaysia-melaka-international-school-johor-bahru-inactive",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-malaysia-northern-kuala-lumpur-international-college",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-malaysia-northern-kuala-lumpur-international-college after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-malaysia-northern-kuala-lumpur-international-college",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-pakistan-aeo-karachi-razi-tower-clifton after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-pakistan-ziauddin-university",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-pakistan-ziauddin-university after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-pakistan-ziauddin-university",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-philippines-ev-academy-cebu",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-philippines-ev-academy-cebu after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-philippines-ev-academy-cebu",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-tonga-nukualofa",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-tonga-nukualofa after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-tonga-nukualofa",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-ielts-victoria-island",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-victoria-island after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-victoria-island",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "idp-oman-al-madina-plaza",
+          "error": "Failed to fetch https://ielts.org/test-centres/idp-oman-al-madina-plaza after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-oman-al-madina-plaza",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "ielts-cyprus-the-american-college-kyrenia-north",
+          "error": "Failed to fetch https://ielts.org/test-centres/ielts-cyprus-the-american-college-kyrenia-north after 1 attempt: HTTP 404 for https://ielts.org/test-centres/ielts-cyprus-the-american-college-kyrenia-north",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "life-skills-a1b1-idp-karachi-official-main-centre-speaking-and-listening-test",
+          "error": "Failed to fetch https://ielts.org/test-centres/life-skills-a1b1-idp-karachi-official-main-centre-speaking-and-listening-test after 1 attempt: HTTP 404 for https://ielts.org/test-centres/life-skills-a1b1-idp-karachi-official-main-centre-speaking-and-listening-test",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "saskatchewan-polytechnic-regina",
+          "error": "Failed to fetch https://ielts.org/test-centres/saskatchewan-polytechnic-regina after 1 attempt: HTTP 404 for https://ielts.org/test-centres/saskatchewan-polytechnic-regina",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "the-anglo-mexican-foundation-guadalajara",
+          "error": "Failed to fetch https://ielts.org/test-centres/the-anglo-mexican-foundation-guadalajara after 1 attempt: HTTP 404 for https://ielts.org/test-centres/the-anglo-mexican-foundation-guadalajara",
+          "disposition": "retryable"
+        },
+        {
+          "slug": "the-anglo-mexican-foundation-tlalnepantla",
+          "error": "Failed to fetch https://ielts.org/test-centres/the-anglo-mexican-foundation-tlalnepantla after 1 attempt: HTTP 404 for https://ielts.org/test-centres/the-anglo-mexican-foundation-tlalnepantla",
+          "disposition": "retryable"
+        }
+      ],
       "mergedIntoExistingCentres": [
         {
-          "slug": "british-council-be-yldz-eitim",
-          "centreId": "bc-408",
-          "centreName": "British Council, Study Global"
+          "slug": "british-council-bahrain-institute-of-banking-and-finance",
+          "centreId": "bc-994",
+          "centreName": "British Council Bahrain"
         },
         {
-          "slug": "british-council-cardiff-celt-ioc-international-house-trust-assessment-ihta",
-          "centreId": "bc-12256",
-          "centreName": "British Council, Cardiff Celt IOC - International House Trust Assessment IHTA"
+          "slug": "british-council-main-office",
+          "centreId": "bc-3298",
+          "centreName": "British Council - Main Office"
         },
         {
-          "slug": "british-council-les-ateliers-fl-paris-4",
-          "centreId": "bc-945",
-          "centreName": "British Council Paris"
+          "slug": "british-council-sao-paulo-open-centre",
+          "centreId": "bc-1159",
+          "centreName": "British Council Office"
         }
       ]
     },
     "newCentres": [
       {
-        "id": "bc-13787",
-        "name": "British Council - Tsim Sha Tsui",
+        "id": "bc-13447",
+        "name": "British Council, Branditall GEM Institute",
         "isNew": true,
-        "decision": "needs_review",
+        "decision": "ready",
         "publishableBefore": true,
         "publishableAfter": true,
         "signals": {
           "sourceSlugs": [
-            "british-council-tsim-sha-tsui"
+            "british-council-branditall-gem-institute"
           ],
           "sourceCount": 1,
           "operator": "British Council",
           "operatorSource": "booking_domain",
-          "country": "HK",
-          "city": null,
-          "citySource": null,
+          "country": "TL",
+          "city": "Díli",
+          "citySource": "geocoder",
           "offeringCount": 2,
           "pricedOfferingCount": 2,
-          "unparsedPriceCount": 2,
-          "currencies": [],
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "USD"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "venue_name"
+            ],
+            "agreementKm": 0.097,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "bc-13437",
+        "name": "British Council, Canadian College of Technology and Trades",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "british-council-canadian-college-of-technology-and-trades"
+          ],
+          "sourceCount": 1,
+          "operator": "British Council",
+          "operatorSource": "booking_domain",
+          "country": "CA",
+          "city": "Niagara Region",
+          "citySource": "address_rule",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "CAD"
+          ],
           "contactValueCount": 1,
           "location": {
             "present": true,
@@ -89,56 +389,43 @@
           },
           "pendingDuplicateSlugs": []
         },
-        "issues": [
-          {
-            "code": "missing_city",
-            "severity": "warning",
-            "action": "review",
-            "message": "The global address rules and verified geocoder did not produce a city."
-          },
-          {
-            "code": "unparsed_price",
-            "severity": "warning",
-            "action": "review",
-            "message": "2 source price string(s) are visible but unavailable for numeric sorting/filtering."
-          }
-        ],
-        "automatedActions": [
-          "review"
-        ]
+        "issues": [],
+        "automatedActions": []
       },
       {
-        "id": "bc-13152",
-        "name": "British Council, Macau Productivity and Technology Transfer Center",
+        "id": "bc-12995",
+        "name": "British Council, InfoPlus",
         "isNew": true,
         "decision": "needs_review",
         "publishableBefore": true,
         "publishableAfter": true,
         "signals": {
           "sourceSlugs": [
-            "british-council-macau-productivity-and-technology-transfer-center"
+            "british-council-infoplus"
           ],
           "sourceCount": 1,
           "operator": "British Council",
           "operatorSource": "booking_domain",
-          "country": "MO",
+          "country": "TN",
           "city": null,
           "citySource": null,
           "offeringCount": 2,
           "pricedOfferingCount": 2,
-          "unparsedPriceCount": 2,
-          "currencies": [],
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "TND"
+          ],
           "contactValueCount": 1,
           "location": {
             "present": true,
             "pinnable": false,
             "precision": "approximate",
-            "verification": "approximate",
+            "verification": "conflicted",
             "evidencePaths": [
               "address",
               "venue_name"
             ],
-            "agreementKm": 0.836,
+            "agreementKm": 57.929,
             "origin": "google_maps_platform",
             "displayRights": "google_maps_only",
             "appleDisplayable": false
@@ -153,10 +440,63 @@
             "message": "The global address rules and verified geocoder did not produce a city."
           },
           {
-            "code": "unparsed_price",
+            "code": "location_not_verified",
+            "severity": "warning",
+            "action": "suppress_map_pin",
+            "message": "Location is conflicted; precise pin display remains disabled."
+          }
+        ],
+        "automatedActions": [
+          "review",
+          "suppress_map_pin"
+        ]
+      },
+      {
+        "id": "bc-926",
+        "name": "British Council, Khon Kaen University International College",
+        "isNew": true,
+        "decision": "needs_review",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "british-council-khon-kaen-university-international-college"
+          ],
+          "sourceCount": 1,
+          "operator": "British Council",
+          "operatorSource": "booking_domain",
+          "country": "TH",
+          "city": null,
+          "citySource": null,
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "THB"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": false,
+            "precision": "approximate",
+            "verification": "approximate",
+            "evidencePaths": [
+              "address",
+              "venue_name"
+            ],
+            "agreementKm": 0.572,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [
+          {
+            "code": "missing_city",
             "severity": "warning",
             "action": "review",
-            "message": "2 source price string(s) are visible but unavailable for numeric sorting/filtering."
+            "message": "The global address rules and verified geocoder did not produce a city."
           },
           {
             "code": "location_not_verified",
@@ -169,6 +509,768 @@
           "review",
           "suppress_map_pin"
         ]
+      },
+      {
+        "id": "bc-1158",
+        "name": "British Council, Rosario Examinations Centre",
+        "isNew": true,
+        "decision": "needs_review",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "british-council-rosario-examinations-centre"
+          ],
+          "sourceCount": 1,
+          "operator": "British Council",
+          "operatorSource": "booking_domain",
+          "country": "AR",
+          "city": null,
+          "citySource": null,
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "USD"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": false,
+            "pinnable": false,
+            "precision": null,
+            "verification": null,
+            "evidencePaths": [],
+            "agreementKm": null,
+            "origin": null,
+            "displayRights": null,
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [
+          {
+            "code": "missing_city",
+            "severity": "warning",
+            "action": "review",
+            "message": "The global address rules and verified geocoder did not produce a city."
+          },
+          {
+            "code": "missing_location",
+            "severity": "warning",
+            "action": "suppress_map_pin",
+            "message": "No location candidate survived validation; the centre remains listable by address."
+          }
+        ],
+        "automatedActions": [
+          "review",
+          "suppress_map_pin"
+        ]
+      },
+      {
+        "id": "bc-13831",
+        "name": "British Council, Timmins - College Boreal - Timmins Campus",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "british-council-timmins-college-boreal-timmins-campus"
+          ],
+          "sourceCount": 1,
+          "operator": "British Council",
+          "operatorSource": "booking_domain",
+          "country": "CA",
+          "city": "Timmins",
+          "citySource": "address_rule",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "CAD"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.065,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "bc-12533",
+        "name": "British Council, United Arab Emirates University - UAE University",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "british-council-united-arab-emirates-university-uae-university"
+          ],
+          "sourceCount": 1,
+          "operator": "British Council",
+          "operatorSource": "booking_domain",
+          "country": "AE",
+          "city": "Al Ain",
+          "citySource": "geocoder",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "AED"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "venue_name"
+            ],
+            "agreementKm": 0,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "centennial-college-progress-campus",
+        "name": "Centennial College - Progress Campus",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "centennial-college-progress-campus"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "CA",
+          "city": "Scarborough",
+          "citySource": "address_rule",
+          "offeringCount": 4,
+          "pricedOfferingCount": 4,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "CAD"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.144,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "ces-exams-kitchener",
+        "name": "CES Exams - Kitchener",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "ces-exams-kitchener"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "CA",
+          "city": "Kitchener",
+          "citySource": "address_rule",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "CAD"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.053,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "ialf-bali-universitas-lambung-mangkurat-banjarmasin",
+        "name": "IALF Bali - Universitas Lambung Mangkurat Banjarmasin",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "ialf-bali-universitas-lambung-mangkurat-banjarmasin"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "ID",
+          "city": "Kota Banjarmasin",
+          "citySource": "geocoder",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "IDR"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "street",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.067,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "idp-ielts-bangladesh-banani-pie-international-education",
+        "name": "IDP IELTS Bangladesh Banani - PIE International Education",
+        "isNew": true,
+        "decision": "needs_review",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "idp-ielts-bangladesh-banani-pie-international-education"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "BD",
+          "city": null,
+          "citySource": null,
+          "offeringCount": 4,
+          "pricedOfferingCount": 4,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "BDT"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "street",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.108,
+            "origin": "ielts_org",
+            "displayRights": "provider_review_required",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [
+          {
+            "code": "missing_city",
+            "severity": "warning",
+            "action": "review",
+            "message": "The global address rules and verified geocoder did not produce a city."
+          }
+        ],
+        "automatedActions": [
+          "review"
+        ]
+      },
+      {
+        "id": "idp-ielts-bangladesh-bogura-bilingual-learning-center",
+        "name": "IDP IELTS Bangladesh Bogura - Bilingual Learning Center",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "idp-ielts-bangladesh-bogura-bilingual-learning-center"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "BD",
+          "city": "Bogura",
+          "citySource": "geocoder",
+          "offeringCount": 4,
+          "pricedOfferingCount": 4,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "BDT"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.053,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "idp-ielts-bangladesh-uttara-pie-international-education",
+        "name": "IDP IELTS Bangladesh Uttara - PIE International Education",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "idp-ielts-bangladesh-uttara-pie-international-education"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "BD",
+          "city": "Dhaka",
+          "citySource": "geocoder",
+          "offeringCount": 4,
+          "pricedOfferingCount": 4,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "BDT"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.085,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "idp-ielts-bangladesh-siddheswari-pie-international-education",
+        "name": "IDP IELTS Bangladesh Siddheswari - PIE International Education",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "idp-ielts-bangladesh-siddheswari-pie-international-education"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "BD",
+          "city": "Dhaka",
+          "citySource": "geocoder",
+          "offeringCount": 4,
+          "pricedOfferingCount": 4,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "BDT"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "page_embed",
+              "venue_name"
+            ],
+            "agreementKm": 0.015,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "idp-ielts-indonesia-specta",
+        "name": "IDP IELTS Indonesia - Specta",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "idp-ielts-indonesia-specta"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "ID",
+          "city": "Jakarta Utara",
+          "citySource": "geocoder",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "IDR"
+          ],
+          "contactValueCount": 3,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.056,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "idp-ielts-indonesia-your-english-school-palembang",
+        "name": "IDP IELTS Indonesia - Your English School Palembang",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "idp-ielts-indonesia-your-english-school-palembang"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "ID",
+          "city": "Kota Palembang",
+          "citySource": "geocoder",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "IDR"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.173,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "idp-ielts-kiribati-betio",
+        "name": "IDP IELTS Kiribati - Betio",
+        "isNew": true,
+        "decision": "needs_review",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "idp-ielts-kiribati-betio"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "KI",
+          "city": null,
+          "citySource": null,
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "AUD"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "street",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.043,
+            "origin": "ielts_org",
+            "displayRights": "provider_review_required",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [
+          {
+            "code": "missing_city",
+            "severity": "warning",
+            "action": "review",
+            "message": "The global address rules and verified geocoder did not produce a city."
+          }
+        ],
+        "automatedActions": [
+          "review"
+        ]
+      },
+      {
+        "id": "idp-ielts-new-zealand-palmerston-north",
+        "name": "IDP IELTS New Zealand - Palmerston North",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "idp-ielts-new-zealand-palmerston-north"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "NZ",
+          "city": "Palmerston North",
+          "citySource": "geocoder",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "NZD"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.024,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "ielts-cyprus-dr-suat-kyrenia-college",
+        "name": "IELTS Cyprus - Dr. Suat Kyrenia College",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "ielts-cyprus-dr-suat-kyrenia-college"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "CY",
+          "city": "Ozanköy",
+          "citySource": "geocoder",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "EUR"
+          ],
+          "contactValueCount": 2,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "street",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "winner-idiomas",
+        "name": "Winner Idiomas",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "winner-idiomas"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "BR",
+          "city": "Pinheiros",
+          "citySource": "geocoder",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "BRL"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.013,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
+      },
+      {
+        "id": "winner-idiomas-goiania",
+        "name": "Winner Idiomas Goiania",
+        "isNew": true,
+        "decision": "ready",
+        "publishableBefore": true,
+        "publishableAfter": true,
+        "signals": {
+          "sourceSlugs": [
+            "winner-idiomas-goiania"
+          ],
+          "sourceCount": 1,
+          "operator": "IDP",
+          "operatorSource": "booking_domain",
+          "country": "BR",
+          "city": "Setor Marista",
+          "citySource": "geocoder",
+          "offeringCount": 2,
+          "pricedOfferingCount": 2,
+          "unparsedPriceCount": 0,
+          "currencies": [
+            "BRL"
+          ],
+          "contactValueCount": 1,
+          "location": {
+            "present": true,
+            "pinnable": true,
+            "precision": "rooftop",
+            "verification": "verified",
+            "evidencePaths": [
+              "address",
+              "page_embed"
+            ],
+            "agreementKm": 0.025,
+            "origin": "google_maps_platform",
+            "displayRights": "google_maps_only",
+            "appleDisplayable": false
+          },
+          "pendingDuplicateSlugs": []
+        },
+        "issues": [],
+        "automatedActions": []
       }
     ],
     "deferredChecks": [
@@ -180,42 +1282,42 @@
     "remediation": {
       "enabled": true,
       "limit": 100,
-      "candidates": 349,
+      "candidates": 339,
       "attempted": 100,
       "accepted": 1,
       "unchanged": 99,
       "rejected": 0,
       "skippedAdmin": 0,
-      "skippedOverLimit": 249,
+      "skippedOverLimit": 239,
       "unresolvedPagesRetried": 0,
-      "pendingDuplicatesEvaluated": 4,
+      "pendingDuplicatesEvaluated": 2,
       "providerCalls": {
         "before": {
-          "google": 5,
-          "googlePlaces": 7,
+          "google": 32,
+          "googlePlaces": 67,
           "nominatim": 0,
-          "amap": 9,
-          "amapPlaces": 0,
-          "mappls": 10,
-          "cacheHits": 799,
+          "amap": 22,
+          "amapPlaces": 13,
+          "mappls": 4,
+          "cacheHits": 725,
           "budgetSkips": 0
         },
         "after": {
-          "google": 105,
-          "googlePlaces": 251,
+          "google": 132,
+          "googlePlaces": 305,
           "nominatim": 0,
-          "amap": 95,
-          "amapPlaces": 49,
-          "mappls": 10,
-          "cacheHits": 799,
+          "amap": 107,
+          "amapPlaces": 61,
+          "mappls": 4,
+          "cacheHits": 725,
           "budgetSkips": 0
         },
         "delta": {
           "google": 100,
-          "googlePlaces": 244,
+          "googlePlaces": 238,
           "nominatim": 0,
-          "amap": 86,
-          "amapPlaces": 49,
+          "amap": 85,
+          "amapPlaces": 48,
           "mappls": 0,
           "cacheHits": 0,
           "budgetSkips": 0
@@ -223,43 +1325,96 @@
       },
       "attempts": [
         {
-          "id": "bc-13152",
-          "name": "British Council, Macau Productivity and Technology Transfer Center",
-          "country": "MO",
+          "id": "bc-1158",
+          "name": "British Council, Rosario Examinations Centre",
+          "country": "AR",
+          "targetedIssues": [
+            "missing_city",
+            "missing_location"
+          ],
+          "beforeIssues": [
+            "missing_city",
+            "missing_location"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "missing_city",
+            "missing_location"
+          ],
+          "changedFields": []
+        },
+        {
+          "id": "bc-12995",
+          "name": "British Council, InfoPlus",
+          "country": "TN",
           "targetedIssues": [
             "missing_city",
             "location_not_verified"
           ],
           "beforeIssues": [
             "location_not_verified",
-            "missing_city",
-            "unparsed_price"
+            "missing_city"
           ],
           "outcome": "unchanged",
           "reason": "The available evidence produced the same canonical result.",
           "afterIssues": [
             "location_not_verified",
-            "missing_city",
-            "unparsed_price"
+            "missing_city"
           ],
           "changedFields": []
         },
         {
-          "id": "bc-13787",
-          "name": "British Council - Tsim Sha Tsui",
-          "country": "HK",
+          "id": "bc-926",
+          "name": "British Council, Khon Kaen University International College",
+          "country": "TH",
           "targetedIssues": [
-            "missing_city"
+            "missing_city",
+            "location_not_verified"
           ],
           "beforeIssues": [
-            "missing_city",
-            "unparsed_price"
+            "location_not_verified",
+            "missing_city"
           ],
           "outcome": "unchanged",
           "reason": "The available evidence produced the same canonical result.",
           "afterIssues": [
-            "missing_city",
-            "unparsed_price"
+            "location_not_verified",
+            "missing_city"
+          ],
+          "changedFields": []
+        },
+        {
+          "id": "idp-ielts-bangladesh-banani-pie-international-education",
+          "name": "IDP IELTS Bangladesh Banani - PIE International Education",
+          "country": "BD",
+          "targetedIssues": [
+            "missing_city"
+          ],
+          "beforeIssues": [
+            "missing_city"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "missing_city"
+          ],
+          "changedFields": []
+        },
+        {
+          "id": "idp-ielts-kiribati-betio",
+          "name": "IDP IELTS Kiribati - Betio",
+          "country": "KI",
+          "targetedIssues": [
+            "missing_city"
+          ],
+          "beforeIssues": [
+            "missing_city"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "missing_city"
           ],
           "changedFields": []
         },
@@ -640,6 +1795,28 @@
           "changedFields": []
         },
         {
+          "id": "bc-11969",
+          "name": "British Council, Zayed University Dubai",
+          "country": "AE",
+          "targetedIssues": [
+            "legacy_city",
+            "location_not_verified"
+          ],
+          "beforeIssues": [
+            "legacy_city",
+            "location_not_verified",
+            "unparsed_price"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "legacy_city",
+            "location_not_verified",
+            "unparsed_price"
+          ],
+          "changedFields": []
+        },
+        {
           "id": "bc-6603",
           "name": "British Council, Zayed University Abu Dhabi",
           "country": "AE",
@@ -662,52 +1839,74 @@
           "changedFields": []
         },
         {
-          "id": "edu-action-tashkent-ielts-zone",
-          "name": "Edu Action Tashkent - IELTS Zone",
-          "country": "UZ",
+          "id": "bc-6604",
+          "name": "British Council Test Venue - Mohammed Bin Zayed Al Ain University",
+          "country": "AE",
           "targetedIssues": [
-            "missing_city",
+            "legacy_city",
             "location_not_verified"
           ],
           "beforeIssues": [
+            "legacy_city",
             "location_not_verified",
-            "missing_city",
-            "pending_duplicate_candidate"
+            "unparsed_price"
           ],
           "outcome": "unchanged",
           "reason": "The available evidence produced the same canonical result.",
           "afterIssues": [
+            "legacy_city",
             "location_not_verified",
-            "missing_city",
-            "pending_duplicate_candidate"
-          ],
-          "changedFields": []
-        },
-        {
-          "id": "edu-action-tashkent-inha",
-          "name": "Edu Action Tashkent - INHA",
-          "country": "UZ",
-          "targetedIssues": [
-            "missing_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "location_not_verified",
-            "missing_city",
-            "pending_duplicate_candidate"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "location_not_verified",
-            "missing_city",
-            "pending_duplicate_candidate"
+            "unparsed_price"
           ],
           "changedFields": []
         },
         {
           "id": "bc-11753",
           "name": "British Council, Macau University of Science and Technology",
+          "country": "MO",
+          "targetedIssues": [
+            "missing_city",
+            "location_not_verified"
+          ],
+          "beforeIssues": [
+            "location_not_verified",
+            "missing_city",
+            "unparsed_price"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "location_not_verified",
+            "missing_city",
+            "unparsed_price"
+          ],
+          "changedFields": []
+        },
+        {
+          "id": "bc-12354",
+          "name": "British Council, Gallant Computer Company",
+          "country": "MO",
+          "targetedIssues": [
+            "legacy_city",
+            "location_not_verified"
+          ],
+          "beforeIssues": [
+            "legacy_city",
+            "location_not_verified",
+            "unparsed_price"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "legacy_city",
+            "location_not_verified",
+            "unparsed_price"
+          ],
+          "changedFields": []
+        },
+        {
+          "id": "bc-13152",
+          "name": "British Council, Macau Productivity and Technology Transfer Center",
           "country": "MO",
           "targetedIssues": [
             "missing_city",
@@ -812,28 +2011,6 @@
             "location_not_verified",
             "missing_city",
             "unparsed_price"
-          ],
-          "changedFields": []
-        },
-        {
-          "id": "idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
-          "name": "IDP IELTS Pakistan - AEO Karachi - Razi Tower Clifton",
-          "country": "PK",
-          "targetedIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "legacy_city",
-            "location_not_verified",
-            "pending_duplicate_candidate"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "legacy_city",
-            "location_not_verified",
-            "pending_duplicate_candidate"
           ],
           "changedFields": []
         },
@@ -992,6 +2169,28 @@
           "changedFields": []
         },
         {
+          "id": "bc-925",
+          "name": "British Council, Alisttest Korat branch",
+          "country": "TH",
+          "targetedIssues": [
+            "legacy_city",
+            "location_not_verified"
+          ],
+          "beforeIssues": [
+            "legacy_city",
+            "location_not_verified",
+            "unparsed_price"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "legacy_city",
+            "location_not_verified",
+            "unparsed_price"
+          ],
+          "changedFields": []
+        },
+        {
           "id": "bc-13801",
           "name": "British Council, World English Reviews",
           "country": "PH",
@@ -1058,6 +2257,28 @@
           "changedFields": []
         },
         {
+          "id": "bc-12977",
+          "name": "British Council, CUQ Ulster University",
+          "country": "QA",
+          "targetedIssues": [
+            "legacy_city",
+            "location_not_verified"
+          ],
+          "beforeIssues": [
+            "legacy_city",
+            "location_not_verified",
+            "unparsed_price"
+          ],
+          "outcome": "unchanged",
+          "reason": "The available evidence produced the same canonical result.",
+          "afterIssues": [
+            "legacy_city",
+            "location_not_verified",
+            "unparsed_price"
+          ],
+          "changedFields": []
+        },
+        {
           "id": "bc-13320",
           "name": "British Council, Iverson Kuala Lumpur Branch 2",
           "country": "MY",
@@ -1102,9 +2323,9 @@
           "changedFields": []
         },
         {
-          "id": "bc-12977",
-          "name": "British Council, CUQ Ulster University",
-          "country": "QA",
+          "id": "bc-12515",
+          "name": "British Council, London School of Accountancy and Finance",
+          "country": "ID",
           "targetedIssues": [
             "legacy_city",
             "location_not_verified"
@@ -1634,27 +2855,6 @@
           "changedFields": []
         },
         {
-          "id": "idp-ielts-china-zhengzhou-zhengdong",
-          "name": "IDP IELTS China Zhengzhou Zhengdong",
-          "country": "CN",
-          "targetedIssues": [
-            "missing_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "location_not_verified",
-            "missing_city"
-          ],
-          "outcome": "accepted",
-          "reason": "location independently verified; city replaced by structured evidence",
-          "afterIssues": [],
-          "changedFields": [
-            "city",
-            "googlePlaceId",
-            "location"
-          ]
-        },
-        {
           "id": "jiangsu-university",
           "name": "Jiangsu University",
           "country": "CN",
@@ -1935,26 +3135,6 @@
           "changedFields": []
         },
         {
-          "id": "idp-oman-al-madina-plaza",
-          "name": "IDP Oman - Al Madina Plaza",
-          "country": "OM",
-          "targetedIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "changedFields": []
-        },
-        {
           "id": "muscat-training-institute-muscat-university-building",
           "name": "Muscat Training Institute - Muscat University Building",
           "country": "OM",
@@ -1995,24 +3175,24 @@
           "changedFields": []
         },
         {
-          "id": "bc-11969",
-          "name": "British Council, Zayed University Dubai",
+          "id": "bc-11966",
+          "name": "British Council, Future Target Institute",
           "country": "AE",
           "targetedIssues": [
-            "legacy_city",
-            "location_not_verified"
+            "legacy_city"
           ],
           "beforeIssues": [
             "legacy_city",
-            "location_not_verified"
+            "unparsed_price"
           ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
+          "outcome": "accepted",
+          "reason": "city replaced by structured evidence",
           "afterIssues": [
-            "legacy_city",
-            "location_not_verified"
+            "unparsed_price"
           ],
-          "changedFields": []
+          "changedFields": [
+            "city"
+          ]
         },
         {
           "id": "bc-11970",
@@ -2089,46 +3269,6 @@
           "afterIssues": [
             "legacy_city",
             "unparsed_price"
-          ],
-          "changedFields": []
-        },
-        {
-          "id": "bc-6604",
-          "name": "British Council Test Venue - Mohammed Bin Zayed Al Ain University",
-          "country": "AE",
-          "targetedIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "changedFields": []
-        },
-        {
-          "id": "idp-ielts-abu-dhabi-military-camp-sweihan",
-          "name": "IDP IELTS Abu Dhabi - Military Camp Sweihan",
-          "country": "AE",
-          "targetedIssues": [
-            "missing_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "location_not_verified",
-            "missing_city"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "location_not_verified",
-            "missing_city"
           ],
           "changedFields": []
         },
@@ -2271,63 +3411,9 @@
             "location_not_verified"
           ],
           "changedFields": []
-        },
-        {
-          "id": "bc-6629",
-          "name": "British Council, Gulf Colleges - Hafar Al Batin (Males Only)",
-          "country": "SA",
-          "targetedIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "changedFields": []
-        },
-        {
-          "id": "bc-812",
-          "name": "British Council, University Of Tabuk",
-          "country": "SA",
-          "targetedIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "beforeIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "outcome": "unchanged",
-          "reason": "The available evidence produced the same canonical result.",
-          "afterIssues": [
-            "legacy_city",
-            "location_not_verified"
-          ],
-          "changedFields": []
         }
       ],
       "pendingDuplicateEvidence": [
-        {
-          "a": "edu-action-tashkent-inha",
-          "b": "edu-action-tashkent-ielts-zone",
-          "reason": "name_postcode",
-          "strength": 0.833,
-          "sameOperator": true,
-          "sameAddress": false,
-          "samePostcode": true,
-          "sharedPhones": [],
-          "sharedEmails": [],
-          "sharedWebsites": [],
-          "distanceKm": null,
-          "conclusion": "insufficient_identity_evidence"
-        },
         {
           "a": "cambridge-english-languages-gmbh-st-gallen",
           "b": "cambridge-english-languages-pb-selt",
@@ -2342,22 +3428,6 @@
             "ielts.idp.com/switzerland/test-dates"
           ],
           "distanceKm": 0,
-          "conclusion": "insufficient_identity_evidence"
-        },
-        {
-          "a": "aeo-karachi-razi-tower-clifton",
-          "b": "idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
-          "reason": "name_postcode",
-          "strength": 0.833,
-          "sameOperator": true,
-          "sameAddress": false,
-          "samePostcode": true,
-          "sharedPhones": [
-            "9221111236000"
-          ],
-          "sharedEmails": [],
-          "sharedWebsites": [],
-          "distanceKm": null,
           "conclusion": "insufficient_identity_evidence"
         },
         {
@@ -2379,214 +3449,520 @@
     "trend": {
       "initialized": false,
       "summary": {
-        "newIssues": 7,
-        "resolvedIssues": 2,
-        "newCentreIssues": 5,
-        "decisionRegressions": 4,
-        "decisionImprovements": 1,
-        "newlyNonPinnable": 2,
-        "restoredPinnable": 1
+        "newIssues": 25,
+        "resolvedIssues": 7,
+        "newCentreIssues": 8,
+        "decisionRegressions": 18,
+        "decisionImprovements": 3,
+        "newlyNonPinnable": 0,
+        "restoredPinnable": 0
       },
       "newIssues": [
         {
-          "id": "bc-5577",
-          "name": "British Council, Myadmissionlink Educational Consult Ltd",
-          "country": "NG",
-          "severity": "warning",
-          "code": "legacy_city"
-        },
-        {
-          "id": "bc-5577",
-          "name": "British Council, Myadmissionlink Educational Consult Ltd",
-          "country": "NG",
-          "severity": "warning",
-          "code": "location_not_verified"
-        },
-        {
-          "id": "bc-146",
-          "name": "British Council, Army Public School of International Studies",
-          "country": "PK",
-          "severity": "warning",
-          "code": "legacy_city"
-        },
-        {
-          "id": "bc-146",
-          "name": "British Council, Army Public School of International Studies",
-          "country": "PK",
-          "severity": "warning",
-          "code": "location_not_verified"
-        },
-        {
-          "id": "bc-146",
-          "name": "British Council, Army Public School of International Studies",
-          "country": "PK",
+          "id": "bc-11966",
+          "name": "British Council, Future Target Institute",
+          "country": "AE",
           "severity": "warning",
           "code": "unparsed_price"
         },
         {
-          "id": "bc-166",
-          "name": "British Council, Skans College Faisalabad",
-          "country": "PK",
+          "id": "bc-11969",
+          "name": "British Council, Zayed University Dubai",
+          "country": "AE",
           "severity": "warning",
           "code": "unparsed_price"
         },
         {
-          "id": "bc-408",
-          "name": "British Council, Study Global",
-          "country": "TR",
+          "id": "bc-12399",
+          "name": "British Council, Educate Learn Develop",
+          "country": "AE",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-291",
+          "name": "British Council, American University of Ras Al Khaimah",
+          "country": "AE",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-6604",
+          "name": "British Council Test Venue - Mohammed Bin Zayed Al Ain University",
+          "country": "AE",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "idp-ielts-bangladesh-banani-compass-education",
+          "name": "IDP IELTS Bangladesh Banani - Compass Education",
+          "country": "BD",
+          "severity": "warning",
+          "code": "legacy_city"
+        },
+        {
+          "id": "idp-ielts-bangladesh-khulna-momentous-education",
+          "name": "IDP IELTS Bangladesh Khulna - Momentous Education",
+          "country": "BD",
+          "severity": "warning",
+          "code": "legacy_city"
+        },
+        {
+          "id": "bc-11875",
+          "name": "British Council, University of Reading - University of Reading",
+          "country": "GB",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-12206",
+          "name": "British Council, MTS Brighton (Mobile Testing Solutions Ltd)",
+          "country": "GB",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-8697",
+          "name": "British Council, Infocan",
+          "country": "HK",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-12515",
+          "name": "British Council, London School of Accountancy and Finance",
+          "country": "ID",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-65",
+          "name": "British Council, Lembaga Bahasa LIA",
+          "country": "ID",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-694",
+          "name": "British Council, CILACS Universitas Islam Indonesia",
+          "country": "ID",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-12354",
+          "name": "British Council, Gallant Computer Company",
+          "country": "MO",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-806",
+          "name": "British Council, Peoplelogy",
+          "country": "MY",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-100",
+          "name": "British Council, Center for Premier International Language Studies",
+          "country": "PH",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-92",
+          "name": "British Council, Pines International Academy",
+          "country": "PH",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-93",
+          "name": "British Council, Systems Plus College Foundation Pampanga",
+          "country": "PH",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-4433",
+          "name": "British Council, Lifelong_Learning_Institute",
+          "country": "SG",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-9736",
+          "name": "British Council Napier",
+          "country": "SG",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-12319",
+          "name": "British Council, Westminster International Pinklao",
+          "country": "TH",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-12323",
+          "name": "British Council, Westminster International Ladprao",
+          "country": "TH",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-12324",
+          "name": "British Council, Westminster International Chula Samyan",
+          "country": "TH",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-925",
+          "name": "British Council, Alisttest Korat branch",
+          "country": "TH",
+          "severity": "warning",
+          "code": "unparsed_price"
+        },
+        {
+          "id": "bc-130",
+          "name": "British Council, Dong A Hai Phong",
+          "country": "VN",
           "severity": "warning",
           "code": "unparsed_price"
         }
       ],
       "resolvedIssues": [
         {
-          "id": "idp-ielts-china-zhengzhou-zhengdong",
-          "name": "IDP IELTS China Zhengzhou Zhengdong",
-          "country": "CN",
+          "id": "bc-11966",
+          "name": "British Council, Future Target Institute",
+          "country": "AE",
           "severity": "warning",
-          "code": "location_not_verified"
+          "code": "legacy_city"
         },
         {
-          "id": "idp-ielts-china-zhengzhou-zhengdong",
-          "name": "IDP IELTS China Zhengzhou Zhengdong",
-          "country": "CN",
+          "id": "idp-ielts-bangladesh-gulshan-idp-office",
+          "name": "IDP IELTS Bangladesh Gulshan - IDP Office",
+          "country": "BD",
           "severity": "warning",
           "code": "missing_city"
+        },
+        {
+          "id": "bc-3298",
+          "name": "British Council - Main Office",
+          "country": "DZ",
+          "severity": "warning",
+          "code": "legacy_city"
+        },
+        {
+          "id": "aeo-karachi-razi-tower-clifton",
+          "name": "AEO Karachi - Razi Tower Clifton",
+          "country": "PK",
+          "severity": "warning",
+          "code": "pending_duplicate_candidate"
+        },
+        {
+          "id": "idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
+          "name": "IDP IELTS Pakistan - AEO Karachi - Razi Tower Clifton",
+          "country": "PK",
+          "severity": "warning",
+          "code": "pending_duplicate_candidate"
+        },
+        {
+          "id": "edu-action-tashkent-ielts-zone",
+          "name": "Edu Action Tashkent - IELTS Zone",
+          "country": "UZ",
+          "severity": "warning",
+          "code": "pending_duplicate_candidate"
+        },
+        {
+          "id": "edu-action-tashkent-inha",
+          "name": "Edu Action Tashkent - INHA",
+          "country": "UZ",
+          "severity": "warning",
+          "code": "pending_duplicate_candidate"
         }
       ],
       "newCentreIssues": [
         {
-          "id": "bc-13787",
-          "name": "British Council - Tsim Sha Tsui",
-          "country": "HK",
+          "id": "bc-1158",
+          "name": "British Council, Rosario Examinations Centre",
+          "country": "AR",
           "severity": "warning",
           "code": "missing_city"
         },
         {
-          "id": "bc-13787",
-          "name": "British Council - Tsim Sha Tsui",
-          "country": "HK",
+          "id": "bc-1158",
+          "name": "British Council, Rosario Examinations Centre",
+          "country": "AR",
           "severity": "warning",
-          "code": "unparsed_price"
+          "code": "missing_location"
         },
         {
-          "id": "bc-13152",
-          "name": "British Council, Macau Productivity and Technology Transfer Center",
-          "country": "MO",
+          "id": "idp-ielts-bangladesh-banani-pie-international-education",
+          "name": "IDP IELTS Bangladesh Banani - PIE International Education",
+          "country": "BD",
+          "severity": "warning",
+          "code": "missing_city"
+        },
+        {
+          "id": "idp-ielts-kiribati-betio",
+          "name": "IDP IELTS Kiribati - Betio",
+          "country": "KI",
+          "severity": "warning",
+          "code": "missing_city"
+        },
+        {
+          "id": "bc-926",
+          "name": "British Council, Khon Kaen University International College",
+          "country": "TH",
           "severity": "warning",
           "code": "location_not_verified"
         },
         {
-          "id": "bc-13152",
-          "name": "British Council, Macau Productivity and Technology Transfer Center",
-          "country": "MO",
+          "id": "bc-926",
+          "name": "British Council, Khon Kaen University International College",
+          "country": "TH",
           "severity": "warning",
           "code": "missing_city"
         },
         {
-          "id": "bc-13152",
-          "name": "British Council, Macau Productivity and Technology Transfer Center",
-          "country": "MO",
+          "id": "bc-12995",
+          "name": "British Council, InfoPlus",
+          "country": "TN",
           "severity": "warning",
-          "code": "unparsed_price"
+          "code": "location_not_verified"
+        },
+        {
+          "id": "bc-12995",
+          "name": "British Council, InfoPlus",
+          "country": "TN",
+          "severity": "warning",
+          "code": "missing_city"
         }
       ],
       "decisionRegressions": [
         {
-          "id": "bc-408",
-          "name": "British Council, Study Global",
-          "country": "TR",
+          "id": "bc-65",
+          "name": "British Council, Lembaga Bahasa LIA",
+          "country": "ID",
           "before": "ready",
           "after": "needs_review"
         },
         {
-          "id": "bc-5577",
-          "name": "British Council, Myadmissionlink Educational Consult Ltd",
-          "country": "NG",
+          "id": "bc-12399",
+          "name": "British Council, Educate Learn Develop",
+          "country": "AE",
           "before": "ready",
           "after": "needs_review"
         },
         {
-          "id": "bc-146",
-          "name": "British Council, Army Public School of International Studies",
-          "country": "PK",
+          "id": "bc-12319",
+          "name": "British Council, Westminster International Pinklao",
+          "country": "TH",
           "before": "ready",
           "after": "needs_review"
         },
         {
-          "id": "bc-166",
-          "name": "British Council, Skans College Faisalabad",
-          "country": "PK",
+          "id": "bc-12323",
+          "name": "British Council, Westminster International Ladprao",
+          "country": "TH",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-12324",
+          "name": "British Council, Westminster International Chula Samyan",
+          "country": "TH",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-130",
+          "name": "British Council, Dong A Hai Phong",
+          "country": "VN",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-93",
+          "name": "British Council, Systems Plus College Foundation Pampanga",
+          "country": "PH",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-11875",
+          "name": "British Council, University of Reading - University of Reading",
+          "country": "GB",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-100",
+          "name": "British Council, Center for Premier International Language Studies",
+          "country": "PH",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-12206",
+          "name": "British Council, MTS Brighton (Mobile Testing Solutions Ltd)",
+          "country": "GB",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-291",
+          "name": "British Council, American University of Ras Al Khaimah",
+          "country": "AE",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-806",
+          "name": "British Council, Peoplelogy",
+          "country": "MY",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-9736",
+          "name": "British Council Napier",
+          "country": "SG",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-4433",
+          "name": "British Council, Lifelong_Learning_Institute",
+          "country": "SG",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-694",
+          "name": "British Council, CILACS Universitas Islam Indonesia",
+          "country": "ID",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "bc-92",
+          "name": "British Council, Pines International Academy",
+          "country": "PH",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "idp-ielts-bangladesh-khulna-momentous-education",
+          "name": "IDP IELTS Bangladesh Khulna - Momentous Education",
+          "country": "BD",
+          "before": "ready",
+          "after": "needs_review"
+        },
+        {
+          "id": "idp-ielts-bangladesh-banani-compass-education",
+          "name": "IDP IELTS Bangladesh Banani - Compass Education",
+          "country": "BD",
           "before": "ready",
           "after": "needs_review"
         }
       ],
       "decisionImprovements": [
         {
-          "id": "idp-ielts-china-zhengzhou-zhengdong",
-          "name": "IDP IELTS China Zhengzhou Zhengdong",
-          "country": "CN",
+          "id": "bc-3298",
+          "name": "British Council - Main Office",
+          "country": "DZ",
+          "before": "needs_review",
+          "after": "ready"
+        },
+        {
+          "id": "aeo-karachi-razi-tower-clifton",
+          "name": "AEO Karachi - Razi Tower Clifton",
+          "country": "PK",
+          "before": "needs_review",
+          "after": "ready"
+        },
+        {
+          "id": "idp-ielts-bangladesh-gulshan-idp-office",
+          "name": "IDP IELTS Bangladesh Gulshan - IDP Office",
+          "country": "BD",
           "before": "needs_review",
           "after": "ready"
         }
       ],
-      "newlyNonPinnable": [
-        {
-          "id": "bc-5577",
-          "name": "British Council, Myadmissionlink Educational Consult Ltd",
-          "country": "NG"
-        },
-        {
-          "id": "bc-146",
-          "name": "British Council, Army Public School of International Studies",
-          "country": "PK"
-        }
-      ],
-      "restoredPinnable": [
-        {
-          "id": "idp-ielts-china-zhengzhou-zhengdong",
-          "name": "IDP IELTS China Zhengzhou Zhengdong",
-          "country": "CN"
-        }
-      ],
+      "newlyNonPinnable": [],
+      "restoredPinnable": [],
       "byCountry": [
         {
           "country": "AE",
-          "centres": -1,
+          "centres": 1,
           "ready": -1,
+          "needsReview": 2,
+          "quarantined": 0,
+          "nonPinnable": 0,
+          "issueChanges": {
+            "legacy_city": -1,
+            "unparsed_price": 5
+          }
+        },
+        {
+          "country": "AR",
+          "centres": 1,
+          "ready": 0,
+          "needsReview": 1,
+          "quarantined": 0,
+          "nonPinnable": 1,
+          "issueChanges": {
+            "missing_city": 1,
+            "missing_location": 1
+          }
+        },
+        {
+          "country": "BD",
+          "centres": 4,
+          "ready": 2,
+          "needsReview": 2,
+          "quarantined": 0,
+          "nonPinnable": 0,
+          "issueChanges": {
+            "legacy_city": 2
+          }
+        },
+        {
+          "country": "BR",
+          "centres": 2,
+          "ready": 2,
           "needsReview": 0,
           "quarantined": 0,
           "nonPinnable": 0,
           "issueChanges": {}
         },
         {
-          "country": "AR",
-          "centres": -1,
-          "ready": 0,
-          "needsReview": -1,
+          "country": "CA",
+          "centres": 4,
+          "ready": 4,
+          "needsReview": 0,
           "quarantined": 0,
-          "nonPinnable": -1,
-          "issueChanges": {
-            "missing_city": -1,
-            "missing_location": -1
-          }
+          "nonPinnable": 0,
+          "issueChanges": {}
         },
         {
-          "country": "BD",
-          "centres": -1,
-          "ready": 0,
-          "needsReview": -1,
+          "country": "CY",
+          "centres": 1,
+          "ready": 1,
+          "needsReview": 0,
           "quarantined": 0,
-          "nonPinnable": -1,
-          "issueChanges": {
-            "location_not_verified": -1,
-            "missing_city": -1
-          }
+          "nonPinnable": 0,
+          "issueChanges": {}
         },
         {
-          "country": "BR",
-          "centres": -2,
-          "ready": -1,
+          "country": "DZ",
+          "centres": 0,
+          "ready": 1,
           "needsReview": -1,
           "quarantined": 0,
           "nonPinnable": 0,
@@ -2595,130 +3971,117 @@
           }
         },
         {
-          "country": "CA",
-          "centres": -1,
-          "ready": -1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "CH",
-          "centres": -3,
-          "ready": -3,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "CN",
-          "centres": 0,
-          "ready": 1,
-          "needsReview": -1,
-          "quarantined": 0,
-          "nonPinnable": -1,
-          "issueChanges": {
-            "location_not_verified": -1,
-            "missing_city": -1
-          }
-        },
-        {
           "country": "GB",
-          "centres": -3,
-          "ready": -1,
-          "needsReview": -2,
+          "centres": 0,
+          "ready": -2,
+          "needsReview": 2,
           "quarantined": 0,
-          "nonPinnable": -1,
+          "nonPinnable": 0,
           "issueChanges": {
-            "location_not_verified": -1,
-            "missing_city": -2
+            "unparsed_price": 2
           }
         },
         {
           "country": "HK",
-          "centres": 1,
+          "centres": 0,
           "ready": 0,
-          "needsReview": 1,
+          "needsReview": 0,
           "quarantined": 0,
           "nonPinnable": 0,
           "issueChanges": {
-            "missing_city": 1,
             "unparsed_price": 1
           }
         },
         {
           "country": "ID",
-          "centres": -2,
-          "ready": -2,
-          "needsReview": 0,
+          "centres": 3,
+          "ready": 1,
+          "needsReview": 2,
           "quarantined": 0,
           "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "IT",
-          "centres": -1,
-          "ready": -1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "JP",
-          "centres": -1,
-          "ready": -1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "KG",
-          "centres": -2,
-          "ready": 0,
-          "needsReview": -2,
-          "quarantined": 0,
-          "nonPinnable": -2,
           "issueChanges": {
-            "location_not_verified": -2,
-            "missing_city": -2
-          }
-        },
-        {
-          "country": "KH",
-          "centres": -2,
-          "ready": -2,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "KR",
-          "centres": -1,
-          "ready": -1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "KZ",
-          "centres": -1,
-          "ready": 0,
-          "needsReview": -1,
-          "quarantined": 0,
-          "nonPinnable": -1,
-          "issueChanges": {
-            "legacy_city": -1,
-            "location_not_verified": -1
+            "unparsed_price": 3
           }
         },
         {
           "country": "MO",
+          "centres": 0,
+          "ready": 0,
+          "needsReview": 0,
+          "quarantined": 0,
+          "nonPinnable": 0,
+          "issueChanges": {
+            "unparsed_price": 1
+          }
+        },
+        {
+          "country": "MY",
+          "centres": 0,
+          "ready": -1,
+          "needsReview": 1,
+          "quarantined": 0,
+          "nonPinnable": 0,
+          "issueChanges": {
+            "unparsed_price": 1
+          }
+        },
+        {
+          "country": "NZ",
+          "centres": 1,
+          "ready": 1,
+          "needsReview": 0,
+          "quarantined": 0,
+          "nonPinnable": 0,
+          "issueChanges": {}
+        },
+        {
+          "country": "PH",
+          "centres": 0,
+          "ready": -3,
+          "needsReview": 3,
+          "quarantined": 0,
+          "nonPinnable": 0,
+          "issueChanges": {
+            "unparsed_price": 3
+          }
+        },
+        {
+          "country": "PK",
+          "centres": 0,
+          "ready": 1,
+          "needsReview": -1,
+          "quarantined": 0,
+          "nonPinnable": 0,
+          "issueChanges": {
+            "pending_duplicate_candidate": -2
+          }
+        },
+        {
+          "country": "SG",
+          "centres": 0,
+          "ready": -2,
+          "needsReview": 2,
+          "quarantined": 0,
+          "nonPinnable": 0,
+          "issueChanges": {
+            "unparsed_price": 2
+          }
+        },
+        {
+          "country": "TH",
+          "centres": 1,
+          "ready": -3,
+          "needsReview": 4,
+          "quarantined": 0,
+          "nonPinnable": 1,
+          "issueChanges": {
+            "location_not_verified": 1,
+            "missing_city": 1,
+            "unparsed_price": 4
+          }
+        },
+        {
+          "country": "TN",
           "centres": 1,
           "ready": 0,
           "needsReview": 1,
@@ -2726,88 +4089,22 @@
           "nonPinnable": 1,
           "issueChanges": {
             "location_not_verified": 1,
-            "missing_city": 1,
-            "unparsed_price": 1
+            "missing_city": 1
           }
         },
         {
-          "country": "NG",
+          "country": "UZ",
           "centres": 0,
-          "ready": -1,
-          "needsReview": 1,
-          "quarantined": 0,
-          "nonPinnable": 1,
-          "issueChanges": {
-            "legacy_city": 1,
-            "location_not_verified": 1
-          }
-        },
-        {
-          "country": "OM",
-          "centres": -1,
           "ready": 0,
-          "needsReview": -1,
-          "quarantined": 0,
-          "nonPinnable": -1,
-          "issueChanges": {
-            "location_not_verified": -1,
-            "missing_city": -1
-          }
-        },
-        {
-          "country": "PH",
-          "centres": -1,
-          "ready": -1,
           "needsReview": 0,
           "quarantined": 0,
           "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "PK",
-          "centres": 0,
-          "ready": -2,
-          "needsReview": 2,
-          "quarantined": 0,
-          "nonPinnable": 1,
           "issueChanges": {
-            "legacy_city": 1,
-            "location_not_verified": 1,
-            "unparsed_price": 2
+            "pending_duplicate_candidate": -2
           }
         },
         {
-          "country": "SG",
-          "centres": -1,
-          "ready": -1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "TH",
-          "centres": -1,
-          "ready": -1,
-          "needsReview": 0,
-          "quarantined": 0,
-          "nonPinnable": 0,
-          "issueChanges": {}
-        },
-        {
-          "country": "TN",
-          "centres": -1,
-          "ready": 0,
-          "needsReview": -1,
-          "quarantined": 0,
-          "nonPinnable": -1,
-          "issueChanges": {
-            "location_not_verified": -1,
-            "missing_city": -1
-          }
-        },
-        {
-          "country": "TR",
+          "country": "VN",
           "centres": 0,
           "ready": -1,
           "needsReview": 1,
@@ -2822,24 +4119,10 @@
   },
   "pendingMerges": [
     {
-      "a": "edu-action-tashkent-inha",
-      "b": "edu-action-tashkent-ielts-zone",
-      "reason": "name_postcode",
-      "strength": 0.833,
-      "decision": "pending"
-    },
-    {
       "a": "cambridge-english-languages-gmbh-st-gallen",
       "b": "cambridge-english-languages-pb-selt",
       "reason": "name_proximity",
       "strength": 0.762,
-      "decision": "pending"
-    },
-    {
-      "a": "aeo-karachi-razi-tower-clifton",
-      "b": "idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
-      "reason": "name_postcode",
-      "strength": 0.833,
       "decision": "pending"
     },
     {
@@ -2850,7 +4133,243 @@
       "decision": "pending"
     }
   ],
-  "parseFailures": [],
+  "parseFailures": [
+    {
+      "slug": "idp-ielts-egypt-sheikh-zayed",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-egypt-sheikh-zayed after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-egypt-sheikh-zayed",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "saskatchewan-polytechnic-regina",
+      "error": "Failed to fetch https://ielts.org/test-centres/saskatchewan-polytechnic-regina after 1 attempt: HTTP 404 for https://ielts.org/test-centres/saskatchewan-polytechnic-regina",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-tonga-nukualofa",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-tonga-nukualofa after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-tonga-nukualofa",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-oman-al-madina-plaza",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-oman-al-madina-plaza after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-oman-al-madina-plaza",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "the-anglo-mexican-foundation-tlalnepantla",
+      "error": "Failed to fetch https://ielts.org/test-centres/the-anglo-mexican-foundation-tlalnepantla after 1 attempt: HTTP 404 for https://ielts.org/test-centres/the-anglo-mexican-foundation-tlalnepantla",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-malaysia-melaka-international-school-johor-bahru-inactive",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-malaysia-melaka-international-school-johor-bahru-inactive after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-malaysia-melaka-international-school-johor-bahru-inactive",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "ialf-universitas-mataram",
+      "error": "Failed to fetch https://ielts.org/test-centres/ialf-universitas-mataram after 1 attempt: HTTP 404 for https://ielts.org/test-centres/ialf-universitas-mataram",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-victoria-island",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-victoria-island after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-victoria-island",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "ielts-cyprus-the-american-college-kyrenia-north",
+      "error": "Failed to fetch https://ielts.org/test-centres/ielts-cyprus-the-american-college-kyrenia-north after 1 attempt: HTTP 404 for https://ielts.org/test-centres/ielts-cyprus-the-american-college-kyrenia-north",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-malaysia-northern-kuala-lumpur-international-college",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-malaysia-northern-kuala-lumpur-international-college after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-malaysia-northern-kuala-lumpur-international-college",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "life-skills-a1b1-idp-karachi-official-main-centre-speaking-and-listening-test",
+      "error": "Failed to fetch https://ielts.org/test-centres/life-skills-a1b1-idp-karachi-official-main-centre-speaking-and-listening-test after 1 attempt: HTTP 404 for https://ielts.org/test-centres/life-skills-a1b1-idp-karachi-official-main-centre-speaking-and-listening-test",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-pakistan-aeo-karachi-razi-tower-clifton after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-pakistan-aeo-karachi-razi-tower-clifton",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-pakistan-ziauddin-university",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-pakistan-ziauddin-university after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-pakistan-ziauddin-university",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "clifton-karachiukvi-life-skills",
+      "error": "Failed to fetch https://ielts.org/test-centres/clifton-karachiukvi-life-skills after 1 attempt: HTTP 404 for https://ielts.org/test-centres/clifton-karachiukvi-life-skills",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "the-anglo-mexican-foundation-guadalajara",
+      "error": "Failed to fetch https://ielts.org/test-centres/the-anglo-mexican-foundation-guadalajara after 1 attempt: HTTP 404 for https://ielts.org/test-centres/the-anglo-mexican-foundation-guadalajara",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-bangladesh-uttara-pie-education",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-bangladesh-uttara-pie-education after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-bangladesh-uttara-pie-education",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-bangladesh-banani-pie-education",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-bangladesh-banani-pie-education after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-bangladesh-banani-pie-education",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-bangladesh-siddheswari-pie-education",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-bangladesh-siddheswari-pie-education after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-bangladesh-siddheswari-pie-education",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-indonesia-spk-kinderfield-highfield-school-cirebon",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-indonesia-spk-kinderfield-highfield-school-cirebon after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-indonesia-spk-kinderfield-highfield-school-cirebon",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-doubletree-by-hilton-hotel-istanbul-moda",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-doubletree-by-hilton-hotel-istanbul-moda after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-doubletree-by-hilton-hotel-istanbul-moda",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-philippines-ev-academy-cebu",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-philippines-ev-academy-cebu after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-philippines-ev-academy-cebu",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-education-limited-cebu-life-skills",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-education-limited-cebu-life-skills after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-education-limited-cebu-life-skills",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-universidad-intercontinental-de-la-empresa-campus-vigo",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-universidad-intercontinental-de-la-empresa-campus-vigo after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-universidad-intercontinental-de-la-empresa-campus-vigo",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "buenos-aires-life-skills",
+      "error": "Failed to fetch https://ielts.org/test-centres/buenos-aires-life-skills after 1 attempt: HTTP 404 for https://ielts.org/test-centres/buenos-aires-life-skills",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-talal-abu-ghazaleh-university",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-talal-abu-ghazaleh-university after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-talal-abu-ghazaleh-university",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-abuja-ls",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-abuja-ls after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-abuja-ls",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-abu-dhabi-military-camp-sweihan",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-abu-dhabi-military-camp-sweihan after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-abu-dhabi-military-camp-sweihan",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-magok-daekyo-language-square",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-magok-daekyo-language-square after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-magok-daekyo-language-square",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-sekolah-kristen-immanuel",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-sekolah-kristen-immanuel after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-sekolah-kristen-immanuel",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-prepmyenglish-brotteaux",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-prepmyenglish-brotteaux after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-prepmyenglish-brotteaux",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-mind-smart-review-center",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-mind-smart-review-center after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-mind-smart-review-center",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-newton-university-prague",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-newton-university-prague after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-newton-university-prague",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-jantar-international-house-split-jantar-ljubljana",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-jantar-international-house-split-jantar-ljubljana after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-jantar-international-house-split-jantar-ljubljana",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-godfrey-okoye-university-enugu",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-godfrey-okoye-university-enugu after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-godfrey-okoye-university-enugu",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-nostalgia-institute-hq",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-nostalgia-institute-hq after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-nostalgia-institute-hq",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-tiempo-business-centre",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-tiempo-business-centre after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-tiempo-business-centre",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-komar-university",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-komar-university after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-komar-university",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-uninter-curitiba",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-uninter-curitiba after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-uninter-curitiba",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-british-language-training-centre-pullman-brussels-centre-midi",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-british-language-training-centre-pullman-brussels-centre-midi after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-british-language-training-centre-pullman-brussels-centre-midi",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-lillangues",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-lillangues after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-lillangues",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-presidential-school-in-gulistan",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-presidential-school-in-gulistan after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-presidential-school-in-gulistan",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-royal-mira-all-saints-international-school",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-royal-mira-all-saints-international-school after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-royal-mira-all-saints-international-school",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-mauritius-2",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-mauritius-2 after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-mauritius-2",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-future-university-in-egypt",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-future-university-in-egypt after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-future-university-in-egypt",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "british-council-brited-colegio-britanico-de-costa-rica",
+      "error": "Failed to fetch https://ielts.org/test-centres/british-council-brited-colegio-britanico-de-costa-rica after 1 attempt: HTTP 404 for https://ielts.org/test-centres/british-council-brited-colegio-britanico-de-costa-rica",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "edu-action-tashkent-ielts-zone",
+      "error": "Failed to fetch https://ielts.org/test-centres/edu-action-tashkent-ielts-zone after 1 attempt: HTTP 404 for https://ielts.org/test-centres/edu-action-tashkent-ielts-zone",
+      "disposition": "retryable"
+    },
+    {
+      "slug": "idp-ielts-indonesia-kaplan",
+      "error": "Failed to fetch https://ielts.org/test-centres/idp-ielts-indonesia-kaplan after 1 attempt: HTTP 404 for https://ielts.org/test-centres/idp-ielts-indonesia-kaplan",
+      "disposition": "retryable"
+    }
+  ],
   "ungeocoded": [
     {
       "id": "bc-13779",
@@ -2859,6 +4378,10 @@
     {
       "id": "bc-5447",
       "name": "British Council, International House Quito - International House Edificio Rafermartz"
+    },
+    {
+      "id": "bc-1158",
+      "name": "British Council, Rosario Examinations Centre"
     }
   ],
   "unverifiedLocations": [
@@ -2953,12 +4476,12 @@
     {
       "id": "bc-6604",
       "name": "British Council Test Venue - Mohammed Bin Zayed Al Ain University",
-      "verification": "approximate",
+      "verification": "conflicted",
       "evidencePaths": [
         "address",
         "venue_name"
       ],
-      "agreementKm": 0.359
+      "agreementKm": 23.956
     },
     {
       "id": "bc-12214",
@@ -2968,7 +4491,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 5.878
+      "agreementKm": 119.665
     },
     {
       "id": "bc-2275",
@@ -3436,6 +4959,16 @@
       "agreementKm": 2.77
     },
     {
+      "id": "bc-12995",
+      "name": "British Council, InfoPlus",
+      "verification": "conflicted",
+      "evidencePaths": [
+        "address",
+        "venue_name"
+      ],
+      "agreementKm": 57.929
+    },
+    {
       "id": "bc-12183",
       "name": "British Council, Innoverse High School",
       "verification": "conflicted",
@@ -3502,7 +5035,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 307.487
+      "agreementKm": 307.452
     },
     {
       "id": "bc-331",
@@ -3532,7 +5065,17 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 1.259
+      "agreementKm": 1.328
+    },
+    {
+      "id": "bc-926",
+      "name": "British Council, Khon Kaen University International College",
+      "verification": "approximate",
+      "evidencePaths": [
+        "address",
+        "venue_name"
+      ],
+      "agreementKm": 0.572
     },
     {
       "id": "bc-11764",
@@ -3762,7 +5305,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 1240.759
+      "agreementKm": 1237.009
     },
     {
       "id": "bc-1261",
@@ -3822,7 +5365,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 1.266
+      "agreementKm": 1.276
     },
     {
       "id": "bc-12473",
@@ -4034,12 +5577,12 @@
     {
       "id": "bc-3417",
       "name": "British Council, Yaounde AnB International",
-      "verification": "conflicted",
+      "verification": "approximate",
       "evidencePaths": [
-        "page_embed",
+        "address",
         "venue_name"
       ],
-      "agreementKm": 2.036
+      "agreementKm": 0.698
     },
     {
       "id": "bc-6603",
@@ -4440,10 +5983,10 @@
       "name": "IDP IELTS China Chengdu Wuhou",
       "verification": "conflicted",
       "evidencePaths": [
-        "address",
-        "page_embed"
+        "page_embed",
+        "venue_name"
       ],
-      "agreementKm": 2476.606
+      "agreementKm": 4.703
     },
     {
       "id": "idp-ielts-china-hangzhou-gongshu",
@@ -4478,12 +6021,12 @@
     {
       "id": "idp-ielts-china-sanya-yazhou-bay",
       "name": "IDP IELTS China Sanya Yazhou Bay",
-      "verification": "conflicted",
+      "verification": "approximate",
       "evidencePaths": [
-        "address",
-        "page_embed"
+        "page_embed",
+        "venue_name"
       ],
-      "agreementKm": 36.202
+      "agreementKm": 0.682
     },
     {
       "id": "idp-ielts-china-shanghai-xuhui",
@@ -4540,10 +6083,10 @@
       "name": "IDP IELTS China Wuxi Xinwu",
       "verification": "conflicted",
       "evidencePaths": [
-        "page_embed",
-        "venue_name"
+        "address",
+        "page_embed"
       ],
-      "agreementKm": 6.529
+      "agreementKm": 3815.63
     },
     {
       "id": "idp-ielts-china-xian-yanta",
@@ -5006,7 +6549,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 4.696
+      "agreementKm": 1181.145
     },
     {
       "id": "ielts-usa-kansas-city-mo",
@@ -5170,12 +6713,12 @@
     {
       "id": "wuhan-university-shenzhen-institute",
       "name": "Wuhan University Shenzhen Institute",
-      "verification": "conflicted",
+      "verification": "approximate",
       "evidencePaths": [
         "address",
         "venue_name"
       ],
-      "agreementKm": 883.357
+      "agreementKm": 0.574
     },
     {
       "id": "yangzhou-university",
@@ -5195,7 +6738,7 @@
         "address",
         "venue_name"
       ],
-      "agreementKm": 1.572
+      "agreementKm": 1.549
     }
   ],
   "unparsedPrices": [
@@ -5464,6 +7007,18 @@
       "priceText": "KES 41580.0000000"
     },
     {
+      "id": "bc-9736",
+      "name": "British Council Napier",
+      "offering": "Academic Test",
+      "priceText": "SGD 454.0000000"
+    },
+    {
+      "id": "bc-9736",
+      "name": "British Council Napier",
+      "offering": "General Training Test",
+      "priceText": "SGD 454.0000000"
+    },
+    {
       "id": "bc-5495",
       "name": "British Council Sharjah",
       "offering": "Academic Test",
@@ -5486,6 +7041,18 @@
       "name": "British Council Sylhet",
       "offering": "General Training Test",
       "priceText": "BDT 31100.0000000"
+    },
+    {
+      "id": "bc-6604",
+      "name": "British Council Test Venue - Mohammed Bin Zayed Al Ain University",
+      "offering": "Academic Test",
+      "priceText": "AED 1514.2900000"
+    },
+    {
+      "id": "bc-6604",
+      "name": "British Council Test Venue - Mohammed Bin Zayed Al Ain University",
+      "offering": "General Training Test",
+      "priceText": "AED 1514.2900000"
     },
     {
       "id": "bc-102",
@@ -5740,6 +7307,18 @@
       "priceText": "AED 1514.2900000"
     },
     {
+      "id": "bc-925",
+      "name": "British Council, Alisttest Korat branch",
+      "offering": "Academic Test",
+      "priceText": "THB 8860.0000000"
+    },
+    {
+      "id": "bc-925",
+      "name": "British Council, Alisttest Korat branch",
+      "offering": "General Training Test",
+      "priceText": "THB 8860.0000000"
+    },
+    {
       "id": "bc-707",
       "name": "British Council, AM Da Nang",
       "offering": "Academic Test",
@@ -5750,6 +7329,18 @@
       "name": "British Council, AM Da Nang",
       "offering": "General Training Test",
       "priceText": "VND 4664000.0000000"
+    },
+    {
+      "id": "bc-291",
+      "name": "British Council, American University of Ras Al Khaimah",
+      "offering": "Academic Test",
+      "priceText": "AED 1514.2900000"
+    },
+    {
+      "id": "bc-291",
+      "name": "British Council, American University of Ras Al Khaimah",
+      "offering": "General Training Test",
+      "priceText": "AED 1514.2900000"
     },
     {
       "id": "bc-13442",
@@ -6328,6 +7919,30 @@
       "priceText": "PHP 14470.0000000"
     },
     {
+      "id": "bc-100",
+      "name": "British Council, Center for Premier International Language Studies",
+      "offering": "Academic Test",
+      "priceText": "PHP 14470.0000000"
+    },
+    {
+      "id": "bc-100",
+      "name": "British Council, Center for Premier International Language Studies",
+      "offering": "General Training Test",
+      "priceText": "PHP 14470.0000000"
+    },
+    {
+      "id": "bc-694",
+      "name": "British Council, CILACS Universitas Islam Indonesia",
+      "offering": "Academic Test",
+      "priceText": "IDR 3600000.0000000"
+    },
+    {
+      "id": "bc-694",
+      "name": "British Council, CILACS Universitas Islam Indonesia",
+      "offering": "General Training Test",
+      "priceText": "IDR 3600000.0000000"
+    },
+    {
       "id": "bc-148",
       "name": "British Council, City School",
       "offering": "Academic Test",
@@ -6448,6 +8063,18 @@
       "priceText": "VND 4664000.0000000"
     },
     {
+      "id": "bc-130",
+      "name": "British Council, Dong A Hai Phong",
+      "offering": "Academic Test",
+      "priceText": "VND 4664000.0000000"
+    },
+    {
+      "id": "bc-130",
+      "name": "British Council, Dong A Hai Phong",
+      "offering": "General Training Test",
+      "priceText": "VND 4664000.0000000"
+    },
+    {
       "id": "bc-13633",
       "name": "British Council, Dong A Nha Trang",
       "offering": "Academic Test",
@@ -6494,6 +8121,18 @@
       "name": "British Council, Duy Tan High School",
       "offering": "General Training Test",
       "priceText": "VND 4664000.0000000"
+    },
+    {
+      "id": "bc-12399",
+      "name": "British Council, Educate Learn Develop",
+      "offering": "Academic Test",
+      "priceText": "AED 1514.2900000"
+    },
+    {
+      "id": "bc-12399",
+      "name": "British Council, Educate Learn Develop",
+      "offering": "General Training Test",
+      "priceText": "AED 1514.2900000"
     },
     {
       "id": "bc-122",
@@ -6698,6 +8337,30 @@
       "name": "British Council, Fishtail Academy Secondary School",
       "offering": "General Training Test",
       "priceText": "NPR 36000.0000000"
+    },
+    {
+      "id": "bc-11966",
+      "name": "British Council, Future Target Institute",
+      "offering": "Academic Test",
+      "priceText": "AED 1514.2900000"
+    },
+    {
+      "id": "bc-11966",
+      "name": "British Council, Future Target Institute",
+      "offering": "General Training Test",
+      "priceText": "AED 1514.2900000"
+    },
+    {
+      "id": "bc-12354",
+      "name": "British Council, Gallant Computer Company",
+      "offering": "Academic Test",
+      "priceText": "HKD 3140.0000000"
+    },
+    {
+      "id": "bc-12354",
+      "name": "British Council, Gallant Computer Company",
+      "offering": "General Training Test",
+      "priceText": "HKD 3140.0000000"
     },
     {
       "id": "bc-13744",
@@ -7108,6 +8771,18 @@
       "priceText": "USD 335.0000000"
     },
     {
+      "id": "bc-8697",
+      "name": "British Council, Infocan",
+      "offering": "Academic Test",
+      "priceText": "HKD 2900.0000000"
+    },
+    {
+      "id": "bc-8697",
+      "name": "British Council, Infocan",
+      "offering": "General Training Test",
+      "priceText": "HKD 2900.0000000"
+    },
+    {
       "id": "bc-13525",
       "name": "British Council, Inlingua victoria college of languages and careers - inlingua Nanaimo Test Venue",
       "offering": "Academic Test",
@@ -7396,6 +9071,18 @@
       "priceText": "IDR 3600000.0000000"
     },
     {
+      "id": "bc-65",
+      "name": "British Council, Lembaga Bahasa LIA",
+      "offering": "Academic Test",
+      "priceText": "IDR 3600000.0000000"
+    },
+    {
+      "id": "bc-65",
+      "name": "British Council, Lembaga Bahasa LIA",
+      "offering": "General Training Test",
+      "priceText": "IDR 3600000.0000000"
+    },
+    {
       "id": "bc-13740",
       "name": "British Council, Lembaga Bahasa LIA Cibubur",
       "offering": "Academic Test",
@@ -7420,6 +9107,18 @@
       "priceText": "BDT 31100.0000000"
     },
     {
+      "id": "bc-4433",
+      "name": "British Council, Lifelong_Learning_Institute",
+      "offering": "Academic Test",
+      "priceText": "SGD 454.0000000"
+    },
+    {
+      "id": "bc-4433",
+      "name": "British Council, Lifelong_Learning_Institute",
+      "offering": "General Training Test",
+      "priceText": "SGD 454.0000000"
+    },
+    {
       "id": "bc-13772",
       "name": "British Council, London English School",
       "offering": "Academic Test",
@@ -7428,6 +9127,18 @@
     {
       "id": "bc-13772",
       "name": "British Council, London English School",
+      "offering": "General Training Test",
+      "priceText": "IDR 3600000.0000000"
+    },
+    {
+      "id": "bc-12515",
+      "name": "British Council, London School of Accountancy and Finance",
+      "offering": "Academic Test",
+      "priceText": "IDR 3600000.0000000"
+    },
+    {
+      "id": "bc-12515",
+      "name": "British Council, London School of Accountancy and Finance",
       "offering": "General Training Test",
       "priceText": "IDR 3600000.0000000"
     },
@@ -7792,6 +9503,18 @@
       "priceText": "GBP 230.0000000"
     },
     {
+      "id": "bc-12206",
+      "name": "British Council, MTS Brighton (Mobile Testing Solutions Ltd)",
+      "offering": "Academic Test",
+      "priceText": "GBP 255.0000000"
+    },
+    {
+      "id": "bc-12206",
+      "name": "British Council, MTS Brighton (Mobile Testing Solutions Ltd)",
+      "offering": "General Training Test",
+      "priceText": "GBP 255.0000000"
+    },
+    {
       "id": "bc-3301",
       "name": "British Council, MTS Coventry - Mobile Testing Solutions Ltd",
       "offering": "Academic Test",
@@ -8042,6 +9765,30 @@
       "name": "British Council, PAC Peshawar Campus",
       "offering": "General Training Test",
       "priceText": "PKR 75600.0000000"
+    },
+    {
+      "id": "bc-806",
+      "name": "British Council, Peoplelogy",
+      "offering": "Academic Test",
+      "priceText": "MYR 990.0000000"
+    },
+    {
+      "id": "bc-806",
+      "name": "British Council, Peoplelogy",
+      "offering": "General Training Test",
+      "priceText": "MYR 990.0000000"
+    },
+    {
+      "id": "bc-92",
+      "name": "British Council, Pines International Academy",
+      "offering": "Academic Test",
+      "priceText": "PHP 14470.0000000"
+    },
+    {
+      "id": "bc-92",
+      "name": "British Council, Pines International Academy",
+      "offering": "General Training Test",
+      "priceText": "PHP 14470.0000000"
     },
     {
       "id": "bc-13066",
@@ -8410,6 +10157,18 @@
       "priceText": "PHP 14470.0000000"
     },
     {
+      "id": "bc-93",
+      "name": "British Council, Systems Plus College Foundation Pampanga",
+      "offering": "Academic Test",
+      "priceText": "PHP 14470.0000000"
+    },
+    {
+      "id": "bc-93",
+      "name": "British Council, Systems Plus College Foundation Pampanga",
+      "offering": "General Training Test",
+      "priceText": "PHP 14470.0000000"
+    },
+    {
       "id": "bc-132",
       "name": "British Council, Thai Nguyen University (TNU)",
       "offering": "Academic Test",
@@ -8578,6 +10337,18 @@
       "priceText": "OMR 106.0000000"
     },
     {
+      "id": "bc-11875",
+      "name": "British Council, University of Reading - University of Reading",
+      "offering": "Academic Test",
+      "priceText": "GBP 250.0000000"
+    },
+    {
+      "id": "bc-11875",
+      "name": "British Council, University of Reading - University of Reading",
+      "offering": "General Training Test",
+      "priceText": "GBP 250.0000000"
+    },
+    {
       "id": "bc-6639",
       "name": "British Council, UPSEAS CONSULTANTS LTD",
       "offering": "Academic Test",
@@ -8682,6 +10453,42 @@
     {
       "id": "bc-13602",
       "name": "British Council, Westminster International (Khon Kaen)",
+      "offering": "General Training Test",
+      "priceText": "THB 8860.0000000"
+    },
+    {
+      "id": "bc-12324",
+      "name": "British Council, Westminster International Chula Samyan",
+      "offering": "Academic Test",
+      "priceText": "THB 8860.0000000"
+    },
+    {
+      "id": "bc-12324",
+      "name": "British Council, Westminster International Chula Samyan",
+      "offering": "General Training Test",
+      "priceText": "THB 8860.0000000"
+    },
+    {
+      "id": "bc-12323",
+      "name": "British Council, Westminster International Ladprao",
+      "offering": "Academic Test",
+      "priceText": "THB 8860.0000000"
+    },
+    {
+      "id": "bc-12323",
+      "name": "British Council, Westminster International Ladprao",
+      "offering": "General Training Test",
+      "priceText": "THB 8860.0000000"
+    },
+    {
+      "id": "bc-12319",
+      "name": "British Council, Westminster International Pinklao",
+      "offering": "Academic Test",
+      "priceText": "THB 8860.0000000"
+    },
+    {
+      "id": "bc-12319",
+      "name": "British Council, Westminster International Pinklao",
       "offering": "General Training Test",
       "priceText": "THB 8860.0000000"
     },
@@ -8922,6 +10729,18 @@
     {
       "id": "bc-6603",
       "name": "British Council, Zayed University Abu Dhabi",
+      "offering": "General Training Test",
+      "priceText": "AED 1514.2900000"
+    },
+    {
+      "id": "bc-11969",
+      "name": "British Council, Zayed University Dubai",
+      "offering": "Academic Test",
+      "priceText": "AED 1514.2900000"
+    },
+    {
+      "id": "bc-11969",
+      "name": "British Council, Zayed University Dubai",
       "offering": "General Training Test",
       "priceText": "AED 1514.2900000"
     },
@@ -9294,12 +11113,6 @@
       "country": "KZ"
     },
     {
-      "id": "bc-11966",
-      "name": "British Council, Future Target Institute",
-      "city": "Dubai",
-      "country": "AE"
-    },
-    {
       "id": "bc-12354",
       "name": "British Council, Gallant Computer Company",
       "city": "Macau",
@@ -9388,12 +11201,6 @@
       "name": "British Council, Iverson Kuala Lumpur Branch 2",
       "city": "Mid Valley City",
       "country": "MY"
-    },
-    {
-      "id": "bc-3298",
-      "name": "British Council, Jardy Hotel CB",
-      "city": "باب الزوار",
-      "country": "DZ"
     },
     {
       "id": "bc-331",
@@ -9876,6 +11683,12 @@
       "country": "BD"
     },
     {
+      "id": "idp-ielts-bangladesh-banani-compass-education",
+      "name": "IDP IELTS Bangladesh Banani - Compass Education",
+      "city": "Dhaka",
+      "country": "BD"
+    },
+    {
       "id": "idp-ielts-bangladesh-cumilla-bhuiyan-computers",
       "name": "IDP IELTS Bangladesh Cumilla - Bhuiyan Computers",
       "city": "Comilla",
@@ -9885,6 +11698,12 @@
       "id": "idp-ielts-bangladesh-dhanmondi-penston-english-institute",
       "name": "IDP IELTS Bangladesh Dhanmondi - Penston English Institute",
       "city": "Dhaka",
+      "country": "BD"
+    },
+    {
+      "id": "idp-ielts-bangladesh-khulna-momentous-education",
+      "name": "IDP IELTS Bangladesh Khulna - Momentous Education",
+      "city": "খুলনা",
       "country": "BD"
     },
     {
